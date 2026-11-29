@@ -1,0 +1,271 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-11-29T00:27:45.162Z",
+    "dataAsOf": "2026-11-29T00:27:45.162Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及补体系统与子宫内膜异位症发病机制的关联：诊断潜力的系统综述、免疫检查点抑制剂相关肌炎-心肌炎-肌无力重叠综合征（IM3OS）的临床特征、免疫调节治疗及与致命结局相关因素：患者水平系统综述并附示例病例、动机性访谈与盆底肌训练对子宫内膜异位症女性性功能有效性的比较：一项活性对照随机试验。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43104876",
+        "pmid": "43104876",
+        "doi": "10.3389/fimmu.2026.1991241",
+        "title": "Linking the complement system to endometriosis pathogenesis: a systematic review of diagnostic potential.",
+        "abstract": "Endometriosis (EM) is a chronic gynecological disorder affecting roughly 5-10% of women in their reproductive age, with symptom onset often occurring during adolescence but diagnosis frequently delayed for several years. Its pathogenesis is multifactorial, involving immunological, hormonal, genetic, and environmental factors. Increasing evidence suggests that immune dysregulation, particularly involving the complement system, a key effector of innate immunity and mediator of inflammatory responses, contributes to EM pathogenesis by sustaining chronic inflammation, angiogenesis, and lesion development. This review summarizes the available evidence on the involvement of complement components in EM pathogenesis and evaluates their potential use as biomarkers. A systematic literature search was performed in PubMed, Scopus, and Embase following PRISMA guidelines, including all eligible studies published up to July 2026. After full-text screening, 64 of 652 studies were selected and included in the final analysis. Overall, evidence supported a predominant involvement of the alternative complement pathway in EM, with complement component C3 emerging as the most extensively investigated molecule (35/64 studies). Evidence for the classical and lectin pathways was comparatively limited and heterogeneous. Moreover, several complement regulators emerged as differentially expressed in transcriptomic studies of endometriotic lesions. Overall, complement dysregulation appeared to be predominantly localized to the lesion microenvironment, while evidence of systemic complement activation remained limited. C3, C7, and FH emerged as the most consistently dysregulated molecules and appeared to be promising candidates for a complement-based biomarker panel for EM. Further validation in well-characterized and independent cohorts is required to determine their diagnostic value.",
+        "journal": "Frontiers in immunology",
+        "authors": [
+          "Andrea Balduit",
+          "Chiara Agostinis",
+          "Gabriella Zito",
+          "Giovanni Di Lorenzo",
+          "Giuseppe Ricci",
+          "Paola Trevisiol",
+          "Roberta Bulla"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-13T00:00:00.000Z",
+        "activityAt": "2026-11-28T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43104876/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "补体系统与子宫内膜异位症发病机制的关联：诊断潜力的系统综述",
+          "researchQuestion": "补体成分是否参与子宫内膜异位症（EM）的发病机制，以及其作为生物标志物的潜在用途如何？",
+          "studyDesign": "系统综述，遵循PRISMA指南。",
+          "populationAndSample": "检索PubMed、Scopus和Embase截至2026年7月的文献；初筛652项研究，全文筛选后纳入64项研究。各研究样本量摘要未报告。",
+          "methods": "按PRISMA指南进行系统文献检索，纳入所有符合条件的研究，总结补体成分参与EM发病机制及其作为生物标志物的证据。",
+          "keyResults": "证据总体支持替代补体通路在EM中占主导作用，补体成分C3是研究最多的分子（35/64项研究）。经典通路和凝集素通路的证据相对有限且异质性较大。转录组研究中多种补体调节蛋白在子宫内膜异位病灶中差异表达。补体失调似乎主要局限于病灶微环境，而系统性补体激活的证据仍有限。C3、C7和FH是最一致失调的分子，似乎是有前景的基于补体的EM生物标志物组合候选。",
+          "limitations": "需要在特征明确且独立的队列中进一步验证以确定其诊断价值；经典通路和凝集素通路证据有限且异质性较大；系统性补体激活证据有限。",
+          "clinicalInterpretation": "该综述支持补体系统与EM发病机制相关，并提示C3、C7和FH作为生物标志物组合候选，但其诊断价值尚未确立，需独立队列验证；不能据此形成临床诊断或治疗指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "29531b14669f07bd1a2c075c4c6fb9dc11bc40387b9b205aabb5e4a041684b57"
+      },
+      {
+        "id": "pmid:43105108",
+        "pmid": "43105108",
+        "doi": "10.3389/fimmu.2026.1952848",
+        "title": "Clinical characteristics, immunomodulatory treatments and factors associated with fatal outcomes in immune checkpoint inhibitor-related myositis-myocarditis-myasthenia overlap syndrome (IM3OS): a patient-level systematic review with an illustrative case.",
+        "abstract": "OBJECTIVE: To characterize the clinical characteristics, immunomodulatory treatment patterns, and factors associated with fatal outcomes in immune checkpoint inhibitor-related myositis-myocarditis-myasthenia overlap syndrome (IM3OS).\nMETHODS: This PRISMA 2020-guided systematic review searched PubMed, Web of Science, and CNKI through July 20, 2026 (PROSPERO: CRD420261378477). Patient-level data from case reports and series were analyzed using univariate analyses and exploratory binary logistic regression, with peak creatine kinase included in sensitivity analyses. Immunomodulatory therapies beyond corticosteroids were also summarized.\nRESULTS: We included 107 reports comprising 129 patients. Median onset was 21 days after initial immune checkpoint inhibitor administration, and 89.9% developed IM3OS within the first two treatment cycles. IM3OS-related fatal outcomes were reported in 47 patients (36.4%). Among 114 patients with information on additional immunomodulatory treatment, intravenous immunoglobulin and plasma exchange were reported in 91 and 44 patients, respectively; conventional immunosuppressants and mechanism-targeted therapies were also used. In model 1 (n=86), older age (OR per year, 1.119; 95% CI, 1.049-1.194) and higher peak cardiac troponin I (OR per tenfold increase, 2.427; 95% CI, 1.182-4.984) were associated with fatal outcomes. Associations persisted in model 2 (n=55), whereas the association with methylprednisolone pulse-dose category remained uncertain (≥1,000 versus 500 mg/day: OR, 2.979; 95% CI, 0.517-17.158). Peak creatine kinase was not independently associated with outcome. An illustrative pembrolizumab-associated case in recurrent endometrial cancer demonstrated that biochemical improvement preceded functional recovery.\nCONCLUSION: Older age and higher peak cardiac troponin I were associated with fatal outcomes in exploratory analyses. Optimal methylprednisolone pulse dosing and the relative efficacy of different immunomodulatory therapies remain undetermined. Early multisystem assessment and individualized immunomodulatory management are warranted.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO/view/CRD420261378477, identifier CRD420261378477.",
+        "journal": "Frontiers in immunology",
+        "authors": [
+          "Chen Lv",
+          "Chunhong Rong",
+          "Fang Zhao",
+          "Jing Liang",
+          "Shengdi Hou",
+          "Shuang Yang",
+          "Wendi Pei",
+          "Yuting Liu"
+        ],
+        "publicationTypes": [
+          "Case Reports",
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-13T00:00:00.000Z",
+        "activityAt": "2026-11-28T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43105108/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "免疫检查点抑制剂相关肌炎-心肌炎-肌无力重叠综合征（IM3OS）的临床特征、免疫调节治疗及与致命结局相关因素：患者水平系统综述并附示例病例",
+          "researchQuestion": "IM3OS的临床特征、免疫调节治疗模式及与致命结局相关的因素是什么？",
+          "studyDesign": "遵循PRISMA 2020的患者水平系统综述，附示例病例；PROSPERO注册号CRD420261378477。",
+          "populationAndSample": "纳入107篇报告，共129例患者；其中114例有额外免疫调节治疗信息。另附一例复发性子宫内膜癌患者接受帕博利珠单抗相关的示例病例。",
+          "methods": "检索PubMed、Web of Science和CNKI截至2026年7月20日的文献；分析病例报告和病例系列的患者水平数据，采用单变量分析和探索性二元logistic回归，并将峰值肌酸激酶纳入敏感性分析；总结糖皮质激素以外的免疫调节治疗。",
+          "keyResults": "中位起病时间为首次免疫检查点抑制剂给药后21天，89.9%的患者在前两个治疗周期内发生IM3OS。报告IM3OS相关致命结局47例（36.4%）。在有额外免疫调节治疗信息的114例中，静脉注射免疫球蛋白和血浆置换分别报告于91例和44例；也使用了传统免疫抑制剂和机制靶向治疗。模型1（n=86）中，年龄较大（每岁OR 1.119；95% CI 1.049-1.194）和较高的峰值心肌肌钙蛋白I（每增加10倍OR 2.427；95% CI 1.182-4.984）与致命结局相关。模型2（n=55）中这些关联持续存在，而甲泼尼龙冲击剂量类别与致命结局的关联仍不确定（≥1,000 mg/天 vs 500 mg/天：OR 2.979；95% CI 0.517-17.158）。峰值肌酸激酶与结局无独立关联。示例病例显示生化改善先于功能恢复。",
+          "limitations": "为探索性分析；最佳甲泼尼龙冲击剂量及不同免疫调节治疗的相对疗效仍未确定；证据来自病例报告和病例系列。",
+          "clinicalInterpretation": "探索性分析提示年龄较大和较高峰值心肌肌钙蛋白I与IM3OS致命结局相关，但不能推断因果关系；最佳激素冲击剂量及不同免疫调节治疗相对疗效尚未确定。作者提出应进行早期多系统评估和个体化免疫调节管理，但该结论不构成指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "98da43489a3af9cd180d9c40f0d97961b1c5fd39c6c42051bffd35d39457178c"
+      },
+      {
+        "id": "pmid:43104364",
+        "pmid": "43104364",
+        "doi": "10.1186/s12905-026-04856-7",
+        "title": "Comparative effectiveness of motivational interviewing versus pelvic floor muscle training on sexual function in women with endometriosis: an active-controlled randomized trial.",
+        "abstract": "BACKGROUND: Endometriosis profoundly impairs sexual function in women. Despite evidence supporting motivational interviewing (MI) and pelvic floor muscle training (PFMT) separately, no study has directly compared these two approaches on sexual function in endometriosis. This trial compared the effectiveness of MI versus PFMT on sexual function in women with endometriosis.\nMETHODS: This parallel-group, active-controlled randomized trial was conducted at Baghaeipour Clinic, Yazd, Iran (October 2024 - April 2025). Sixty women with endometriosis (30 per group) were randomly assigned to six weekly 90‑minute sessions of MI or PFMT delivered virtually. Both groups received routine care including lubricant gel. Sexual function was measured using the Female Sexual Function Index (FSFI) at baseline (T0), immediately post‑intervention (week 6, T1), and two months after intervention completion (week 14, T2). Data were analyzed using independent t‑tests, Chi‑square tests, and repeated‑measures ANOVA.\nRESULTS: Fifty‑four participants (27 per group) completed the study. Both groups were homogeneous at baseline. In the MI group, mean FSFI scores improved from baseline to T1 (17.82 ± 6.80 to 22.07 ± 7.41, p < 0.001) and to T2 (26.10 ± 3.35, p < 0.001), with sustained improvement from T1 to T2 (p < 0.001). In the PFMT group, scores improved from baseline to T1 (17.07 ± 6.04 to 23.43 ± 5.28, p < 0.001) and to T2 (24.30 ± 5.62, p < 0.001), but the T1‑to‑T2 change was not significant (p = 0.466). No significant between‑group differences were found at any time point (p > 0.05). Time had a significant effect (p < 0.001), but neither group (p = 0.880) nor time‑group interaction (p = 0.418) was significant.\nCONCLUSION: Both motivational interviewing and pelvic floor muscle training were associated with improved sexual function in women with endometriosis. No statistically significant difference was observed between the interventions. Both approaches offer non-invasive, complementary options for managing endometriosis-related sexual dysfunction, though further large-scale research is needed to confirm these findings and establish comparative long-term efficacy.\nTRIAL REGISTRATION: This research was registered in the Iranian Registry of Clinical Trials (IRCT20240623062218N1) on 2024-09-14.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Atiyeh Javaheri",
+          "Fatemeh ZareMobini",
+          "Mohammadtaghi Sarebanhassanabadi",
+          "Tahmineh Farajkhoda",
+          "Zahra Raeisian"
+        ],
+        "publicationTypes": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-09-07T00:00:00.000Z",
+        "activityAt": "2026-11-28T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43104364/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 98.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "动机性访谈与盆底肌训练对子宫内膜异位症女性性功能有效性的比较：一项活性对照随机试验",
+          "researchQuestion": "动机性访谈（MI）与盆底肌训练（PFMT）对子宫内膜异位症女性性功能的有效性如何比较？",
+          "studyDesign": "平行组、活性对照随机试验；伊朗临床试验注册号IRCT20240623062218N1。",
+          "populationAndSample": "在伊朗亚兹德Baghaeipour诊所开展（2024年10月至2025年4月）；60名子宫内膜异位症女性随机分为两组，每组30人；54人完成研究（每组27人）。",
+          "methods": "两组分别接受每周一次、共6次、每次90分钟的线上MI或PFMT，均接受包括润滑凝胶在内的常规护理。采用女性性功能指数（FSFI）在基线（T0）、干预结束时（第6周，T1）和干预结束后2个月（第14周，T2）测量性功能；使用独立t检验、卡方检验和重复测量ANOVA分析。",
+          "keyResults": "两组基线同质。MI组平均FSFI评分从基线17.82 ± 6.80改善至T1的22.07 ± 7.41（p < 0.001），并改善至T2的26.10 ± 3.35（p < 0.001），T1至T2持续改善（p < 0.001）。PFMT组从基线17.07 ± 6.04改善至T1的23.43 ± 5.28（p < 0.001），并改善至T2的24.30 ± 5.62（p < 0.001），但T1至T2变化不显著（p = 0.466）。任一时点均未发现显著组间差异（p > 0.05）。时间效应显著（p < 0.001），但组别效应（p = 0.880）和时间-组别交互作用（p = 0.418）均不显著。",
+          "limitations": "需要进一步大规模研究确认这些发现并建立比较性长期疗效；60名随机参与者中54人完成研究。",
+          "clinicalInterpretation": "MI和PFMT均与子宫内膜异位症女性性功能改善相关，两种干预之间未观察到统计学显著差异；二者可为子宫内膜异位症相关性功能障碍提供非侵入性、互补性的选择，但尚需更大规模研究确认并评估长期比较疗效。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "9bfb077d001d31c04403dbd24e067c5e19b97c6965fe0a44b85374c3b6093c7f"
+      },
+      {
+        "id": "pmid:43101232",
+        "pmid": "43101232",
+        "doi": "10.3389/fimmu.2026.1830987",
+        "title": "Peripheral T-helper 17 and regulatory T-cell frequencies in preeclampsia: a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Preeclampsia is associated with immune dysregulation, but reported alterations in circulating T helper 17 (Th17) and regulatory T (Treg) cells vary across studies. We systematically evaluated peripheral Th17 and Treg relative frequencies and the Th17/Treg ratio in women with preeclampsia.\nMETHODS: PubMed, Embase, and Web of Science were searched from inception through September 15, 2026 for observational studies providing case-control comparisons of peripheral-blood Th17 or Treg frequencies between women with preeclampsia and healthy pregnant controls. Standardized mean differences (SMDs) with 95% confidence intervals (CIs) were pooled using inverse-variance random-effects models. Canonical phenotype definitions were used for the primary analyses, with broader phenotype definitions examined in sensitivity analyses.\nRESULTS: Twenty-two studies were included. In the strict primary analyses, women with preeclampsia had higher peripheral Th17 relative frequencies (12 datasets; SMD = 0.78, 95% CI 0.57 to 0.99; I² = 28%), lower Treg relative frequencies (10 datasets; SMD = -1.03, 95% CI -1.57 to -0.49; I² = 88%), and a higher Th17/Treg ratio (4 datasets; SMD = 1.23, 95% CI 0.78 to 1.68; I² = 54%). Broader-phenotype sensitivity analyses showed the same direction of association. Leave-one-out and alternative statistical-method sensitivity analyses did not materially change the direction of the pooled estimates.\nCONCLUSIONS: Established preeclampsia is associated with higher circulating Th17 relative frequencies, lower Treg relative frequencies, and a higher Th17/Treg ratio. These findings support an association with altered peripheral immune-cell balance but do not establish causality, predictive utility, or T-cell functional impairment.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/prospero/, identifier CRD42024606041.",
+        "journal": "Frontiers in immunology",
+        "authors": [
+          "Bo Wang",
+          "Fuju Wu",
+          "Yang Li",
+          "Yuan Tian"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-12T00:00:00.000Z",
+        "activityAt": "2026-11-27T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43101232/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 11.25,
+          "recency": 7.5,
+          "total": 93.75,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "子痫前期患者外周血辅助性T17细胞与调节性T细胞频率：系统综述与荟萃分析",
+          "researchQuestion": "子痫前期女性外周血Th17和Treg相对频率及Th17/Treg比值如何？",
+          "studyDesign": "系统综述与荟萃分析，纳入观察性研究；PROSPERO注册号CRD42024606041。",
+          "populationAndSample": "纳入22项提供子痫前期女性与健康孕妇对照之间外周血Th17或Treg频率病例对照比较的观察性研究；总样本量摘要未报告。",
+          "methods": "检索PubMed、Embase和Web of Science自建库至2026年9月15日的文献；采用逆方差随机效应模型合并标准化均数差（SMD）及95%置信区间（CI）。主要分析采用经典表型定义，敏感性分析采用更宽泛的表型定义。",
+          "keyResults": "严格主要分析中，子痫前期女性外周血Th17相对频率较高（12个数据集；SMD = 0.78，95% CI 0.57至0.99；I² = 28%），Treg相对频率较低（10个数据集；SMD = -1.03，95% CI -1.57至-0.49；I² = 88%），Th17/Treg比值较高（4个数据集；SMD = 1.23，95% CI 0.78至1.68；I² = 54%）。更宽泛表型的敏感性分析显示相同方向的关联。留一法及替代统计方法的敏感性分析未实质性改变合并估计的方向。",
+          "limitations": "这些发现支持与异常外周免疫细胞平衡相关，但不能确立因果关系、预测效用或T细胞功能受损；Treg分析的异质性较高（I² = 88%）。",
+          "clinicalInterpretation": "已建立的子痫前期与较高外周Th17相对频率、较低Treg相对频率及较高Th17/Treg比值相关；该关联不能推断因果关系或预测价值，也不能据此形成临床指南或治疗指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "50acba53716d7fb63020f6bb3730df24226c123406674f1d30eae04855a6b360"
+      },
+      {
+        "id": "pmid:43103105",
+        "pmid": "43103105",
+        "doi": "10.1016/j.canrad.2026.104934",
+        "title": "Adaptive external beam radiotherapy for cervical cancer: Current evidence and future perspectives.",
+        "abstract": "Adaptive radiotherapy has emerged as a logical response to one of the major challenges of external beam radiotherapy for cervical cancer: substantial anatomical changes occurring throughout treatment. Interfraction organ motion and tumor regression are frequent and often pronounced, while conventional population-based margins cannot fully accommodate these variations without compromising either target coverage or normal-tissue sparing. This narrative review examines the rationale, technical implementation, and current evidence for adaptive external beam radiotherapy; brachytherapy is beyond the scope of the present review. Adaptive strategies can be broadly categorized into three approaches: offline replanning, online plan-of-the-day (library-based) selection, and daily online reoptimization using cone-beam computed tomography, fan-beam computed tomography, or magnetic resonance imaging. Across all modalities, adaptation consistently improves or preserves target coverage while reducing the volume of irradiated healthy tissue. The magnitude of organ-at-risk sparing appears to follow a gradient, being most consistently demonstrated for the bladder, more variable for the rectum, and potentially greatest, although less well documented, for the bowel and sigmoid colon. Despite these consistently favorable dosimetric findings, robust clinical evidence remains limited. To date, no randomized study has demonstrated a survival advantage, and data on toxicity reduction remain heterogeneous and largely derived from small or retrospective cohorts. In addition, several practical challenges continue to hinder widespread implementation, including increased treatment times, greater workflow complexity, substantial resource requirements, and the reliability of automated or online contouring. Consequently, adaptive external beam radiotherapy should be regarded as a technically and dosimetrically mature approach whose true clinical benefit has yet to be established in prospective studies. Ongoing randomized trials, particularly ARTIA-Cervix, are expected to provide the high-level evidence needed to determine whether the dosimetric advantages of adaptive radiotherapy translate into meaningful improvements in toxicity, and possibly survival.",
+        "journal": "Cancer radiotherapie : journal de la Societe francaise de radiotherapie oncologique",
+        "authors": [
+          "Alizée Renan",
+          "Claire Charra-Brunaud",
+          "Elaine Limkin",
+          "Jean-François Py",
+          "Marie Bruand",
+          "Sophie Espenel",
+          "Sophie Renard"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "activityAt": "2026-11-28T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103105/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "宫颈癌自适应外照射放疗：当前证据与未来展望",
+          "researchQuestion": "宫颈癌自适应外照射放疗的依据、技术实施和当前证据如何？",
+          "studyDesign": "叙述性综述；摘要未报告系统检索方法。",
+          "populationAndSample": "摘要未报告具体研究人群或样本量；本综述不涉及近距离放疗。",
+          "methods": "叙述性综述，评估自适应外照射放疗的依据、技术实施和当前证据；将自适应策略分为离线再计划、在线基于库的每日计划选择，以及使用锥形束CT、扇形束CT或MRI的每日在线再优化。",
+          "keyResults": "在所有模式中，自适应均持续改善或保持靶区覆盖，同时减少受照健康组织体积。危及器官保护幅度似乎呈梯度：膀胱最一致，直肠更可变，肠道和乙状结肠可能最大但记录较少。尽管剂量学结果持续有利，稳健的临床证据仍有限；迄今尚无随机研究显示生存优势，毒性降低数据仍异质且主要来自小型或回顾性队列。实际挑战包括治疗时间增加、流程复杂性增加、资源需求大以及自动或在线勾画可靠性。ARTIA-Cervix等正在进行的随机试验有望提供高水平证据。",
+          "limitations": "尚无随机研究证明生存优势；毒性数据异质且主要来自小型或回顾性队列；存在治疗时间、流程复杂性、资源需求和自动/在线勾画可靠性等实施挑战。",
+          "clinicalInterpretation": "自适应外照射放疗在技术和剂量学上较成熟，但其真实临床获益尚未在前瞻性研究中确立；需等待正在进行的随机试验判断剂量学优势能否转化为毒性乃至生存的改善。该结论不构成临床指南或治疗指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "69ad520b3d145830914c164f2010af8f88a04189da72de8de4c900c066af09eb"
+      }
+    ]
+  }
+}
