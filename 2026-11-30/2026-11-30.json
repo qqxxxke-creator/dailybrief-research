@@ -1,0 +1,262 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-11-29T23:58:26.673Z",
+    "dataAsOf": "2026-11-29T23:58:26.673Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及细胞因子诱导的杀伤（CIK）细胞治疗在乳腺癌、卵巢癌和宫颈癌中的应用：临床证据系统综述及新兴机会、合并胎儿生长受限的妊娠中药物药代动力学、纵向血浆代谢组学识别晚期卵巢癌早期复发和铂类耐药的代谢特征。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43106628",
+        "pmid": "43106628",
+        "doi": "10.1186/s12885-026-17219-0",
+        "title": "Cytokine-induced killer (CIK) cell therapy in breast, ovarian, and cervical cancer: a systematic review of clinical evidence with emerging opportunities.",
+        "abstract": "BACKGROUND: Cytokine-induced killer (CIK) cell therapy, a form of adoptive immunotherapy, is gaining increasing attention and has been explored in multiple tumor types. This systematic review highlights the current clinical evidence for CIK-based therapies in breast, ovarian, and cervical cancer.\nMETHODS: A PubMed search (up to August 2025) identified clinical studies on CIK or DC-CIK therapies in ovarian, cervical, and breast cancers, including a total of 14 studies with 2,650 patients. Methodological quality and risk of bias were appraised using design-specific JBI Critical Appraisal Tools.\nRESULTS: CIK therapy, especially when combined with standard treatments, was associated with improved survival outcomes and immune responses in a predominantly retrospective evidence base, with mostly mild and manageable side effects. Breast cancer represents the largest evidence base, with the greatest number of studies and patients.\nCONCLUSIONS: Overall, CIK therapy holds potential across the malignancies included in this review, though additional trials are required to optimize treatment and combinations. With the recent establishment of the International Society of CIK Cells (ISCC), further advances in CIK-based cancer immunotherapy are anticipated.",
+        "journal": "BMC cancer",
+        "authors": [
+          "Alexander Mustea",
+          "Hanna Strauch",
+          "Ingo G H Schmidt-Wolf"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-12T00:00:00.000Z",
+        "activityAt": "2026-11-29T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106628/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "细胞因子诱导的杀伤（CIK）细胞治疗在乳腺癌、卵巢癌和宫颈癌中的应用：临床证据系统综述及新兴机会",
+          "researchQuestion": "CIK细胞疗法（一种过继性免疫治疗）在乳腺癌、卵巢癌和宫颈癌中的当前临床证据如何？",
+          "studyDesign": "系统综述",
+          "populationAndSample": "通过PubMed检索（截至2025年8月）纳入14项关于CIK或DC-CIK治疗卵巢癌、宫颈癌和乳腺癌的临床研究，共2,650例患者。",
+          "methods": "PubMed检索截至2025年8月；纳入CIK或DC-CIK治疗卵巢癌、宫颈癌和乳腺癌的临床研究；使用针对不同研究设计的JBI关键评估工具评价方法学质量和偏倚风险。",
+          "keyResults": "CIK治疗，尤其是与标准治疗联合时，与生存结局和免疫反应的改善相关；证据基础以回顾性研究为主；副作用大多轻微且可控。乳腺癌的证据基础最大，研究数量和患者数量最多。",
+          "limitations": "证据基础以回顾性研究为主；摘要指出仍需更多试验以优化治疗及联合方案；其他局限性摘要未报告。",
+          "clinicalInterpretation": "提示CIK治疗在纳入的三种妇科恶性肿瘤中具有潜力，尤其与标准治疗联合时与生存结局和免疫反应改善相关；但该结论基于以回顾性研究为主的证据，仍需进一步试验验证，不能据此形成临床推荐。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "ef23853c87f1ca59400ed4a4774de4056266ce7115299872e64c2b6eec21b234"
+      },
+      {
+        "id": "pmid:43106416",
+        "pmid": "43106416",
+        "doi": "10.1007/s40262-026-01736-z",
+        "title": "Pharmacokinetics of Drugs in Pregnancies Complicated by Fetal Growth Restriction.",
+        "abstract": "BACKGROUND AND OBJECTIVE: Fetal growth restriction (FGR) is associated with placental and fetal pathophysiological changes that may alter drug pharmacokinetics (PK). Pregnant women are structurally excluded from clinical PK research, and dosing recommendations are extrapolated from nonpregnant adults, leaving evidence-based dosing absent particularly in FGR, where placental dysfunction may unpredictably alter drug disposition. The aim of this systematic review is to evaluate the impact of FGR on maternal and fetal drug PK.\nMETHODS: A systematic review was conducted on 8 October 2026 using PubMed/MEDLINE and Embase. Eligible studies included pregnant women with FGR reporting at least one quantitative PK or exposure outcome.\nRESULTS: Of the 7864 records identified, only one study met the inclusion criteria, evaluating tadalafil PK in five pregnancies (four with FGR and one with preeclampsia). However, the mixed cohort precludes attribution of the findings to FGR alone. Compared with nonpregnant adults, the area under the concentration-time curve from 0 to 24 h was 54.9% lower, apparent oral clearance was 65.2% higher, terminal half-life was 25.7% shorter, peak plasma concentration was 13.0% lower, apparent volume of distribution at steady state was 23.0% higher, and time to peak plasma concentration was 100.0% longer. No FGR-specific PK data were identified for any other drug class.\nCONCLUSIONS: PK evidence in FGR is critically limited, with only a single eligible study available. Dedicated PK studies in well-characterized FGR populations are urgently needed.",
+        "journal": "Clinical pharmacokinetics",
+        "authors": [
+          "Arno R Bourgonje",
+          "Cristina Poshnjari",
+          "Femke A Elzinga",
+          "Marjon Feenstra",
+          "Martin F Bourgonje",
+          "Paola Mian",
+          "Sanne J Gordijn"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-28T00:00:00.000Z",
+        "activityAt": "2026-11-29T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106416/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 11.25,
+          "recency": 10,
+          "total": 96.25,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "合并胎儿生长受限的妊娠中药物药代动力学",
+          "researchQuestion": "胎儿生长受限（FGR）对母体和胎儿药物药代动力学（PK）有何影响？",
+          "studyDesign": "系统综述",
+          "populationAndSample": "2026年10月8日检索PubMed/MEDLINE和Embase，共识别7,864条记录，仅1项研究符合纳入标准；该研究评估他达拉非在5例妊娠中的PK（4例FGR、1例子痫前期）。",
+          "methods": "系统综述；纳入报告至少一项定量PK或暴露结局的FGR孕妇研究。",
+          "keyResults": "仅1项研究符合纳入标准。该研究为混合队列（4例FGR和1例子痫前期），无法将结果单独归因于FGR。与非妊娠成人相比，0至24小时浓度-时间曲线下面积低54.9%，表观口服清除率高65.2%，终末半衰期短25.7%，血浆峰浓度低13.0%，稳态表观分布容积高23.0%，达峰时间延长100.0%。未发现其他任何药物类别的FGR特异性PK数据。",
+          "limitations": "仅1项研究符合纳入标准；该研究为混合队列，无法将结果单独归因于FGR；未发现其他药物类别的FGR特异性PK数据。",
+          "clinicalInterpretation": "FGR的PK证据极其有限，现有数据来自混合队列，不能直接用于FGR的剂量推荐；亟需在特征明确的FGR人群中开展专门PK研究。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "59301d8fabc95f95096342fdf530fe67d3d5352390f385844a60cc610cad4417"
+      },
+      {
+        "id": "pmid:43106290",
+        "pmid": "43106290",
+        "doi": "10.1007/s11306-026-02567-6",
+        "title": "Longitudinal plasma metabolomics identifies metabolic signatures of early recurrence and platinum resistance in advanced ovarian cancer.",
+        "abstract": "OBJECTIVES: To identify plasma metabolic signatures associated with early recurrence and platinum resistance in advanced ovarian cancer using longitudinal nuclear magnetic resonance (NMR)-based metabolomics combined with multivariate modelling and machine learning.\nMETHODS: Plasma samples from thirty-six patients undergoing upfront cytoreductive surgery and platinum-based chemotherapy for advanced ovarian cancer were prospectively collected within a clinical trial cohort from pre-surgery to one-year follow-up at five predefined timepoints: (A) at surgical incision (preoperatively), (B) at surgical closure (postoperatively), (C) prior to the first cycle of adjuvant chemotherapy (pre-chemotherapy), (D) prior to the final chemotherapy cycle, and (E) one year after surgery. Repeated-measures ANOVA simultaneous component analysis (RM-ASCA + ) was used to characterize longitudinal metabolic trajectories. XGBoost machine learning models and logistic regression analyses were applied to evaluate the association of metabolic profiles with early recurrence (within 18 months) and platinum resistance.\nRESULTS: From plasma samples, we identified through multivariate analyses (RM-ASCA + ) divergent longitudinal metabolic trajectories between recurrence and non-recurrence patients where low methanol and high isoleucine were significantly associated with early recurrence in adjusted models. Individual post-surgery metabolites, notably methanol, pyruvate, alanine, and isoleucine, improved early recurrence prediction beyond a clinical baseline model (clinical-only AUC = 0.74; best combined AUC = 0.83), consistent with the moderate discriminatory performance of the overall XGBoost prediction model based on post-surgery metabolic profile (AUC = 0.72). Pre-chemotherapy profiles distinguished platinum-resistant from platinum-sensitive patients, with phenylalanine, proline-betaine, and 3-phosphoglyceric acid emerging as significantly associated with platinum resistance. Several metabolites such as methanol, D-mannose and phenylalanine correlate with host-microbiome activity and immune modulation pathways.\nCONCLUSION: Longitudinal plasma NMR metabolomics identified distinct perioperative metabolic signatures associated with early recurrence and platinum resistance in advanced ovarian cancer. These findings support the potential of minimally invasive metabolic profiling for early treatment stratification and warrant validation in larger independent cohorts.",
+        "journal": "Metabolomics : Official journal of the Metabolomic Society",
+        "authors": [
+          "Guro F Giskeødegård",
+          "Johan A Westerhuis",
+          "Kaisa Lehti",
+          "May-Britt Tessem",
+          "Nina Groes Kofoed",
+          "Okan Gultekin",
+          "Sahar Salehi",
+          "Victoire Bondeville"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-28T00:00:00.000Z",
+        "activityAt": "2026-11-29T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106290/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "纵向血浆代谢组学识别晚期卵巢癌早期复发和铂类耐药的代谢特征",
+          "researchQuestion": "能否通过纵向NMR血浆代谢组学识别与晚期卵巢癌早期复发和铂类耐药相关的代谢特征？",
+          "studyDesign": "前瞻性收集血浆样本的纵向代谢组学研究（样本来自一项临床试验队列），结合多变量建模和机器学习。",
+          "populationAndSample": "36例接受初次肿瘤细胞减灭术和铂类化疗的晚期卵巢癌患者；从术前至术后1年随访，在5个预设时间点采集血浆：手术切开时（术前）、手术关闭时（术后）、辅助化疗第一周期前（化疗前）、末次化疗周期前、术后1年。",
+          "methods": "采用基于核磁共振（NMR）的血浆代谢组学；用重复测量方差分析同时成分分析（RM-ASCA+）刻画纵向代谢轨迹；用XGBoost机器学习模型和逻辑回归分析评估代谢特征与18个月内早期复发及铂类耐药的关联。",
+          "keyResults": "多变量分析显示，复发与非复发患者的纵向代谢轨迹存在差异；在校正模型中，低甲醇和高异亮氨酸与早期复发显著相关。术后单个代谢物（尤其是甲醇、丙酮酸、丙氨酸和异亮氨酸）在临床基线模型之上改善了早期复发预测（仅临床模型AUC=0.74；最佳联合AUC=0.83），这与基于术后代谢谱的XGBoost总体预测模型的中等判别性能一致（AUC=0.72）。化疗前代谢谱可区分铂耐药与铂敏感患者，苯丙氨酸、脯氨酸-甜菜碱和3-磷酸甘油酸与铂类耐药显著相关。甲醇、D-甘露糖和苯丙氨酸等若干代谢物与宿主-微生物组活性及免疫调节通路相关。",
+          "limitations": "样本量为36例；作者指出需要在更大独立队列中验证；其他局限性摘要未报告。",
+          "clinicalInterpretation": "提示微创代谢谱分析在晚期卵巢癌早期治疗分层中的潜力；这些属于探索性关联发现，需在独立队列中验证，尚不能据此改变临床实践。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "8e1359a4e1aa865cfd0f4c68c0d7c647cb170c5c46b1bc7a239cc65cccf7fe00"
+      },
+      {
+        "id": "pmid:43106355",
+        "pmid": "43106355",
+        "doi": "10.1007/s10637-026-01637-9",
+        "title": "Chidamide restrains epithelial ovarian cancer progression via the p21/CDK4 axis in a largely p53-dispensable manner.",
+        "abstract": "The high recurrence and chemoresistance in epithelial ovarian cancer (EOC) necessitate effective targeted interventions. This study investigated the prognostic significance of Class I histone deacetylases (HDAC1/2) and evaluated the antitumor efficacy of the subtype-selective HDAC inhibitor chidamide across heterogeneous EOC models. Bioinformatic analysis correlated elevated HDAC1/2 expression with poor clinical survival. Functionally, chidamide suppressed proliferation, reduced clonogenic survival, and induced apoptosis in A2780 and HEY cells. Mechanistically, chidamide induced cell-line-specific cell cycle arrest: a G0/G1 blockade in A2780 cells and dual G1/S and G2/M arrest in HEY cells. Temporal profiling showed that p21 upregulation and CDK4 repression occurred early (12-24 h) and preceded the onset of significant apoptosis, establishing cell-cycle perturbation as an initiating event. Critically, targeted siRNA silencing of TP53 reduced basal p21 levels, yet chidamide retained a robust capacity to induce p21 transactivation (~ 3.3-fold) and concomitantly repressed CDK4, demonstrating that intact p53 is largely dispensable for this p21/CDK4 cascade activation. While individual knockdown of HDAC1 or HDAC2 partially phenocopied drug efficacy, concurrent pharmacological inhibition conferred superior tumor suppression. In vivo, chidamide restricted A2780 xenograft growth without overt systemic toxicity. Collectively, these findings suggest that chidamide modulates the p21/CDK4 axis to restrain EOC progression in a largely p53-dispensable manner, providing a mechanistic rationale for utilizing Class I HDAC inhibitors in EOC harboring compromised p53 signaling.",
+        "journal": "Investigational new drugs",
+        "authors": [
+          "Guangying Shao",
+          "Hongluan Mao",
+          "Jing Zhao",
+          "Peishu Liu",
+          "Tianqi Li",
+          "Xiaonan Fan",
+          "Xiaoxuan Xu",
+          "Xuan Li",
+          "Xuan Wei"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-28T00:00:00.000Z",
+        "activityAt": "2026-11-29T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106355/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "Chidamide通过p21/CDK4轴抑制上皮性卵巢癌进展，在很大程度上不依赖p53",
+          "researchQuestion": "I类组蛋白去乙酰化酶（HDAC1/2）在上皮性卵巢癌（EOC）中的预后意义如何？亚型选择性HDAC抑制剂chidamide在异质性EOC模型中的抗肿瘤疗效及机制是什么？",
+          "studyDesign": "实验性临床前研究，包括生物信息学分析、细胞功能实验和体内异种移植实验。",
+          "populationAndSample": "A2780和HEY上皮性卵巢癌细胞系；A2780异种移植模型。具体细胞实验重复次数及动物数量摘要未报告。",
+          "methods": "生物信息学分析HDAC1/2表达与临床生存的关联；用chidamide处理细胞，检测增殖、克隆存活和凋亡；进行细胞周期分析；进行时序分析；用靶向siRNA沉默TP53；分别敲低HDAC1或HDAC2；进行体内A2780异种移植实验。",
+          "keyResults": "生物信息学分析显示HDAC1/2表达升高与较差的临床生存相关。Chidamide抑制A2780和HEY细胞增殖、减少克隆存活并诱导凋亡。机制上，chidamide诱导细胞系特异的细胞周期阻滞：A2780为G0/G1阻滞，HEY为G1/S和G2/M双阻滞。时序分析显示p21上调和CDK4抑制出现较早（12-24小时），并先于显著凋亡的发生，提示细胞周期扰动是起始事件。靶向siRNA沉默TP53降低了基础p21水平，但chidamide仍能强效诱导p21反式激活（约3.3倍），并同时抑制CDK4，表明完整的p53对于该p21/CDK4级联激活在很大程度上并非必需。单独敲低HDAC1或HDAC2可部分模拟药物疗效，而同时进行药理抑制则带来更优的肿瘤抑制。体内实验中，chidamide限制A2780异种移植瘤生长，且无明显全身毒性。",
+          "limitations": "摘要未报告具体样本量、动物数量及其他研究局限性。",
+          "clinicalInterpretation": "提示chidamide通过p21/CDK4轴以 largely p53非依赖方式抑制EOC进展，为在p53信号受损的EOC中使用I类HDAC抑制剂提供了机制依据；该证据属临床前研究，尚不能转化为临床推荐。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "f48b9afad60cdd6c515ceca7cb07888bfe286317e63208ec6a2f9e9b25ecac60"
+      },
+      {
+        "id": "pmid:43106405",
+        "pmid": "43106405",
+        "doi": "10.1007/s11013-026-10035-y",
+        "title": "Bodies Under-Studied, Bodies Pathologized, Bodies in Pain: Using the Three Bodies Framework to Understand the Syndemic Effects of Gender, Invisibility, and Chronicity for Sufferers of Endometriosis.",
+        "abstract": "Chronic gynecological conditions such as endometriosis have been systematically dismissed and ignored; all part of a larger legacy of invisibility of female reproductive anatomy in biomedicine. This paper examines how chronic, menstrual, and often invisible pain from endometriosis unsettles the dualistic categories-mind/body, healthy/sick, chronic/acute-that structure biomedical thought. Drawing from the clinical life histories of forty sufferers of endometriosis, this study illuminates how they first normalize their pain within families and their communities, and then struggle to have it acknowledged by friends, family, and clinicians, often facing dismissal, gaslighting, and years of diagnostic delay. Using Scheper-Hughes and Lock's three bodies framework, I trace how endometriosis pain is felt, embodied, and communicated through menstruation's long history as a symbolically polluting and pathologized process. I argue that endometriosis sufferers occupy a triply liminal state-pain that is chronic, invisible, and specific to reproductive bodies-producing syndemic effects. Understanding this triple threat of liminality is the first step to imagining a better system of care. I consider body praxis for bridging the mind/body divide in clinical care and consider what medical anthropology can contribute to medical education and practice around menstrual and pelvic pain.",
+        "journal": "Culture, medicine and psychiatry",
+        "authors": [
+          "Sarah A Smith"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-28T00:00:00.000Z",
+        "activityAt": "2026-11-29T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106405/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "被研究不足的身体、被病理化的身体、疼痛中的身体：使用三身体框架理解子宫内膜异位症患者中性别、不可见性和慢性化的协同流行效应",
+          "researchQuestion": "子宫内膜异位症慢性、不可见且常被忽视的疼痛如何扰乱生物医学的心/身、健康/疾病、慢性/急性二元分类？性别、不可见性和慢性化如何对患者产生协同流行（syndemic）效应？",
+          "studyDesign": "定性研究（医学人类学），基于临床生命史分析。",
+          "populationAndSample": "40名子宫内膜异位症患者。",
+          "methods": "分析40名患者的临床生活史；采用Scheper-Hughes和Lock的“三身体”框架，考察疼痛如何被感受、体现和传达；讨论身体实践（body praxis）以弥合临床照护中的心/身分歧。",
+          "keyResults": "患者首先在家庭和社区中将其疼痛正常化，随后难以让朋友、家人和临床医生承认这种疼痛，常面临忽视、煤气灯效应和多年诊断延迟。子宫内膜异位症疼痛通过月经长期以来作为象征性污染和病理化过程的歷史被感受、体现和传达。作者提出，子宫内膜异位症患者处于三重阈限状态，即疼痛是慢性的、不可见的且为生殖身体所特有，从而产生协同流行效应。",
+          "limitations": "摘要未报告研究局限性。",
+          "clinicalInterpretation": "理解这种三重阈限是想象更好照护体系的第一步；提示医学人类学可贡献于围绕月经和盆腔疼痛的医学教育与临床实践，并需关注诊断延迟和忽视问题；摘要未报告具体干预效果。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "0fef7624fab552ab7862ea5679f707e2a2c367ff113e01f64fc406725552cc90"
+      }
+    ]
+  }
+}
