@@ -1,0 +1,296 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-01T04:56:30.390Z",
+    "dataAsOf": "2026-12-01T04:56:30.390Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及尼日利亚卵巢癌的疾病负担、组织病理学模式与临床表现：系统评价与Meta分析、基于健康行动过程取向的妊娠期糖尿病体力活动干预：一项随机临床试验、精液微生物群失调与炎性细胞因子在男性不育中的作用：系统评价与计算机通路分析。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43112010",
+        "pmid": "43112010",
+        "doi": "10.31557/apjcp.2026.27.11.3983",
+        "title": "Burden, Histopathological Patterns, and Clinical Presentation of Ovarian Cancer in Nigeria: A Systematic Review and Meta-Analysis.",
+        "abstract": "OBJECTIVE: To evaluate the hospital-based burden, histopathological patterns, and clinical presentation of ovarian cancer in Nigeria.\nMETHODS: A systematic review and meta-analysis of observational studies conducted in Nigeria was performed. PubMed, Scopus, African Journals Online, and Web of Science were searched. Eligible studies were those that reported primary quantitative data on ovarian cancer burden, histopathological patterns and staging, and clinical presentation, including age, presenting complaints, and signs. Risk of bias was assessed using the Joanna Briggs Institute checklists and the Newcastle-Ottawa Scale. Random-effects meta-analysis was used to pool sufficiently comparable outcomes, with heterogeneity assessed using Cochran's Q and the I² statistic.\nRESULTS: Nine studies met the inclusion criteria. Five studies (Iyoke 2013, Rabiu 2013, Okunade 2016, Nnadi 2018, and Ayogu 2020) contributed to the primary meta-analysis. The pooled hospital-based proportion of ovarian cancer among gynaecological malignancies was 18% (95% CI: 11%-25%; I² = 92.5%), with individual study estimates ranging from 8% to 26%. Epithelial tumours were the predominant histopathological pattern, with a pooled proportion of 61% (I² = 59.6%); germ cell and sex cord-stromal tumours each accounted for 18%, while other or unspecified malignant tumours accounted for the remaining proportion. The pooled proportion of advanced-stage disease (FIGO III-IV) was 75% (I² = 80.5%). The pooled mean age at diagnosis was 46.95 years (I² = 99.1%), and 56% of patients were premenopausal (I² = 85.6%). Abdominal swelling was the commonest symptom, occurring in 87% of cases (I² = 77.9%), while abdominal pain occurred in 69% (I² = 94.8%). Descriptive findings showed incomplete chemotherapy uptake, minimal use of targeted therapy, and high loss to follow-up.\nCONCLUSION: Ovarian cancer constitutes a substantial hospital-based proportion of gynaecological malignancies in Nigerian studies. The evidence shows predominance of the epithelial histopathological pattern, relatively younger age at diagnosis, frequent premenopausal presentation, late-stage disease, and common abdominal symptoms. Strengthening early clinical suspicion, diagnostic capacity, treatment access, and follow-up systems may improve outcomes.",
+        "journal": "Asian Pacific journal of cancer prevention : APJCP",
+        "authors": [
+          "Aisha Mustapha",
+          "Jerry Kunle Isogun",
+          "Juliet Adamezie Nkemdeme",
+          "Moses Nabem Agwa",
+          "Oghenetega Jesse Agbagoro",
+          "Rachael Nguveren Anenga",
+          "Sesugh Matthew Iorfa",
+          "Ushakuma Michael Anenga",
+          "Yakaka Mustapha Tatabe",
+          "Yusuf Alfa"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-01T00:00:00.000Z",
+        "activityAt": "2026-11-30T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112010/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "尼日利亚卵巢癌的疾病负担、组织病理学模式与临床表现：系统评价与Meta分析",
+          "researchQuestion": "评估尼日利亚以医院为基础的卵巢癌疾病负担、组织病理学模式和临床表现。",
+          "studyDesign": "系统评价与Meta分析，纳入在尼日利亚开展的观察性研究。",
+          "populationAndSample": "在尼日利亚开展的卵巢癌观察性研究；共9项研究符合纳入标准，其中5项（Iyoke 2013、Rabiu 2013、Okunade 2016、Nnadi 2018、Ayogu 2020）进入主要Meta分析；总患者样本量摘要未报告。",
+          "methods": "检索PubMed、Scopus、African Journals Online和Web of Science；纳入报告卵巢癌负担、组织病理学模式与分期、临床表现（包括年龄、主诉和体征）的原发定量数据研究；使用Joanna Briggs Institute清单和Newcastle-Ottawa Scale评估偏倚风险；对足够可比的结果采用随机效应Meta分析，并使用Cochran Q和I²评估异质性。",
+          "keyResults": "卵巢癌在妇科恶性肿瘤中的合并医院构成比为18%（95% CI：11%-25%；I²=92.5%），单项研究估计范围为8%-26%。上皮性肿瘤为主要组织病理学模式，合并比例为61%（I²=59.6%）；生殖细胞肿瘤和性索间质肿瘤各占18%，其余为其他或未明确恶性肿瘤。晚期疾病（FIGO III-IV期）合并比例为75%（I²=80.5%）。合并平均诊断年龄为46.95岁（I²=99.1%），56%的患者为绝经前（I²=85.6%）。腹部膨隆最常见，占87%（I²=77.9%）；腹痛占69%（I²=94.8%）。描述性结果显示化疗完成不足、靶向治疗使用极少和随访丢失率高。",
+          "limitations": "摘要未明确列出局限性；结果显示多项合并分析异质性较高，例如医院构成比I²=92.5%、平均年龄I²=99.1%；证据来自观察性研究，摘要未报告各研究偏倚风险评估的具体结果。",
+          "clinicalInterpretation": "在尼日利亚以医院为基础的观察性研究中，卵巢癌占妇科恶性肿瘤的合并比例为18%，以上皮性肿瘤为主，75%为FIGO III-IV期，平均诊断年龄46.95岁，56%为绝经前，腹部膨隆和腹痛常见。这些为描述性关联，不能外推为一般人群负担；摘要提示加强早期临床怀疑、诊断能力、治疗可及性和随访系统可能改善结局。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "67834db161bdf6f1d5420f2fa1afe52b5291ac48041602b79347f356ceeb7476"
+      },
+      {
+        "id": "pmid:43111829",
+        "pmid": "43111829",
+        "doi": "10.1001/jamanetworkopen.2026.46166",
+        "title": "Health Action Process Approach-Based Physical Activity for Gestational Diabetes: A Randomized Clinical Trial.",
+        "abstract": "IMPORTANCE: Physical activity is recommended for pregnant people with gestational diabetes (GD), but adherence is often suboptimal.\nOBJECTIVE: To evaluate whether a health action process approach (HAPA)-based physical activity intervention increases physical activity among pregnant women with GD.\nDESIGN, SETTING, AND PARTICIPANTS: This single-center randomized clinical trial was conducted at a tertiary hospital in Fuzhou, China, from July through December 2024. Pregnant women with GD diagnosed at 24 to 26 weeks of gestation were randomized 1:1 and followed up for 10 weeks.\nINTERVENTIONS: Usual outpatient GD care or usual care plus a 10-week HAPA-based program combining walking, resistance exercise, stage-tailored behavioral support, wearable monitoring, and home follow-up.\nMAIN OUTCOMES AND MEASURES: The primary outcome was total physical activity at week 10 measured with the Pregnancy Physical Activity Questionnaire (PPAQ) in metabolic equivalent hours (MET-h) per week. Secondary outcomes included fasting blood glucose (FBG) level, 2-hour plasma glucose (2hPG) level, exercise self-efficacy, pregnancy anxiety, sedentary time, adherence, safety, and pregnancy outcomes.\nRESULTS: Among 86 randomized participants (mean [SD] age, 32.1 [4.6] years), week 10 primary outcome data were available for 82 participants (42 in the intervention group and 40 in the control group). Total mean (SD) physical activity at week 10 was 183.8 (29.9) MET-h/week in the intervention group and 156.7 (36.1) MET-h/week in the control group (adjusted mean difference, 29.0 [95% CI, 19.0 to 39.0] MET-h/wk; P < .001). At week 10, FBG was lower in the intervention group (adjusted mean difference, -6.49 [95% CI, -11.17 to -1.80] mg/dL) as was 2hPG (adjusted mean difference, -16.76 [95% CI, -25.23 to -8.11] mg/dL). Cesarean delivery occurred in 14 of 43 participants (32.6%) in the intervention group and 23 of 42 participants (54.8%) in the control group (risk ratio, 0.59; 95% CI, 0.36 to 0.99). No exercise-related serious adverse events were observed.\nCONCLUSIONS AND RELEVANCE: In this randomized clinical trial of pregnant women with GD, a 10-week HAPA-based intervention increased total physical activity compared with usual care. These findings support further evaluation of theory-based physical activity support in multicenter studies with postpartum follow-up.\nTRIAL REGISTRATION: chictr.org.cn Identifier: ChiCTR2400086370.",
+        "journal": "JAMA network open",
+        "authors": [
+          "Baozhu Chen",
+          "Dan Chen",
+          "Lili Chen",
+          "Linglin Chen",
+          "Linlin Qiu",
+          "Meirui Lin",
+          "Pinling Chen",
+          "Qingfeng Teng",
+          "Weijin Xu"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-11-02T00:00:00.000Z",
+        "activityAt": "2026-11-30T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111829/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 98.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "基于健康行动过程取向的妊娠期糖尿病体力活动干预：一项随机临床试验",
+          "researchQuestion": "评估基于健康行动过程取向（HAPA）的体力活动干预能否增加妊娠期糖尿病孕妇的体力活动。",
+          "studyDesign": "单中心随机临床试验，1:1随机分组，随访10周。",
+          "populationAndSample": "2024年7月至12月在中国福州一家三级医院招募的妊娠期糖尿病孕妇，诊断孕周为24至26周；共86例随机（平均年龄32.1岁，SD 4.6），第10周主要结局数据可得82例（干预组42例，对照组40例）。",
+          "methods": "干预组接受常规门诊妊娠期糖尿病照护加10周HAPA项目，包括步行、抗阻运动、分阶段行为支持、可穿戴监测和家庭随访；对照组接受常规门诊照护。主要结局为第10周使用妊娠期体力活动问卷（PPAQ）测量的总体力活动，单位为MET-h/周；次要结局包括空腹血糖、2小时血浆葡萄糖、运动自我效能、妊娠焦虑、久坐时间、依从性、安全性和妊娠结局。",
+          "keyResults": "第10周总体力活动均值（SD）为干预组183.8（29.9）MET-h/周、对照组156.7（36.1）MET-h/周；校正后平均差29.0（95% CI：19.0-39.0）MET-h/周，P<.001。第10周干预组空腹血糖较低（校正后平均差-6.49 mg/dL，95% CI：-11.17至-1.80），2小时血浆葡萄糖也较低（校正后平均差-16.76 mg/dL，95% CI：-25.23至-8.11）。剖宫产在干预组为14/43例（32.6%），对照组为23/42例（54.8%），风险比0.59（95% CI：0.36-0.99）。未观察到运动相关严重不良事件。",
+          "limitations": "摘要未明确列出局限性；研究为单中心、86例随机、随访10周，第10周主要结局数据为82例。",
+          "clinicalInterpretation": "在妊娠期糖尿病患者中，10周HAPA项目与第10周体力活动增加、空腹血糖和2小时血浆葡萄糖降低相关；剖宫产率在干预组为32.6%、对照组为54.8%（RR 0.59），未观察到运动相关严重不良事件。该单中心试验结果支持进一步在多中心及产后随访中评估，不能直接推广为常规临床方案。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "7f715ac27686a30f665b6b31df3624b78c33dd63799872d3cedeb60bac9f7aff"
+      },
+      {
+        "id": "pmid:43107731",
+        "pmid": "43107731",
+        "doi": "10.31083/fbl52686",
+        "title": "Role of Seminal Microbiota Dysbiosis and Inflammatory Cytokines in Male Infertility: A Systematic Review and In Silico Pathway Analysis.",
+        "abstract": "BACKGROUND: The seminal microbiota plays an important role in maintaining male reproductive health by supporting sperm function, immune homeostasis, and protection against pathogenic microorganisms. Emerging evidence suggests that dysbiosis of seminal microbiota may contribute to male infertility through the induction of an inflammatory response and increased production of pro-inflammatory cytokines. This systematic review aimed to evaluate the association between seminal microbiota dysbiosis, inflammatory cytokines, and male infertility, and to explore the potential biological pathways involved in these interactions.\nMETHODS: This systematic review was synthesized in accordance with Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. Electronic searches of PubMed, Scopus, and Google Scholar were performed to identify studies investigating seminal microbiota, inflammatory cytokines, and male infertility. After screening for eligibility, twelve original English-language articles published between 2014 and 2025 were included in this review. References published outside the predefined review period (January 2014-March 2025), as well as review articles published within this period, were cited in the manuscript and associated tables solely to provide supplementary background context and were excluded from the systematic review findings. Data on microbial pathogens, cytokine profiles, semen parameters, and fertility outcomes were extracted and synthesized qualitatively. In addition, in silico pathway enrichment analyses were performed using STRING, Gene Ontology, KEGG, Reactome, and Wiki Pathways databases.\nRESULTS: The included studies consistently demonstrated associations between genital tract infections and elevated levels of inflammatory mediators, including Interleukins (IL) such as IL-1β, IL-6, IL-8, TNF-α, IL-17, IL-18, and Interferon-gamma (IFN-γ). Commonly reported pathogens included Chlamydia trachomatis , Ureaplasma urealyticum , Mycoplasma genitalium , Helicobacter pylori , and other bacterial species associated with bacteriospermia and prostatitis. Increased cytokine concentrations were frequently associated with impaired sperm motility, abnormal morphology, reduced viability, oxidative stress, DNA damage, and altered semen quality. Pathway enrichment analyses suggested potential involvement of immune and inflammatory signaling pathways, including Janus Kinase-Signal Transducer and Activator of Transcription pathway (JAK-STAT), Toll-like receptor (TLR), Nuclear Factor kappa-light-chain-enhancer of activated B cells (NF-κB), and Nucleotide-binding Oligomerization Domain (NOD-like receptor). However, these findings were derived from bioinformatic analyses and should be considered hypothesis-generating because direct pathway activation was not evaluated in the included studies.\nCONCLUSION: Current evidence suggests that seminal microbiota dysbiosis may contribute to male infertility through inflammatory and immune-mediated mechanisms involving elevated pro-inflammatory cytokines and impaired sperm function. This systematic review underscores the potential link between the upregulation of pro-inflammatory cytokines and male infertility, suggesting that restoring microbiome balance and modulating the immune response could serve as promising therapeutic strategies to improve male infertility outcomes. https://www.crd.york.ac.uk/PROSPERO/view/CRD420251103886, identifier: CRD420251103886.",
+        "journal": "Frontiers in bioscience (Landmark edition)",
+        "authors": [
+          "Ajaya Kumar Moharana",
+          "Ashutosh Sahu",
+          "Ayoushna Panigrahi",
+          "Bhagyalaxmi Sahoo",
+          "Jasmine Nayak",
+          "Lipika Priyadarsini Patra",
+          "Lisa Goutami",
+          "Luna Samanta",
+          "Manesh Kumar Panner Selvam",
+          "Soumya Ranjan Jena",
+          "Suresh C Sikka"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-18T00:00:00.000Z",
+        "activityAt": "2026-11-29T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43107731/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 7.5,
+          "total": 97.5,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "精液微生物群失调与炎性细胞因子在男性不育中的作用：系统评价与计算机通路分析",
+          "researchQuestion": "评估精液微生物群失调、炎性细胞因子与男性不育之间的关联，并探索可能涉及的生物学通路。",
+          "studyDesign": "系统评价和计算机通路富集分析；数据采用定性综合。",
+          "populationAndSample": "2014年至2025年发表的12篇英文原始研究文章；研究对象为涉及精液微生物群、炎性细胞因子和男性不育的研究人群；具体样本量摘要未报告。",
+          "methods": "按PRISMA指南进行系统评价；检索PubMed、Scopus和Google Scholar；提取微生物病原体、细胞因子谱、精液参数和生育结局数据并定性综合；使用STRING、Gene Ontology、KEGG、Reactome和Wiki Pathways数据库进行计算机通路富集分析。",
+          "keyResults": "纳入研究一致显示生殖道感染与炎性介质升高相关，包括IL-1β、IL-6、IL-8、TNF-α、IL-17、IL-18和IFN-γ。常见报告的病原体包括沙眼衣原体、解脲脲原体、生殖支原体、幽门螺杆菌及其他与菌精症和前列腺炎相关的细菌。细胞因子浓度升高常与精子活力受损、形态异常、活力降低、氧化应激、DNA损伤和精液质量改变相关。通路富集分析提示JAK-STAT、Toll样受体、NF-κB和NOD样受体等免疫和炎症信号通路可能参与。",
+          "limitations": "摘要明确说明通路发现来自生物信息学分析，属假设生成；纳入研究未评估直接通路激活；数据为定性综合；摘要未报告偏倚风险评估的具体结果。",
+          "clinicalInterpretation": "该综述提示精液微生物群失调和生殖道感染与炎性细胞因子升高及精液参数受损存在关联；所提出的JAK-STAT、TLR、NF-κB和NOD样受体通路参与机制属于生物信息学推断。摘要未提供临床干预证据，不能据此形成因果结论或治疗建议。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "21bc3ec691c2b9817ed37cfe89ed34ccc76e89b4d4af3afe7f3c45b191026793"
+      },
+      {
+        "id": "pmid:43108107",
+        "pmid": "43108107",
+        "doi": "10.1038/s41467-026-78925-8",
+        "title": "B7-H4‒directed antibody-drug conjugate AZD8205 (puxitatug samrotecan) in patients with advanced/metastatic solid tumors: the Phase 1/2a (BLUESTAR), first-in-human study.",
+        "abstract": "B7-H4 is a promising antibody-drug conjugate (ADC) target with high expression in several solid tumors and limited expression in normal tissue. B7-H4 negatively regulates T-cell function, and high expression of B7-H4 is associated with disease progression. AZD8205 (puxitatug samrotecan [Puxi-Sam]) is a novel B7-H4-directed ADC with a stable cleavable linker and a bystander-capable topoisomerase-1 (TOP1) inhibitor payload. In this first-in-human study, 47 patients with advanced/metastatic B7-H4-positive endometrial cancer, ovarian cancer, breast cancer or cholangiocarcinoma received intravenous Puxi-Sam at 0.8-3.2 mg/kg every 3 weeks. The primary objectives were to evaluate the safety and tolerability of Puxi-Sam (incidence of adverse events [AE], serious AEs and dose-limiting toxicities), and to determine the maximum tolerated dose and/or recommended phase 2 dose of Puxi-Sam. Secondary objectives included characterizing the pharmacokinetics, assessing the antitumor activity (objective response rate [ORR]), and determining the pharmacodynamics of Puxi-Sam. The most common treatment-related adverse events were nausea (51.1%), neutropenia (48.9%) and anemia (38.3%). At 3.2 mg/kg, dose-limiting neutropenia and thrombocytopenia were observed. In patients treated at ≥1.6 mg/kg (predicted efficacious range), partial responses were observed in ovarian, endometrial and breast cancer (ORR 20.5% [9/44]). Translational data indicated selective localization of the TOP1 inhibitor payload to B7-H4-expressing tumor cells and induction of target-dependent DNA damage. Our findings demonstrate manageable safety and promising efficacy with Puxi-Sam in heavily pretreated patients; further development is ongoing. ClinicalTrials.gov: NCT05123482.",
+        "journal": "Nature communications",
+        "authors": [
+          "Andreea Varga",
+          "Andrew A Davis",
+          "Do-Youn Oh",
+          "Funda Meric-Bernstam",
+          "Jixin Wang",
+          "Jun Tian",
+          "Linda Mileshkin",
+          "Marlon C Rebelatto",
+          "Mary McFarlane",
+          "Minal Kulkarni",
+          "Nadia Luheshi",
+          "Neil Miller",
+          "Shreyas Upadhyay",
+          "Stephanie Gaillard",
+          "Tatsunori Shimoi",
+          "Theresa A Proia",
+          "Vincent Chung",
+          "Vincent F S Dubois",
+          "Yoichi Naito"
+        ],
+        "publicationTypes": [
+          "Clinical Trial, Phase I",
+          "Clinical Trial, Phase II",
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "publishedAt": "2026-10-30T00:00:00.000Z",
+        "activityAt": "2026-11-30T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43108107/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 40,
+          "evidence": 21.25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 86.25,
+          "evidenceRank": 0.85
+        },
+        "summaryZh": {
+          "titleZh": "靶向B7-H4的抗体偶联药物AZD8205（puxitatug samrotecan）用于晚期或转移性实体瘤患者：1/2a期（BLUESTAR）首次人体研究",
+          "researchQuestion": "评估B7-H4导向抗体偶联药物AZD8205（puxitatug samrotecan）在晚期或转移性B7-H4阳性实体瘤患者中的安全性、耐受性、药代动力学和抗肿瘤活性。",
+          "studyDesign": "首次人体1/2a期研究。",
+          "populationAndSample": "47例晚期或转移性B7-H4阳性子宫内膜癌、卵巢癌、乳腺癌或胆管癌患者，接受静脉Puxi-Sam 0.8-3.2 mg/kg，每3周一次。",
+          "methods": "Puxi-Sam为B7-H4导向抗体偶联药物，含稳定可裂解连接子和可产生旁观者效应的拓扑异构酶-1抑制剂载荷；主要目标为评估不良事件、严重不良事件和剂量限制性毒性等安全性指标，并确定最大耐受剂量和/或推荐2期剂量；次要目标包括药代动力学、客观缓解率和药效动力学。",
+          "keyResults": "最常见的治疗相关不良事件为恶心（51.1%）、中性粒细胞减少（48.9%）和贫血（38.3%）。在3.2 mg/kg时观察到剂量限制性中性粒细胞减少和血小板减少。在≥1.6 mg/kg（预测有效范围）治疗的患者中，卵巢癌、子宫内膜癌和乳腺癌观察到部分缓解，客观缓解率为20.5%（9/44）。转化数据显示拓扑异构酶-1抑制剂载荷选择性定位于B7-H4表达肿瘤细胞，并诱导靶点依赖性DNA损伤。",
+          "limitations": "摘要未明确列出局限性；研究为首次人体1/2a期研究，样本47例，摘要未报告随机对照比较或长期生存数据。",
+          "clinicalInterpretation": "在B7-H4阳性晚期或转移性子宫内膜癌、卵巢癌、乳腺癌或胆管癌患者中，Puxi-Sam显示可控的安全性和初步抗肿瘤活性；≥1.6 mg/kg时客观缓解率为20.5%（9/44），3.2 mg/kg出现剂量限制性中性粒细胞减少和血小板减少。摘要结论支持继续研发，但不能据此形成常规治疗建议。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "9d8760be2419d44b8ecf2dfa9925ccd7bf419273bfe5538eeefcf2edc938fffc"
+      },
+      {
+        "id": "pmid:43107960",
+        "pmid": "43107960",
+        "doi": "10.1186/s12884-026-09881-w",
+        "title": "Development of IBU KELANA: a mobile health application to optimise antenatal care and high-risk pregnancy detection in primary health care Seberang Padang, Indonesia.",
+        "abstract": "BACKGROUND: Maternal and neonatal mortality remain major challenges in Indonesia, largely due to incomplete antenatal care (ANC) and delayed identification of high-risk pregnancies. Mobile health applications (mHealth) offer opportunities to improve maternal healthcare delivery through education, systematic risk assessment, and digital reporting.\nOBJECTIVE: To describe the systematic development and planning of IBU KELANA, a mobile health application designed to enhance ANC monitoring, high-risk pregnancy detection, and reporting in primary care.\nMETHODS: A pre-development survey was conducted among health cadres at Puskesmas Seberang Padang to assess baseline knowledge of maternal health and ANC procedures. Findings informed the design of the IBU KELANA application, which integrates educational content, Poedji Rochjati Risk Score (KSPR)-based high-risk pregnancy screening, digital record-keeping, and automated reporting. The Plan-Do-Check-Action (PDCA) cycle guided iterative development. A working prototype was subsequently evaluated in facilitated group sessions with health cadres, midwives, and Puskesmas programme managers, who completed a guided walkthrough of each module and provided structured qualitative feedback on usability, compatibility with existing ANC workflows, and acceptability.\nRESULTS: The survey identified substantial gaps in health cadre knowledge (44% correct responses), particularly in recognising high-risk pregnancies and adhering to ANC protocols. Using the PDCA framework, the application was developed with four integrated modules: Education, Risk Assessment, Digital Records and Reporting, and Reminders. In prototype testing, participants navigated the core screening pathway without assistance after a single demonstration, judged the digital KSPR form to fit the existing home-visit and Posyandu routine, and expressed willingness to adopt the application in routine practice. The feedback they raised concerned font size, terminology, the number of steps required to complete a KSPR entry, and the timing of reminder notifications; each of these was addressed in the subsequent design iteration.\nCONCLUSION: IBU KELANA demonstrates a systematic, quality-driven approach to mHealth development for maternal care. The application addresses critical gaps in health cadre knowledge, ANC adherence, and reporting efficiency, providing a scalable model for primary care facilities in Indonesia and similar low-resource settings.",
+        "journal": "BMC pregnancy and childbirth",
+        "authors": [
+          "Abdiana Abdiana",
+          "Bobby Indra Utama",
+          "Della Reyhani Putri",
+          "Ida Rahmah Burhan",
+          "Muhammad Gilang Dwi Putra",
+          "Nadia Fathika Alyssa Rachman",
+          "R R Dyana Wisnu Satiti",
+          "Rayhan Fajar Matheza"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-09T00:00:00.000Z",
+        "activityAt": "2026-11-30T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43107960/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "IBU KELANA的开发：一款用于优化印度尼西亚Seberang Padang基层医疗产前保健和高危妊娠识别的移动健康应用",
+          "researchQuestion": "描述IBU KELANA移动健康应用的系统开发与规划，该应用旨在加强产前保健监测、高危妊娠识别和基层报告。",
+          "studyDesign": "应用开发与原型可用性评估研究；开发前横断面调查、PDCA循环迭代开发及促进式小组原型测试。",
+          "populationAndSample": "印度尼西亚Seberang Padang Puskesmas的健康干部参与开发前调查；健康干部、助产士和Puskesmas项目管理者参与原型评估；调查和测试参与者人数摘要未报告。",
+          "methods": "对健康干部进行开发前调查以评估孕产妇保健和产前保健流程的基础知识；根据调查结果设计包含教育内容、基于Poedji Rochjati风险评分（KSPR）的高危妊娠筛查、数字记录和自动报告的应用；以PDCA循环指导迭代开发；随后在促进式小组会议中由参与者完成各模块引导式操作，并收集关于可用性、与现有产前保健流程兼容性和可接受性的结构化定性反馈。",
+          "keyResults": "调查发现健康干部知识存在明显缺口（正确回答率44%），尤其在高危妊娠识别和遵循产前保健流程方面。应用开发出四个整合模块：教育、风险评估、数字记录与报告、提醒。原型测试中，参与者经一次演示后可无协助完成核心筛查路径，认为数字KSPR表适合现有家访和Posyandu常规，并表示愿意在日常实践中采用。反馈涉及字体大小、术语、完成KSPR录入所需步骤数和提醒通知时机，均已在后续设计迭代中处理。",
+          "limitations": "摘要未报告调查和原型测试的参与者人数，也未报告正式临床有效性、定量可用性评分或长期实施效果；原型评估采用结构化定性反馈。",
+          "clinicalInterpretation": "该研究为移动健康应用的开发与原型可用性评估，不能说明对产前保健或母婴结局的临床效果；参与者在单次演示后可无协助完成核心筛查路径，并认为数字KSPR表适配现有工作流程，反馈问题已在后续迭代中处理。摘要结论认为该应用提供了可扩展模型，仍需后续评估。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "4bbd95a0a25355051b4bbc1aa049f3b9b940d7c7dcf96421cddb3b327685b978"
+      }
+    ]
+  }
+}
