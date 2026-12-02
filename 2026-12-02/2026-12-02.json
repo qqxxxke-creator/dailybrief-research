@@ -1,0 +1,340 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-02T00:13:34.680Z",
+    "dataAsOf": "2026-12-02T00:13:34.680Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及新生儿低血糖的预测因素：系统综述与荟萃分析、移动应用与讲座用于HPV预防：基于计划行为理论的现场试验、韩国女性不孕压力量表的开发与验证。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43114205",
+        "pmid": "43114205",
+        "doi": "10.1186/s12887-026-07527-6",
+        "title": "Predictors of neonatal hypoglycemia: a systematic review and meta analysis.",
+        "abstract": "BACKGROUND: Neonatal hypoglycemia (NH) is a common metabolic disorder linked to significant neurological morbidity. Identifying predictors is essential for targeted screening, yet a comprehensive synthesis of their relative strengths and clinical implications is lacking.\nOBJECTIVE: To systematically identify, quantify, and synthesize the predictors of NH through a meta-analysis and propose a novel clinical framework for risk stratification.\nMETHODS: We conducted a systematic review and meta-analysis of observational studies (2015-2025) from PubMed, Cochrane Library, and ScienceDirect. Pooled odds ratios (ORs) with 95% confidence intervals (CIs) were calculated using random-effects models. A tiered causal framework was developed to categorize predictors by clinical actionability.\nRESULTS: From 19 included studies, meta-analysis revealed significant predictors. Birth asphyxia (OR 4.11, 95% CI 1.35-12.49) and neonatal hypothermia (OR 4.06, 95% CI 2.30-7.18) were the strongest risks. Other key predictors included, cesarean delivery (OR 1.56, 95% CI 1.16-2.09), preterm birth (OR 2.06), small-for-gestational-age status (OR 1.99), and gestational diabetes (OR 2.00). To translate these statistical associations into clinical practice, we propose a novel tiered causal framework developed post hoc as a hypothesis-generating model to categorize predictors by clinical actionability and temporal proximity to the hypoglycemic event: Tier 1 (Acute Precipitants: asphyxia, hypothermia, sepsis) contains the highest-risk, modifiable triggers; Tier 2 (Intrinsic Infant Factors: prematurity, SGA) defines the vulnerable phenotype; Tier 3 (Maternal/Perinatal Antecedents: GDM, pre-eclampsia) serves as screening flags.\nCONCLUSION: This review not only quantifies the hierarchy of NH risk but also introduces a novel tiered framework that shifts the clinical paradigm from passive screening of at-risk infants to active prevention of acute metabolic insults. Prioritizing bundled interventions against Tier 1 precipitants especially birth asphyxia and hypothermia alongside recognition of Tier 2/3 factors could fundamentally improve neonatal metabolic outcomes.\nCLINICAL TRIAL NUMBER: Not applicable.",
+        "journal": "BMC pediatrics",
+        "authors": [
+          "Aaron Arthur-Moses",
+          "Dion Siame",
+          "Emmanuella Adu-Ansere Manu",
+          "Ibrahim Anyass Goumboundi",
+          "Justice Afrifa",
+          "Nathaniel Laryea Ayerkain",
+          "Richard K D Ephraim"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-08-12T00:00:00.000Z",
+        "activityAt": "2026-12-01T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43114205/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "新生儿低血糖的预测因素：系统综述与荟萃分析",
+          "researchQuestion": "系统识别、量化并综合新生儿低血糖的预测因素，并据此提出新的临床风险分层框架。",
+          "studyDesign": "系统综述与荟萃分析，纳入2015—2025年观察性研究；另事后构建分层因果框架作为假设生成模型。",
+          "populationAndSample": "共纳入19项观察性研究；具体研究人群、各研究样本量及总样本量摘要未报告。",
+          "methods": "检索PubMed、Cochrane Library和ScienceDirect（2015—2025），采用随机效应模型合并OR及95%CI；并按临床可操作性和与低血糖事件的时间接近程度构建分层框架。",
+          "keyResults": "出生窒息（OR 4.11，95% CI 1.35-12.49）和新生儿低体温（OR 4.06，95% CI 2.30-7.18）为最强风险因素。其他预测因素包括剖宫产（OR 1.56，95% CI 1.16-2.09）、早产（OR 2.06）、小于胎龄儿（OR 1.99）和妊娠期糖尿病（OR 2.00）；后四项摘要未报告95%CI。作者提出三层框架：Tier 1为急性诱因（窒息、低体温、脓毒症），Tier 2为婴儿内在因素（早产、小于胎龄儿），Tier 3为母体/围产期前因（妊娠期糖尿病、子痫前期）。",
+          "limitations": "摘要未报告该系统综述的正式局限性；所提出的分层框架为事后构建的假设生成模型。",
+          "clinicalInterpretation": "作者提出将临床关注点从被动筛查高危新生儿转向针对Tier 1急性代谢诱因的主动预防，同时识别Tier 2/3因素；该框架来自单篇荟萃分析作者的事后构建，尚非指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "9225cfe095a96f8f1e100e75287041684cfd807f414617cc4e0fe657988d0dbd"
+      },
+      {
+        "id": "pmid:43114264",
+        "pmid": "43114264",
+        "doi": "10.1186/s12889-026-29410-w",
+        "title": "Mobile app versus lecture for HPV prevention: A field trial with a planned behavior approach.",
+        "abstract": "BACKGROUND: The most common sexually transmitted infection worldwide is Human Papillomavirus (HPV). Despite the high prevalence of HPV and its extensive consequences, awareness and knowledge among those affected, as well as the general public, are limited. Therefore, this study aimed to determine the effect of Theory of Planned Behavior (TPB)- based education delivered through two methods, lecture and mobile application, on the awareness and attitude of women of reproductive age attending comprehensive health service centers in Dezful city toward the prevention of cervical cancer and HPV during 2024-2025.\nMETHODS: This three-arm cluster-randomized trial was conducted among women of reproductive age attending comprehensive health service centers in Dezful, Iran, from 2024 to 2025. Three health service centers were randomly assigned to the control, lecture-based education, and mobile application-based education groups (40 participants per group; n = 120). Participants were assessed at baseline (T 0 ), immediately after the intervention (T 1 ), and two months after the intervention (T 2 ). The prespecified primary outcomes were HPV-related awareness and TPB-related outcomes. Data were analyzed using appropriate nonparametric tests and generalized estimating equations (GEE).\nRESULTS: At T 1 and T 2 , significant differences were observed in awareness, attitude, subjective norms, perceived behavioral control, willingness to receive the HPV vaccine, and TPB total in the intervention groups compared to the control group (P < 0.05), unlike at T 0 . In pairwise comparisons, the mobile application intervention group showed a significant increase in all measure outcomes compared to the other groups after the intervention (P < 0.05). Generalized Estimating Equations (GEE) analysis, adjusting for baseline values, revealed that the mobile app intervention significantly improved attitude (β = 0.438, 95% CI: 0.204 to 0.671; P < 0.001) but was associated with decreased behavioral intention over time (β = -0.350, 95% CI: -0.616 to - 0.084; P = 0.010) compared to controls. The lecture group showed lower perceived behavioral control (β = -0.288, 95% CI: -0.546 to - 0.029; P = 0.029) and total TPB scores (β = -0.700, 95% CI: -1.134 to - 0.266; P = 0.002) relative to controls.\nCONCLUSION: The educational intervention based on the TPB, delivered through both lecture and mobile application methods, significantly improved HPV-related awareness and TPB-related outcomes among women. However, mobile application-based education achieved greater improvements in several outcomes. Therefore, modern electronic educational methods may serve as a valuable complement to conventional educational approaches for promoting HPV prevention and health education.",
+        "journal": "BMC public health",
+        "authors": [
+          "Fatemeh Pourmotahari",
+          "Hamed Rahimi",
+          "Parisa Ebrahimi"
+        ],
+        "publicationTypes": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-09-10T00:00:00.000Z",
+        "activityAt": "2026-12-01T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43114264/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 98.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "移动应用与讲座用于HPV预防：基于计划行为理论的现场试验",
+          "researchQuestion": "比较基于计划行为理论的讲座与移动应用教育对育龄女性HPV和宫颈癌预防相关知晓及态度的影响。",
+          "studyDesign": "三臂整群随机对照试验。",
+          "populationAndSample": "2024—2025年伊朗Dezful市综合健康服务中心的育龄女性；3个健康服务中心随机分配至对照组、讲座教育组和移动应用教育组，每组40例，共n=120。",
+          "methods": "在基线（T0）、干预后立即（T1）和干预后2个月（T2）评估；预设主要结局为HPV相关知晓和TPB相关结局；采用非参数检验和广义估计方程（GEE）分析。",
+          "keyResults": "在T1和T2，干预组在知晓、态度、主观规范、感知行为控制、接种HPV疫苗意愿和TPB总分方面与对照组相比差异显著（P < 0.05），T0时无显著差异。事后两两比较中，移动应用组在干预后所有测量结局上较其他组显著提高（P < 0.05）。GEE校正基线后，移动应用组态度显著改善（β = 0.438，95% CI：0.204至0.671；P < 0.001），但与对照组相比行为意向随时间下降相关（β = -0.350，95% CI：-0.616至-0.084；P = 0.010）。讲座组相对对照组感知行为控制较低（β = -0.288，95% CI：-0.546至-0.029；P = 0.029），TPB总分较低（β = -0.700，95% CI：-1.134至-0.266；P = 0.002）。",
+          "limitations": "摘要未报告明确的局限性；盲法、集群内相关系数及超过2个月的持续效果未在摘要中报告。",
+          "clinicalInterpretation": "在该试验中，基于TPB的讲座和移动应用教育均与HPV相关知晓及TPB相关结局改善相关，移动应用在若干指标上改善更大，但GEE显示其与行为意向随时间下降相关；作者认为现代电子教育方法可作为传统教育的有价值补充。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "48b29f519c0bf4747f56f2067d2f7ecdc41b7ccc76a6f83c4fdb622ad506c7c0"
+      },
+      {
+        "id": "pmid:43114359",
+        "pmid": "43114359",
+        "doi": "10.1186/s12905-026-04858-5",
+        "title": "Development and validation of the infertility stress scale for Korean women.",
+        "abstract": "BACKGROUND: Infertility imposes multifaceted stress on women, influencing their emotional well-being, treatment adherence, and quality of life. Accurate assessment is essential for guiding targeted interventions. Existing infertility stress scales developed in the 1990s no longer capture the contemporary experiences of Korean women with infertility. This study aims to develop and validate the Infertility Stress Scale (ISS) to assess contemporary infertility-related stress among Korean women, while ensuring practical applicability in clinical and research settings.\nMETHODS: Scale items were developed via a review of existing instruments, a clinician survey, and in-depth interviews, followed by expert evaluation, content validation, and pilot testing. The finalized version was then administered to 300 women with infertility. Construct validity was assessed using exploratory and confirmatory factor analyses, criterion validity was examined via correlations with the Fertility Problem Inventory (FPI) and Perceived Stress Scale-10 (PSS-10), and reliability was assessed through internal consistency. Preliminary T-score reference values were established to enable standardized interpretation.\nRESULTS: The finalized 26-item ISS comprised four factors: psychological, marital relationship, social relationship, and treatment-related stresses. Factor analyses confirmed a robust four-factor structure (comparative fit index = 0.929, Tucker-Lewis index = 0.921, root mean square error of approximation = 0.059). Internal consistency was high (Cronbach's α = 0.824-0.920; overall α = 0.939), and criterion validity was supported via significant correlations with the FPI and PSS-10.\nCONCLUSION: The ISS is a reliable and valid instrument designed to capture the lived experiences of women experiencing infertility, offering a comprehensive and standardized measure of infertility-related stress that may support clinical and research applications.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Dong-Il Kim",
+          "Soo-Jin Lee",
+          "Su-Ji Choi"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Validation Study"
+        ],
+        "publishedAt": "2026-09-09T00:00:00.000Z",
+        "activityAt": "2026-12-01T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43114359/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 17.5,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 92.5,
+          "evidenceRank": 0.7
+        },
+        "summaryZh": {
+          "titleZh": "韩国女性不孕压力量表的开发与验证",
+          "researchQuestion": "开发并验证用于评估韩国不孕女性当代不孕相关压力的不孕压力量表（ISS），并确保其在临床和研究场景中的实用性。",
+          "studyDesign": "量表开发与验证研究。",
+          "populationAndSample": "最终量表施测于300名不孕女性；摘要未报告抽样来源及应答率等更详细人群信息。",
+          "methods": "通过现有工具回顾、临床医生调查和深度访谈开发条目，随后进行专家评价、内容验证和预试验；最终版施测后进行探索性和验证性因子分析评估结构效度，通过与Fertility Problem Inventory（FPI）和Perceived Stress Scale-10（PSS-10）的相关性评估效标效度，通过内部一致性评估信度，并建立初步T分数参考值。",
+          "keyResults": "最终26条目ISS包含四个因子：心理压力、婚姻关系压力、社会关系压力和治疗相关压力。因子分析确认稳健的四因子结构（比较拟合指数=0.929，Tucker-Lewis指数=0.921，近似误差均方根=0.059）。内部一致性较高（Cronbach's α=0.824-0.920；总体α=0.939），且与FPI和PSS-10显著相关支持效标效度。",
+          "limitations": "摘要未报告明确的局限性；重测信度、反应度、外部验证及非韩国人群适用性未在摘要中报告。",
+          "clinicalInterpretation": "ISS被作者报告为可靠且有效的工具，旨在捕捉不孕女性的生活体验，并提供不孕相关压力的综合标准化测量，可能支持临床和研究应用；其临床推广仍需进一步验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "b9257425b0fa2e5ddb6ced3d9cfc24ffe73e7dba8868c53b01381cb3a14bdb22"
+      },
+      {
+        "id": "pmid:43113683",
+        "pmid": "43113683",
+        "doi": "10.1038/s41467-026-79239-5",
+        "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer.",
+        "abstract": "PARP inhibitors (PARPi) have transformed the treatment of high-grade serous tubo-ovarian cancer (HGSOC), but current predictive biomarkers lack accuracy, scalability, and availability. Here, we present an AI framework that infers PARPi response directly from routine hematoxylin and eosin (H&E)-stained slides. Given the limited availability of large PARPi-treated datasets, we use platinum-taxane chemotherapy response as a surrogate endpoint, training on 519 platinum-taxane-treated patients and validating in two independent cohorts comprising 3,905 patients. Across these cohorts, the model stratifies patients into risk groups based on overall survival, despite the variabilities across centers. Applied to an independent cohort of 118 BRCA-wildtype patients receiving first-line niraparib, the model's risk predictions are associated with progression-free and overall survival, independent of clinical covariates. To our knowledge, this is the first demonstration that PARPi response in HGSOC can be derived directly from routinely collected H&E slides, supporting more precise and accessible patient selection for PARPi therapy.",
+        "journal": "Nature communications",
+        "authors": [
+          "Aashti Shauriq",
+          "Adelyn Bolithon",
+          "Aleksandra Gentry-Maharaj",
+          "Alexander B Olawaiye",
+          "Ali Bashashati",
+          "Alicia Cazorla-Jiménez",
+          "Aline Talhouk",
+          "Alison H Brand",
+          "Allen W Zhang",
+          "Ana Osorio",
+          "Andreas D Hartkopf",
+          "Andrew Beggs",
+          "Angela Brooks-Wilson",
+          "Anna DeFazio",
+          "Anna Fischer",
+          "Annette Staebler",
+          "Antonis C Antoniou",
+          "Aocs Group",
+          "Beth Y Karlan",
+          "Brenda Y Hernandez",
+          "C Blake Gilks",
+          "Catherine J Kennedy",
+          "Cezary Cybulski",
+          "Chen Wang",
+          "Cheng-Han Lee",
+          "Christiani Bisinotto",
+          "Christina Walter",
+          "Cristina Rodríguez-Antona",
+          "Dale W Garsed",
+          "David G Huntsman",
+          "Derek S Chiu",
+          "Elaine Leung",
+          "Elizabeth L Christie",
+          "Ellen L Goode",
+          "Esther Elishaev",
+          "Eun-Young Kang",
+          "Felix K F Kommoss",
+          "Francesmary Modugno",
+          "Francisco J Candido Dos Reis",
+          "Freya Blome",
+          "Gregg S Nelson",
+          "Hans-Peter Sinn",
+          "Hossein Farahani",
+          "Jacek Gronwald",
+          "James D Brenton",
+          "Jan Lubiński",
+          "Janusz Menkiszak",
+          "Jennifer Alsop",
+          "Jenny Lester",
+          "Jessica Boros",
+          "Jessica Kwon",
+          "Jesús García-Donas",
+          "José Palacios",
+          "Joy Hendley",
+          "Linda E Kelemen",
+          "Linda S Cook",
+          "Lynne R Wilkens",
+          "Madeline Rhind",
+          "Marc T Goodman",
+          "Marcin Lener",
+          "María J García",
+          "Martin Köbel",
+          "Maryam Asadi",
+          "Mercedes Jimenez-Linan",
+          "Michael E Carney",
+          "Michael S Anglesio",
+          "Nadia Traficante",
+          "Paul D P Pharoah",
+          "Paul R Harnett",
+          "Prafull Ghatage",
+          "Rachel A Murphy",
+          "Ramin Nakhli",
+          "Sabine Heublein",
+          "Samuel C Y Leung",
+          "Sandra Orsulic",
+          "Sarah E Taylor",
+          "Sian Fereday",
+          "Simon A Gayther",
+          "Spinder Samra",
+          "Stacey J Winham",
+          "Steven J Jones",
+          "Susan J Ramus",
+          "Tobias Engler",
+          "Tomasz Kluz",
+          "Usha Menon",
+          "Yvette Drew"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "activityAt": "2026-12-01T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43113683/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "基于常规组织病理学切片的深度学习分析预测高级别浆液性卵巢癌对PARP抑制剂的反应",
+          "researchQuestion": "能否直接从常规H&E染色切片推断高级别浆液性输卵管卵巢癌（HGSOC）对PARP抑制剂的反应。",
+          "studyDesign": "人工智能框架开发与多队列验证研究。",
+          "populationAndSample": "训练集为519例接受铂类-紫杉烷治疗的患者；在两个独立队列共3,905例患者中验证；另在118例接受一线尼拉帕利治疗的BRCA野生型患者独立队列中应用。",
+          "methods": "构建AI框架，从常规H&E染色切片提取信息；因大型PARPi治疗数据集有限，以铂类-紫杉烷化疗反应作为替代终点进行训练；在独立队列中验证风险分层，并评估其与生存结局及临床协变量的关系。",
+          "keyResults": "模型可基于总生存将患者分为风险组，尽管各中心间存在变异。在118例BRCA野生型一线尼拉帕利治疗患者中，模型风险预测与无进展生存和总生存相关，且独立于临床协变量。作者称这是首次证明HGSOC的PARPi反应可直接从常规收集的H&E切片推断。",
+          "limitations": "摘要未报告明确的局限性；因PARPi治疗大型数据集有限，训练采用铂类-紫杉烷化疗反应作为PARPi反应的替代终点；PARPi验证队列为118例BRCA野生型患者。",
+          "clinicalInterpretation": "结果提示，常规H&E切片衍生的AI风险分层可能与HGSOC患者PARPi治疗后的无进展生存和总生存相关，并可能支持更精准、可及的患者选择；该单篇研究尚不能作为临床决策或指南依据。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "d84cd4400c6d9db4078f74d7d26b0a3d11b6cd4f83580c04d1daea5f43d4a649"
+      },
+      {
+        "id": "pmid:43113830",
+        "pmid": "43113830",
+        "doi": "10.1007/s00404-026-08563-4",
+        "title": "Towards a uniform classification of endometriosis: a comparative review and evidence mapping of current classification systems.",
+        "abstract": "PURPOSE: To compare current endometriosis classification systems across clinically relevant domains and to identify which components may be used for a single internationally accepted classification.\nMETHODS: A PubMed search was performed up to December 31, 2025, to identify publications on the revised American Society for Reproductive Medicine classification (rASRM) and endometriosis classifications introduced after 2000 (#Enzian, AAGL, EFI, UBESS, dPEI, Endo-Stage MRI, NMS-E, VNESS, FOATIaRVS, Chapron), excluding case reports. The full classification names as well as their abbreviations were used as search terms. The included systems were evaluated across pre-defined domains: descriptive anatomical mapping, pain, fertility, quality of life, surgical complexity, surgical duration, complication risk, non-invasive applicability, treatment guidance, disease progression, postoperative recurrence, and reproducibility.\nRESULTS: No currently available classification performed well across all domains. #Enzian provided the most comprehensive anatomical-descriptive framework. EFI remained the best-validated tool for predicting spontaneous conception after surgery. AAGL, UBESS, dPEI, and Endo-Stage MRI were most informative for operative complexity and surgical risk stratification. In contrast, correlations with pain, quality of life, disease progression, and treatment response were generally weak or inconsistent across systems. Evidence for recurrence prediction was limited, and reproducibility varied depending on the system and clinical setting.\nCONCLUSION: Current endometriosis classifications remain purpose-specific and clinically fragmented. Rather than replacing one imperfect system with another, future progress will likely depend on a modular framework combining a robust anatomical-descriptive backbone with validated domain-specific overlays. Among existing systems, the modular #Enzian classification appears to offer the most promising structural basis for such further development.",
+        "journal": "Archives of gynecology and obstetrics",
+        "authors": [
+          "Peter Oppelt",
+          "Simon-Hermann Enzelsberger"
+        ],
+        "publicationTypes": [
+          "Comparative Study",
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-09-10T00:00:00.000Z",
+        "activityAt": "2026-12-01T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43113830/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "迈向子宫内膜异位症的统一分类：现有分类系统的比较综述与证据映射",
+          "researchQuestion": "比较现有子宫内膜异位症分类系统在临床相关领域中的表现，并识别哪些组成部分可用于单一国际公认分类。",
+          "studyDesign": "比较综述与证据映射。",
+          "populationAndSample": "通过PubMed检索截至2025年12月31日关于rASRM及2000年后提出的子宫内膜异位症分类系统的出版物，排除病例报告；纳入文献数量摘要未报告。",
+          "methods": "检索词包括分类系统全称及缩写；纳入系统包括rASRM、#Enzian、AAGL、EFI、UBESS、dPEI、Endo-Stage MRI、NMS-E、VNESS、FOATIaRVS和Chapron；按预设领域评价：解剖描述映射、疼痛、生育、生活质量、手术复杂性、手术时长、并发症风险、非侵入性适用性、治疗指导、疾病进展、术后复发和可重复性。",
+          "keyResults": "目前没有分类系统在所有领域均表现良好。#Enzian提供最全面的解剖描述框架；EFI仍是预测术后自然妊娠的最佳验证工具；AAGL、UBESS、dPEI和Endo-Stage MRI在手术复杂性和手术风险分层方面信息量最大。相反，各系统与疼痛、生活质量、疾病进展和治疗反应的相关性通常较弱或不一致；复发预测证据有限，可重复性因系统和临床环境而异。",
+          "limitations": "摘要未报告明确的局限性；检索仅报告PubMed且截至2025年12月31日，纳入文献数量及正式质量评价未在摘要中报告。",
+          "clinicalInterpretation": "现有子宫内膜异位症分类仍具有目的特异性且临床碎片化；作者提出未来可能采用模块化框架，以稳健的解剖描述主干叠加经验证的领域特异性模块，并认为#Enzian最有希望作为进一步发展的结构基础。此为该综述作者观点，非指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "eb3f18a4900dd389027dbd97f6ce5db39e0880bf533dc3fa47d47a5209ec7b51"
+      }
+    ]
+  }
+}
