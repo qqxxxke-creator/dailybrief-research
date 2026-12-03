@@ -1,0 +1,257 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-03T11:18:38.921Z",
+    "dataAsOf": "2026-12-03T11:18:38.921Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及母体肠道微生物群与妊娠结局：与早产、胎儿生长和新生儿健康相关性的系统综述、经阴道超声宫颈长度测量预测自发性早产的诊断效能：一项荟萃分析、子宫内膜异位症在鸡胚绒毛尿囊膜模型中的评估：系统文献综述。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43120864",
+        "pmid": "43120864",
+        "doi": "10.1002/mbo3.70480",
+        "title": "Maternal Gut Microbiota and Pregnancy Outcomes: A Systematic Review of Associations With Preterm Birth, Fetal Growth, and Neonatal Health.",
+        "abstract": "Maternal gut microbiota is a critical modulator of physiological processes during pregnancy, with potential implications across the maternal-fetal continuum. This systematic review synthesized current evidence on the association between maternal gut microbiota and pregnancy outcomes. A comprehensive literature search was conducted across databases, including PubMed, Scopus, and Web of Science. The search identified 7362 records; after screening and full-text assessment, 25 studies met the inclusion criteria. The included studies used diverse observational designs and populations, with microbiome assessment primarily based on 16S ribosomal RNA sequencing. Reduced microbial diversity and depletion of short-chain fatty acid-producing taxa were frequently linked to preterm birth and metabolic dysregulation. Alterations in microbial composition were associated with large-for-gestational-age and fetal growth restriction outcomes. Evidence also suggested that maternal microbiota influences neonatal microbial colonization and early-life growth trajectories. These findings support a systems-level role for the maternal gut microbiota in modulating immune, metabolic, and developmental pathways during pregnancy. Several studies indicate that alterations in the microbiome may precede clinical manifestations, highlighting its potential utility as an early biomarker. Collectively, this evidence suggests the translational potential of microbiome-based strategies for risk stratification and personalized interventions to improve maternal and neonatal health outcomes.",
+        "journal": "MicrobiologyOpen",
+        "authors": [
+          "Adane Desta",
+          "Riyaz Ahmad Rather"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "activityAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43120864/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "母体肠道微生物群与妊娠结局：与早产、胎儿生长和新生儿健康相关性的系统综述",
+          "researchQuestion": "系统综述母体肠道微生物群与妊娠结局之间的关联证据，重点关注早产、胎儿生长和新生儿健康。",
+          "studyDesign": "系统综述；纳入的研究采用不同的观察性设计。",
+          "populationAndSample": "检索识别7362条记录，筛选和全文评估后25项研究符合纳入标准；研究对象为孕妇及母婴人群，具体样本量摘要未报告。",
+          "methods": "在PubMed、Scopus和Web of Science等数据库进行综合文献检索；纳入研究主要基于16S核糖体RNA测序评估微生物组；对当前证据进行综合。摘要未报告开展定量合并分析。",
+          "keyResults": "微生物多样性降低和产短链脂肪酸菌群耗竭常与早产及代谢失调相关；微生物组成改变与大于胎龄儿和胎儿生长受限结局相关；证据提示母体微生物群影响新生儿微生物定植和早期生长轨迹；多项研究提示微生物组改变可能先于临床表现，显示其作为早期生物标志物的潜在用途。",
+          "limitations": "摘要未报告该系统综述的明确局限性；纳入研究采用不同观察性设计和人群，微生物组评估主要基于16S rRNA测序。",
+          "clinicalInterpretation": "摘要认为这些发现支持母体肠道微生物群在妊娠期免疫、代谢和发育通路中的系统层面作用，并提示基于微生物组的风险分层和个体化干预具有转化潜力；现有证据为观察性关联，不能据此推断因果或形成临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "483df647f710e4ae35f4765dc8e3be3c7dc9e94c2f7c6b9985a51ea031cedb40"
+      },
+      {
+        "id": "pmid:43121314",
+        "pmid": "43121314",
+        "doi": "10.3389/fmed.2026.1907216",
+        "title": "Diagnostic efficacy of transvaginal ultrasonographic cervical length measurement for predicting spontaneous preterm birth: a meta-analysis.",
+        "abstract": "INTRODUCTION: Transvaginal ultrasonographic cervical length measurement is used to assess the risk of spontaneous preterm birth (sPTB), but its predictive performance varies across populations and measurement thresholds. This meta-analysis aimed to systematically evaluate its diagnostic efficacy for predicting sPTB.\nMETHODS: PubMed, Embase, Cochrane Library, Web of Science, CNKI, WanFang Data, and VIP were searched from inception to May 31, 2025. Diagnostic studies evaluating transvaginal ultrasound cervical parameters for predicting sPTB were included. Pooled sensitivity, specificity, likelihood ratios, diagnostic odds ratio (DOR), and summary receiver operating characteristic (SROC) curve were calculated using random-effects models.\nRESULTS: Twelve studies involving 24,363 pregnant women were included. For cervical length ≤25 mm predicting sPTB <34 weeks, pooled sensitivity was 0.708 (95%CI: 0.645-0.765), specificity 0.898 (95%CI: 0.893-0.903), and DOR 14.524 (95%CI: 7.988-26.410), with an SROC area under the curve of 0.840. The predictive efficacy increased with stricter sPTB definitions (<37 weeks: DOR=6.34; <34 weeks: DOR=14.52; <33 weeks: DOR=27.71). Combined cervical length and funneling assessment yielded higher diagnostic performance (DOR=15.60) than either parameter alone. Subgroup analyses showed that a cutoff of ≤25 mm provided optimal diagnostic performance. Begg's test ( P = 0.193) indicated no significant publication bias.\nCONCLUSION: Cervical length measurement may contribute to sPTB risk assessment, but the certainty of evidence was low for sensitivity and very low for the other main accuracy estimates. The findings should be interpreted cautiously and do not establish the benefit of routine screening.",
+        "journal": "Frontiers in medicine",
+        "authors": [
+          "Haiyan Zhang",
+          "Na Li",
+          "Pei Ma",
+          "Xiaoli Zhao",
+          "Xiaoliu Shao"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-17T00:00:00.000Z",
+        "activityAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121314/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "经阴道超声宫颈长度测量预测自发性早产的诊断效能：一项荟萃分析",
+          "researchQuestion": "系统评估经阴道超声宫颈长度测量预测自发性早产的诊断效能，并探讨其在不同人群和测量阈值下的差异。",
+          "studyDesign": "诊断准确性荟萃分析。",
+          "populationAndSample": "纳入12项研究，共24,363名孕妇。",
+          "methods": "检索PubMed、Embase、Cochrane Library、Web of Science、CNKI、万方数据和维普数据库，检索时间自建库至2025年5月31日；纳入评估经阴道超声宫颈参数预测自发性早产的诊断研究；采用随机效应模型计算合并敏感性、特异性、似然比、诊断比值比（DOR）和汇总受试者工作特征（SROC）曲线。",
+          "keyResults": "宫颈长度≤25 mm预测<34周自发性早产时，合并敏感性为0.708（95%CI：0.645-0.765），特异性为0.898（95%CI：0.893-0.903），DOR为14.524（95%CI：7.988-26.410），SROC曲线下面积为0.840。预测效能随自发性早产定义更严格而增加（<37周：DOR=6.34；<34周：DOR=14.52；<33周：DOR=27.71）。宫颈长度联合漏斗部评估的诊断效能（DOR=15.60）高于任一单独参数。亚组分析显示≤25 mm截断值提供最佳诊断效能。Begg检验（P=0.193）提示无显著发表偏倚。",
+          "limitations": "作者指出敏感性证据确定性低，其他主要准确性估计的证据确定性极低；摘要未报告其他明确局限性。",
+          "clinicalInterpretation": "宫颈长度测量可能有助于自发性早产风险评估，但证据确定性低至极低，结果应谨慎解释，且不能确立常规筛查的获益。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "78450827daf983027a7c5a7f98972984a5fe3abef61cc922ae37ff33598002ab"
+      },
+      {
+        "id": "pmid:43123329",
+        "pmid": "43123329",
+        "doi": "10.1007/s00404-026-08627-5",
+        "title": "Assessment of endometriosis in the chorioallantoic membrane model: a systematic literature review.",
+        "abstract": "INTRODUCTION: Endometriosis is one of the most common benign gynaecological diseases. Because it shares several hallmarks of cancer, it has been studied in 3D in vivo models established in oncological research. The chorioallantoic membrane (CAM) model allows primary patient tissue to be analysed and has been used to study characteristics of both tumours and endometriosis tissue. This review evaluates the existing literature on the use of the CAM model in endometriosis research.\nMETHODS: A literature search was conducted in PubMed. Studies investigating engrafted endometriosis tissue, endometrium or peritoneal fluid in the CAM model were included. Two reviewers screened all records independently. The results were synthesised narratively by the biological parameter investigated, and each study was appraised for the material engrafted, comparator design, route of administration and reporting.\nRESULTS: Twelve of 19 studies (63%) engrafted eutopic endometrium alone, 5 (26%) used endometriotic tissue or cells, and 2 (11%) applied peritoneal fluid alone. Angiogenesis was the parameter most often investigated, with vascular endothelial growth factor (VEGF), angiopoietins 1 and 2, and matrix metalloproteinases (MMPs) 1, 2 and 9 the dominant readouts; their expression correlated with the degree of neovascularisation. Expression-based comparisons of eutopic endometrium between women with and without endometriosis showed no differences, whereas the single study using a functional perfusion readout distinguished endometriotic tissue from healthy endometrium. All five studies applying a substance did so topically. Embryo sex was determined in only two studies; in one, it decided whether a treatment effect was detectable at all.\nCONCLUSION: The CAM model reliably supports engraftment, vascularisation and invasion of human endometrial and endometriotic tissue, and suits short-term, patient-derived, quantitative studies of angiogenesis, matrix remodelling and local drug effects. Grafts of eutopic endometrium model its ectopic implantation, an important step in the pathogenesis of endometriosis, whereas endometriotic tissue allows established lesions to be studied; the appropriate material depends on the research question. Determining embryo sex and using the intravascular route would further extend the applications of the model.",
+        "journal": "Archives of gynecology and obstetrics",
+        "authors": [
+          "Aida Nonn",
+          "Cynthia Kohl",
+          "Emilia Maria Solano",
+          "Nina Kurz-Mammri",
+          "Silke Haerteis"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "activityAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123329/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "子宫内膜异位症在鸡胚绒毛尿囊膜模型中的评估：系统文献综述",
+          "researchQuestion": "评估现有文献中鸡胚绒毛尿囊膜（CAM）模型用于子宫内膜异位症研究的情况。",
+          "studyDesign": "系统文献综述；由两名评价者独立筛选，并按所研究的生物学参数进行叙述性综合。",
+          "populationAndSample": "PubMed检索纳入19项研究；研究对象为移植子宫内膜异位组织、子宫内膜或腹腔液的CAM模型，具体患者样本量摘要未报告。",
+          "methods": "在PubMed进行文献检索；纳入研究CAM模型中移植子宫内膜异位组织、子宫内膜或腹腔液的研究；两名评价者独立筛选全部记录；按所研究的生物学参数叙述性综合结果，并评价移植材料、对照设计、给药途径和报告情况。",
+          "keyResults": "19项研究中，12项（63%）仅移植在位子宫内膜，5项（26%）使用子宫内膜异位组织或细胞，2项（11%）仅使用腹腔液。血管生成是最常研究的参数，主要读出指标为血管内皮生长因子（VEGF）、血管生成素1和2以及基质金属蛋白酶（MMP）1、2和9；其表达与新生血管化程度相关。对有无子宫内膜异位症女性的在位子宫内膜进行基于表达的比较未显示差异，而唯一使用功能性灌注读出指标的研究能够区分子宫内膜异位组织与健康子宫内膜。所有5项应用某种物质的研究均采用局部给药。仅2项研究确定胚胎性别；其中1项研究显示胚胎性别决定是否能检测到治疗效果。",
+          "limitations": "摘要未报告明确的局限性；该系统综述按生物学参数进行叙述性综合，且仅2项研究确定胚胎性别。",
+          "clinicalInterpretation": "CAM模型可支持人子宫内膜和子宫内膜异位组织的移植、血管化和侵袭，适用于短期的、患者来源的血管生成、基质重塑和局部药物效应定量研究；移植材料的选择取决于研究问题。该模型研究证据不能直接转化为临床诊疗建议。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "362000a42b223c0f3cee05418d3e9e71d58de7314f7ad05dfc21dd165e32fb15"
+      },
+      {
+        "id": "pmid:43121824",
+        "pmid": "43121824",
+        "doi": "10.2147/dddt.s652353",
+        "title": "Efficacy and Safety of Remimazolam for Sedation During Hysteroscopy: A Randomized Controlled Trial.",
+        "abstract": "BACKGROUND: Remimazolam has emerged as a promising alternative sedative agent to propofol, but evidence regarding its efficacy and safety for sedation during hysteroscopy remains limited. This study aimed to compare remimazolam with propofol for sedation during hysteroscopy.\nPATIENTS AND METHODS: This was an investigator-initiated, prospective, single-center, and randomized controlled trial. Patients undergoing hysteroscopy were randomly allocated in a 1:1 ratio to receive either remimazolam or propofol sedation. The primary outcome was the success rate of sedation. Secondary outcomes included initial success rate of sedation, graded intraoperative body movement, induction time, recovery time, hypotension, bradycardia, respiratory depression, and injection pain.\nRESULTS: 106 patients were randomly assigned to receive remimazolam (n = 53) or propofol (n = 54) for sedation. There were no significant differences for the success rate of sedation (96.2% vs 100%, P = 0.24). However, remimazolam was associated with a lower initial success rate of sedation (64.2% vs 88.9%, P < 0.01), longer recovery time (mean [SD], 522.89 [185.89] s vs 451.24 [144.16] s; mean difference = 71.65, 95% CI = 7.95 to 135.34, P = 0.03), and a higher incidence of clinically significant body movement (32.1% vs 11.1%, P = 0.01). Remimazolam was associated with lower incidences of hypotension (30.2% vs 55.6%, P = 0.01) and injection pain (0% vs 11.1%, P = 0.04). No significant differences were observed in induction time, bradycardia, or respiratory depression.\nCONCLUSION: Remimazolam provides a comparable overall success rate of sedation to propofol for hysteroscopy but is associated with a lower initial success rate and a higher likelihood of disruptive intraoperative body movement. Anesthesiologists should use it with caution and consider adjunctive strategies to optimize surgical conditions.",
+        "journal": "Drug design, development and therapy",
+        "authors": [
+          "Feng Lin",
+          "Guo Yu",
+          "Hai-Fei Xiang",
+          "Jun-Ming Chen",
+          "Rui Lu",
+          "Yi-Min Gao",
+          "Zi-Meng Zhu"
+        ],
+        "publicationTypes": [
+          "Case Reports",
+          "Clinical Trial",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "activityAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121824/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "minimally-invasive-surgery"
+        ],
+        "assignedTopicId": "minimally-invasive-surgery",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 7.5,
+          "recency": 10,
+          "total": 91.25,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "瑞马唑仑用于宫腔镜镇静的有效性和安全性：一项随机对照试验",
+          "researchQuestion": "比较瑞马唑仑与丙泊酚在宫腔镜镇静中的有效性和安全性。",
+          "studyDesign": "研究者发起的、前瞻性、单中心、随机对照试验；按1:1比例随机分配。",
+          "populationAndSample": "接受宫腔镜的患者106例被随机分配接受瑞马唑仑（n=53）或丙泊酚（n=54）镇静；摘要未报告其他人口学特征。",
+          "methods": "患者按1:1随机接受瑞马唑仑或丙泊酚镇静；主要结局为镇静成功率；次要结局包括初始镇静成功率、术中体动分级、诱导时间、恢复时间、低血压、心动过缓、呼吸抑制和注射痛。",
+          "keyResults": "镇静成功率组间无显著差异（96.2% vs 100%，P=0.24）。瑞马唑仑与较低的初始镇静成功率相关（64.2% vs 88.9%，P<0.01）、恢复时间更长（均值[SD] 522.89[185.89] s vs 451.24[144.16] s；均数差=71.65，95%CI=7.95至135.34，P=0.03），并具有更高的临床显著体动发生率（32.1% vs 11.1%，P=0.01）。瑞马唑仑与较低的低血压发生率（30.2% vs 55.6%，P=0.01）和注射痛发生率（0% vs 11.1%，P=0.04）相关。诱导时间、心动过缓和呼吸抑制无显著差异。",
+          "limitations": "摘要未报告研究局限性；另，摘要称106例被随机分配，但瑞马唑仑53例与丙泊酚54例相加为107例，摘要未解释该不一致。",
+          "clinicalInterpretation": "在宫腔镜镇静中，瑞马唑仑的总体镇静成功率与丙泊酚相当，但初始成功率较低，且术中破坏性体动可能性更高；作者结论认为麻醉科医生应谨慎使用，并考虑辅助策略以优化手术条件。该单篇试验结果不能直接作为临床指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "e32bf5ffe7dd86165847a09fce25cfa14347b9c9166e7dcb1d2b74489713cd4c"
+      },
+      {
+        "id": "doi:10.1016/j.ajog.2026.11.025",
+        "doi": "10.1016/j.ajog.2026.11.025",
+        "title": "The Protective Role of Cervical Conization in Early Cervical Cancer: Evidence from a Bayesian Network Meta-Analysis of Surgical Approaches",
+        "abstract": "The LACC trial showed survival disadvantages with minimally invasive radical hysterectomy for early-stage cervical cancer. Preoperative conization may mitigate this recurrence risk, yet quantitative evidence is lacking across surgical strategies. This study evaluates the impact of preoperative conization on disease-free survival and compares its effects across surgical approaches to guide individualized treatment decisions.",
+        "journal": "American Journal of Obstetrics & Gynecology",
+        "authors": [
+          "Lihua Chen, Hua Yang, Yibin Zhu, Yanlin Chen, Bin Sun, Mu Xu, Yang Xiang, Pengming Sun"
+        ],
+        "publicationTypes": [],
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "activityAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.ajog.org/article/S0002-9378(26)00655-1/fulltext?rss=yes",
+        "sourceKinds": [
+          "journal-rss"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "宫颈锥切在早期宫颈癌中的保护作用：手术方式贝叶斯网络荟萃分析的证据",
+          "researchQuestion": "评估术前宫颈锥切对早期宫颈癌无病生存的影响，并比较其在不同手术方式中的效应，以指导个体化治疗决策。",
+          "studyDesign": "贝叶斯网络荟萃分析（依据题名）；具体检索和纳入方法摘要未报告。",
+          "populationAndSample": "早期宫颈癌患者；样本量摘要未报告。",
+          "methods": "摘要未报告具体方法；研究目的为评估术前宫颈锥切对无病生存的影响，并跨手术方式比较其效应。",
+          "keyResults": "摘要未报告本研究的定量结果；背景提及LACC试验显示早期宫颈癌微创根治性子宫切除术存在生存劣势，术前锥切可能降低复发风险，但跨手术策略的定量证据缺乏。",
+          "limitations": "摘要未报告。",
+          "clinicalInterpretation": "题名提示关注宫颈锥切的保护作用，但摘要仅提供背景和研究目的，未提供结果数据，无法据此评价术前锥切对无病生存的影响或改变临床实践。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "3901c08ce1c5c5045137484e2ae9be83daa04126a5bbc2564b30147d154e5ca8"
+      }
+    ]
+  }
+}
