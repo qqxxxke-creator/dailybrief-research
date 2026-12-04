@@ -1,0 +1,268 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-04T07:46:36.734Z",
+    "dataAsOf": "2026-12-04T07:46:36.734Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及MTHFR和MTRR多态性与男性不育的关联：一项更新的系统综述和荟萃分析、慢性疾病中的卟啉单胞菌属：口腔感染之外证据的系统综述、卢旺达基加利四家选定转诊医院早产的患病率、危险因素和早期新生儿结局：分娩登记数据的横断面分析。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43128812",
+        "pmid": "43128812",
+        "doi": "10.3389/frph.2026.2019031",
+        "title": "Associations of MTHFR and MTRR polymorphisms with male infertility: an updated systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Evidence linking folate-metabolism gene variants to male infertility remains inconsistent. We evaluated the associations of MTHFR C677 T, MTHFR A1298C, and MTRR A66G with male infertility and assessed the credibility of statistically significant findings.\nMETHODS: Electronic databases were searched for eligible studies up to March 30, 2026. Odds ratios (ORs) and 95% confidence intervals (CIs) were pooled across five genetic comparisons. Subgroup and sensitivity analyses examined variation by ethnicity, source of controls, study quality, and Hardy-Weinberg equilibrium. Credibility was assessed using the false-positive report probability, Bayesian false discovery probability, and criteria informed by the Venice framework.\nRESULTS: The analysis comprised 99 variant-specific datasets: 63 for MTHFR C677T, 34 for MTHFR A1298C, and two for MTRR A66G. In the homozygote comparison, higher odds of male infertility were observed for C677T (TT vs. CC: OR = 1.80, 95% CI = 1.55-2.09), A1298C (CC vs. AA: OR = 1.32, 95% CI = 1.05-1.67), and A66G (GG vs. AA: OR = 3.33, 95% CI = 1.70-6.51). Associations varied across genetic comparisons and population subgroups. For C677T, positive associations were observed in several Asian subgroups, whereas inverse associations were observed in the African subgroup under the dominant and allelic comparisons. The overall C677T associations remained statistically significant in the analysis restricted to high-quality studies with controls in Hardy-Weinberg equilibrium; the A1298C associations did not. A66G evidence was limited to two East Asian studies. None of the statistically significant associations met the combined credibility criteria.\nCONCLUSION: The pooled analyses suggested associations between these variants and male infertility, but the credibility assessment did not support firm conclusions. The instability of the A1298C findings and limited A66G evidence warrant particular caution. Further well-designed studies are needed to clarify these associations.",
+        "journal": "Frontiers in reproductive health",
+        "authors": [
+          "Bo Ge",
+          "Fangming Xu",
+          "Li Gao",
+          "Wentao Liao",
+          "Xiaohui Bai"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-18T00:00:00.000Z",
+        "activityAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43128812/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 6,
+          "recency": 10,
+          "total": 91,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "MTHFR和MTRR多态性与男性不育的关联：一项更新的系统综述和荟萃分析",
+          "researchQuestion": "评估MTHFR C677T、MTHFR A1298C和MTRR A66G与男性不育的关联，并评估统计学显著发现的可信度。",
+          "studyDesign": "更新的系统综述与荟萃分析。",
+          "populationAndSample": "共纳入99个变异特异性数据集：MTHFR C677T 63个、MTHFR A1298C 34个、MTRR A66G 2个；检索截至2026年3月30日。",
+          "methods": "检索电子数据库获取 eligible 研究；在五种遗传比较中合并比值比（OR）和95%置信区间（CI）；按种族、对照来源、研究质量和Hardy-Weinberg平衡进行亚组与敏感性分析；采用假阳性报告概率、贝叶斯假发现概率及Venice框架相关标准评估可信度。",
+          "keyResults": "在纯合子比较中，男性不育 odds 升高见于C677T（TT vs. CC：OR=1.80，95% CI=1.55-2.09）、A1298C（CC vs. AA：OR=1.32，95% CI=1.05-1.67）和A66G（GG vs. AA：OR=3.33，95% CI=1.70-6.51）。关联因遗传比较和人群亚组而异。C677T在若干亚洲亚组中呈正相关，而在非洲亚组的显性和等位基因比较中呈反向关联。在仅纳入对照符合Hardy-Weinberg平衡的高质量研究时，C677T总体关联仍具统计学显著性，A1298C关联则不再显著。A66G证据仅来自两项东亚研究。没有任何统计学显著关联满足联合可信度标准。",
+          "limitations": "可信度评估不支持确定性结论；A1298C结果不稳定，A66G证据有限，需进一步设计良好的研究阐明这些关联。",
+          "clinicalInterpretation": "合并分析提示这些变异与男性不育存在统计学关联，但可信度评估不支持形成确定性结论，不能据此转化为临床建议或指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "360bc02e664ee59d8dba9bc500cbd2a50d7aaba6b249479b0044d132851f5f74"
+      },
+      {
+        "id": "pmid:43128764",
+        "pmid": "43128764",
+        "doi": "10.3389/fmicb.2026.1922292",
+        "title": "Porphyromonas species in chronic disease: a systematic review of evidence beyond oral infection.",
+        "abstract": "Porphyromonas has traditionally been regarded as an oral pathogen, yet increasing evidence suggests a broader role in systemic chronic disease. We conducted a systematic review to synthesize evidence linking Porphyromonas species to systemic disease, with particular attention to the predominance of P. gingivalis and emerging evidence for other members of the genus. Five databases (MEDLINE, EMBASE, CENTRAL, CDSR, and Scopus) were searched through June 6, 2025. Following independent screening and data extraction, 194 human, animal, and in vitro studies met the inclusion criteria. Because of substantial heterogeneity, findings were synthesized narratively. Across studies, Porphyromonas species were associated with metabolic, cardiovascular, neurological, inflammatory, gynecologic, and cancer-related diseases. Human studies consistently reported greater detection or abundance of Porphyromonas in diseased tissues compared with healthy controls, while experimental models demonstrated immune dysregulation, inflammatory signaling, epithelial barrier disruption, metabolic alterations, and tissue injury following exposure. P. gingivalis predominated across most disease contexts, whereas species such as P. somerae emerged as potential contributors to gynecologic disease and endometrial cancer. Collectively, the evidence demonstrates associations between Porphyromonas and systemic disease phenotypes in humans, while experimental models provide biological plausibility for potential contributions to disease-related pathways beyond periodontitis. Current evidence is limited by methodological heterogeneity and predominantly observational, detection-based studies, restricting causal inference. Future longitudinal and mechanistic investigations are needed to determine the diagnostic, prognostic, and therapeutic significance of Porphyromonas species in systemic disease.",
+        "journal": "Frontiers in microbiology",
+        "authors": [
+          "Arelys A Angueira-Laureano",
+          "Dzifa H Ameko",
+          "Hannah M Bethel",
+          "Madison R Marco",
+          "Marina R S Walther-Antonio"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-18T00:00:00.000Z",
+        "activityAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43128764/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 3.75,
+          "recency": 10,
+          "total": 88.75,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "慢性疾病中的卟啉单胞菌属：口腔感染之外证据的系统综述",
+          "researchQuestion": "综合卟啉单胞菌属与系统性疾病关联的证据，重点关注牙龈卟啉单胞菌的优势地位及其他菌种的新兴证据。",
+          "studyDesign": "系统综述；因异质性较大采用叙述性综合。",
+          "populationAndSample": "共194项符合纳入标准的人体、动物和体外研究；检索截至2025年6月6日。",
+          "methods": "检索MEDLINE、EMBASE、CENTRAL、CDSR和Scopus五个数据库；独立筛选和数据提取；因研究间异质性较大，对发现进行叙述性综合。",
+          "keyResults": "卟啉单胞菌属与代谢、心血管、神经、炎症、妇科及癌症相关疾病相关。人体研究一致报告病变组织中卟啉单胞菌的检出率或丰度高于健康对照；实验模型显示暴露后出现免疫失调、炎症信号、上皮屏障破坏、代谢改变和组织损伤。牙龈卟啉单胞菌在多数疾病情境中占主导，而P. somerae等菌种被视为妇科疾病和子宫内膜癌的潜在贡献者。",
+          "limitations": "当前证据受方法学异质性限制，且以观察性和检测性研究为主，限制因果推断；需要未来纵向和机制研究。",
+          "clinicalInterpretation": "证据显示卟啉单胞菌与人类系统性疾病表型存在关联，实验模型提供潜在疾病相关通路的生物学合理性，但不足以支持因果结论或诊断、预后、治疗应用。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "3fe8f7b42fd8e5cd42989e3e1863ef3ccdbad13093ee9c95b15748659cfe0e77"
+      },
+      {
+        "id": "pmid:43127339",
+        "pmid": "43127339",
+        "doi": "10.1186/s12884-026-09966-6",
+        "title": "Prevalence, risk factors and early neonatal outcomes of preterm birth at four selected referral hospitals in Kigali, Rwanda: a cross-sectional analysis of delivery register data.",
+        "abstract": "BACKGROUND: Preterm birth delivery before 37 completed weeks of gestation is a leading cause of neonatal mortality and long-term morbidity worldwide. Rwandan evidence comes mainly from community cohorts and single district hospitals, and the burden, determinants and immediate neonatal consequences of preterm birth in the referral hospitals that manage the country's most complicated pregnancies have not been characterised. We determined the prevalence, risk factors and early neonatal outcomes of preterm birth at four selected referral hospitals in Kigali, and distinguished spontaneous from provider-initiated preterm birth.\nMETHODS: We conducted a cross-sectional analysis of routine delivery-register data from four selected referral hospitals in Kigali (Kibagabaga, La Croix du Sud, Masaka and Muhima), covering all deliveries recorded between November 2023 and March 2024. Preterm birth was defined as gestational age < 37 completed weeks, recorded categorically in the register (< 34, 35-37, 38-40 and > 40 weeks). We hypothesised that, in a referral population, acute obstetric complications rather than the nutritional and infectious exposures reported from Rwandan community cohorts would be the dominant correlates of preterm birth. Preterm births were classified as spontaneous (spontaneous labour onset) or provider-initiated (induction or pre-labour caesarean section), and each phenotype was modelled separately against term deliveries. Factors independently associated with preterm birth were identified using multivariable logistic regression with hospital fixed effects. Early neonatal outcomes were compared between preterm and term neonates and reported with 95% confidence intervals (CI).\nRESULTS: Of 5,520 deliveries, 623 (11.3%, 95% CI 10.5-12.1) were preterm: 121 (2.2%) early preterm (< 34 weeks) and 502 (9.1%) late preterm (35-37 weeks). Preterm births were predominantly spontaneous (488; 78.3%) rather than provider-initiated (135; 21.7%), and the two phenotypes had distinct correlate profiles. Spontaneous preterm birth was associated with antenatal hospitalisation (adjusted odds ratio [aOR] 12.85, 95% CI 7.03-23.50), antepartum haemorrhage (aOR 2.86, 1.22-6.67) and lower body-mass index (aOR 0.93 per kg/m², 0.90-0.96), whereas provider-initiated preterm birth was associated with multiple pregnancy (aOR 6.90, 2.11-22.55), pre-eclampsia (aOR 5.38, 2.37-12.24), antepartum haemorrhage (aOR 3.57, 1.00-12.75) and older maternal age (aOR 1.05 per year, 1.03-1.08). Preterm neonates had higher rates of NICU admission (23.8%, 95% CI 20.6-27.3 versus 3.3%, 2.8-3.8), resuscitation (10.6%, 8.4-13.3 versus 3.3%, 2.9-3.9), low birth weight (41.1%, 37.0-45.3 versus 3.5%, 3.0-4.1) and in-hospital death (7.7%, 5.9-10.1 versus 0.9%, 0.7-1.2; all p < 0.001). In-hospital mortality reached 28.1% (20.9-36.7) among the 121 neonates born before 34 weeks.\nCONCLUSIONS: Preterm birth affected more than one in ten deliveries at these four referral hospitals and carried a heavy early-neonatal mortality burden. Separating the two phenotypes shows that pre-eclampsia and multiple pregnancy operate through provider-initiated delivery, while antenatal hospitalisation marks the severity of pregnancies that end in spontaneous preterm labour; the pooled estimate obscures this distinction. Because the design is cross-sectional and the setting is referral-based, these are risk markers for antenatal stratification rather than demonstrated causes, and the prevalence should not be read as a population estimate for Kigali or for Rwanda.",
+        "journal": "BMC pregnancy and childbirth",
+        "authors": [
+          "Absolomon Gashaija",
+          "Candide Mugeni Girimpundu",
+          "Denise Musengimana",
+          "Etienne Nsereko",
+          "Japhet Ishimwe",
+          "Jean Paul Niyigaba",
+          "Josephine Uzayisenga",
+          "Lawrence Rugema",
+          "Marie Josée Mwiseneza",
+          "Ornella Mpinganzima",
+          "Patricia Moreland",
+          "Richard Kalisa",
+          "Sylvestre Gasurira"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-14T00:00:00.000Z",
+        "activityAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43127339/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "卢旺达基加利四家选定转诊医院早产的患病率、危险因素和早期新生儿结局：分娩登记数据的横断面分析",
+          "researchQuestion": "确定基加利四家选定转诊医院早产的患病率、危险因素和早期新生儿结局，并区分自发性早产与医源性早产。",
+          "studyDesign": "基于常规分娩登记数据的横断面分析。",
+          "populationAndSample": "覆盖2023年11月至2024年3月四家选定转诊医院（Kibagabaga、La Croix du Sud、Masaka和Muhima）记录的全部分娩，共5,520例；其中623例（11.3%，95% CI 10.5-12.1）为早产，包括121例（2.2%）早期早产（<34周）和502例（9.1%）晚期早产（35-37周）。",
+          "methods": "早产定义为妊娠不足37个完成周，登记中按类别记录（<34、35-37、38-40和>40周）；将早产分为自发性（自然临产）或医源性（引产或临产前剖宫产），分别与足月分娩建模；采用医院固定效应的多变量logistic回归识别独立相关因素；比较早产与足月新生儿的早期结局并报告95% CI。",
+          "keyResults": "早产以自发性为主（488例；78.3%），医源性为135例（21.7%）。自发性早产与产前住院（aOR 12.85，95% CI 7.03-23.50）、产前出血（aOR 2.86，1.22-6.67）和较低体重指数（每kg/m² aOR 0.93，0.90-0.96）相关；医源性早产与多胎妊娠（aOR 6.90，2.11-22.55）、子痫前期（aOR 5.38，2.37-12.24）、产前出血（aOR 3.57，1.00-12.75）和较高母亲年龄（每岁aOR 1.05，1.03-1.08）相关。早产儿NICU入住率（23.8%，95% CI 20.6-27.3 vs. 3.3%，2.8-3.8）、复苏（10.6%，8.4-13.3 vs. 3.3%，2.9-3.9）、低出生体重（41.1%，37.0-45.3 vs. 3.5%，3.0-4.1）和院内死亡（7.7%，5.9-10.1 vs. 0.9%，0.7-1.2；均p<0.001）更高。121例<34周新生儿中院内死亡率为28.1%（20.9-36.7）。",
+          "limitations": "横断面设计和转诊医院环境限制解释；这些是产前分层的风险标志而非已证实病因；患病率不应解读为基加利或卢旺达的人群估计。",
+          "clinicalInterpretation": "在这些转诊医院中，早产影响超过十分之一的分娩并伴随沉重的早期新生儿死亡负担；区分自发性与医源性早产显示不同风险标志，提示可用于产前风险分层研究，但不能视为病因或人群患病率。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "e8d17ecdb1ae2a034f6710b523c05fda128e5e36adb910d4a6586f9d1c2db0ab"
+      },
+      {
+        "id": "pmid:43128501",
+        "pmid": "43128501",
+        "doi": "10.3389/fonc.2026.2022299",
+        "title": "Incremental prognostic value of pretreatment exosomal miR-6763-5p for postoperative progression-free survival in epithelial ovarian cancer.",
+        "abstract": "INTRODUCTION: Epithelial ovarian cancer (EOC) has a high recurrence rate and lacks reliable noninvasive prognostic biomarkers. Our previous work showed that plasma exosomal miR-4479 and miR-6763-5p have diagnostic value, but their prognostic role is unclear. This study aimed to evaluate their associations with postoperative progression-free survival (PFS) and assess the incremental prognostic value of miR-6763-5p in EOC.\nMETHODS: This single-center prospective study included 126 newly diagnosed EOC patients. Associations with PFS were analyzed using Kaplan-Meier and Cox regression. Incremental value was assessed by nested model comparisons, with internal validation using 1,000 bootstrap resamples.\nRESULTS: During follow-up, 72 PFS events occurred. Low miR-6763-5p expression was significantly associated with poorer PFS (HR = 0.500, P = 0.004). Adding miR-6763-5p to the clinical model significantly improved model fit (likelihood ratio test: χ² = 8.319, P = 0.004), indicating additional prognostic information beyond conventional clinicopathological factors.\nDISCUSSION: Pretreatment plasma exosomal miR-6763-5p provides incremental prognostic information for postoperative PFS in EOC, but external validation is required before clinical use.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Fang Zhang",
+          "Haorui Sun",
+          "Liang Chen",
+          "Nuo Xu",
+          "Ruyue Cui",
+          "Shiwen Wang",
+          "Shuya Pang",
+          "Yuanyuan Guo"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-18T00:00:00.000Z",
+        "activityAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43128501/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "治疗前外泌体miR-6763-5p对上皮性卵巢癌术后无进展生存期的增量预后价值",
+          "researchQuestion": "评估血浆外泌体miR-4479和miR-6763-5p与上皮性卵巢癌术后无进展生存期（PFS）的关联，并评估miR-6763-5p的增量预后价值。",
+          "studyDesign": "单中心前瞻性研究。",
+          "populationAndSample": "纳入126例新诊断上皮性卵巢癌患者；随访期间发生72例PFS事件。",
+          "methods": "采用Kaplan-Meier和Cox回归分析PFS关联；通过嵌套模型比较评估增量价值，并使用1,000次bootstrap重抽样进行内部验证。",
+          "keyResults": "低miR-6763-5p表达与更差PFS显著相关（HR=0.500，P=0.004）。将miR-6763-5p加入临床模型显著改善模型拟合（似然比检验：χ²=8.319，P=0.004），提示在常规临床病理因素之外提供额外预后信息。",
+          "limitations": "单中心研究；临床使用前需要外部验证；摘要未报告miR-4479的PFS关联结果。",
+          "clinicalInterpretation": "治疗前血浆外泌体miR-6763-5p可能为上皮性卵巢癌术后PFS提供增量预后信息，但尚需外部验证，未达到临床使用阶段。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "097c829cec08353b91d64acda26db4e0a9b3294f4ba8b8cbdc4750cf9a1511e8"
+      },
+      {
+        "id": "pmid:43128520",
+        "pmid": "43128520",
+        "doi": "10.3389/fmed.2026.2012932",
+        "title": "Integration of serum surface-enhanced Raman spectroscopy with inflammatory and clinical features for non-invasive detection of endometriosis.",
+        "abstract": "BACKGROUND: The non-invasive diagnosis of endometriosis remains challenging because conventional circulating biomarkers have limited discriminatory capacity. Serum surface-enhanced Raman spectroscopy (SERS) provides a comprehensive biochemical fingerprint that may complement established clinical markers. This study investigated the diagnostic potential of integrating serum SERS signatures with cancer antigen 125 (CA125) and systemic inflammatory indices for distinguishing endometriosis from benign gynecologic conditions.\nMETHODS: This study included 200 surgical patients, comprising 120 patients with endometriosis and 80 benign gynecologic controls, alongside 40 healthy women serving as a secondary spectral reference. The surgical cohort was divided into development ( n = 140) and internal test ( n = 60) sets. Four diagnostic models were evaluated: CA125 alone, an inflammatory model incorporating C-reactive protein (CRP), systemic immune-inflammation index (SII), and prognostic nutritional index (PNI), a six-peak SERS model, and a combined model. Diagnostic performance was assessed through receiver operating characteristic analysis, calibration, and threshold-based classification. Associations between SERS-derived probabilities, inflammatory markers, and disease stage were also examined.\nRESULTS: Six Raman bands exhibited distinct intensity patterns across the study groups. Principal component analysis revealed differences in spectral profiles, with the first two components explaining 69.8% of the total variance. In the internal test set, the areas under the curve (AUCs) were 0.873 for CA125, 0.763 for the inflammatory model, 0.773 for SERS, and 0.907 (95% CI: 0.822-0.973) for the combined model. The combined model achieved a Brier score of 0.124, with 66.7% sensitivity, 91.7% specificity, and 76.7% accuracy at a predefined threshold of 0.72. SERS-derived probabilities were positively correlated with rASRM stage ( ρ = 0.60), SII ( ρ = 0.35), and CRP ( ρ = 0.24). Furthermore, significantly higher probabilities were observed in stage III-IV than in stage I-II endometriosis in the 36-patient stage analysis ( P = 0.0014).\nCONCLUSION: Serum SERS revealed disease-associated spectral signatures related to endometriosis severity. Integrating SERS with CA125 and inflammatory indices achieved the highest observed diagnostic discrimination and high specificity in internal testing, highlighting the potential of multimodal serum profiling as a complementary approach to endometriosis assessment.",
+        "journal": "Frontiers in medicine",
+        "authors": [
+          "Xue Zhou",
+          "Yufeng Liu",
+          "Zhimiao Bai"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-18T00:00:00.000Z",
+        "activityAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43128520/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "血清表面增强拉曼光谱与炎症及临床特征整合用于子宫内膜异位症的无创检测",
+          "researchQuestion": "评估将血清SERS特征与CA125及系统性炎症指标整合用于区分子宫内膜异位症与良性妇科疾病的诊断潜力。",
+          "studyDesign": "基于手术患者的诊断模型开发与内部测试研究，设开发集和内部测试集。",
+          "populationAndSample": "纳入200例手术患者（120例子宫内膜异位症、80例良性妇科对照），另纳入40名健康女性作为次要光谱参考；手术队列分为开发集（n=140）和内部测试集（n=60）；分期分析纳入36例。",
+          "methods": "评估四种诊断模型：单用CA125、包含CRP、SII和PNI的炎症模型、六峰SERS模型及联合模型；通过受试者工作特征分析、校准和基于阈值的分类评估诊断性能；分析SERS衍生概率与炎症标志及疾病分期的关联。",
+          "keyResults": "六个拉曼谱带在各研究组间显示不同强度模式；主成分分析显示光谱轮廓差异，前两个主成分解释总方差的69.8%。内部测试集中，AUC分别为CA125 0.873、炎症模型0.763、SERS 0.773、联合模型0.907（95% CI：0.822-0.973）。联合模型Brier评分为0.124，在预设阈值0.72下敏感度66.7%、特异度91.7%、准确率76.7%。SERS衍生概率与rASRM分期（ρ=0.60）、SII（ρ=0.35）和CRP（ρ=0.24）呈正相关。在36例分期分析中，III-IV期概率显著高于I-II期（P=0.0014）。",
+          "limitations": "诊断性能来自内部测试集，摘要未报告外部验证；分期分析仅36例；结果为诊断探索性证据，需进一步验证。",
+          "clinicalInterpretation": "血清SERS显示与子宫内膜异位症严重程度相关的疾病光谱特征；整合SERS、CA125和炎症指标在内部测试中达到最高判别力和高特异度，提示多模态血清分析可能作为子宫内膜异位症评估的补充方法，但不能作为确诊依据。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "d2b774518f4decda30605b55d5e46719b09524a3ab526baa99d4de6817f4ba59"
+      }
+    ]
+  }
+}
