@@ -1,0 +1,255 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-04T23:48:10.100Z",
+    "dataAsOf": "2026-12-04T23:48:10.100Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及子痫前期产后期心理影响：抑郁与创伤后应激的比较研究、预测和预防早产的妊娠保健——主要来自高收入环境的临床实践调查、宫颈癌术后辅助同步放化疗相关血液学不良事件谱及影响因素。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43132979",
+        "pmid": "43132979",
+        "doi": "10.1186/s41155-026-00407-z",
+        "title": "Psychological effects of preeclampsia in the postpartum period: a comparative study on depression and post-traumatic stress.",
+        "abstract": "OBJECTIVE: This study aims to investigate the psychological effects of preeclampsia on women in the postpartum period by comparing levels of depression and post-traumatic stress symptoms between women with preeclampsia and those with normotensive pregnancies.\nMETHODS: This cross-sectional study was conducted in a public hospital located in Gaziantep, Turkey. A total of 176 postpartum women (88 diagnosed with preeclampsia, 88 with normotensive pregnancies) participated in the study. Data were collected using a sociodemographic questionnaire, the Edinburgh Postnatal Depression Scale (EPDS), and the Modified Perinatal Posttraumatic Stress Disorder Questionnaire (PPQ). Independent samples t-tests, Pearson correlation analysis, and one-way ANOVA were performed to compare the groups and examine the relationships between study variables.\nRESULTS: Women with preeclampsia had significantly higher mean scores on the EPDS and both subscales of the PPQ-Intrusive Thoughts and Avoidance, and Hyperarousal and Numbness-compared to normotensive women (p < .001). These findings indicate that preeclampsia is associated with an increased risk of postpartum depression and post-traumatic stress symptoms.\nCONCLUSION: The results suggest that preeclampsia is associated with adverse psychological outcomes during the postpartum period. It is recommended that healthcare professionals implement routine psychological screening and early intervention programs for women with a history of preeclampsia.",
+        "journal": "Psicologia, reflexao e critica : revista semestral do Departamento de Psicologia da UFRGS",
+        "authors": [
+          "Büşra Tatar",
+          "Mustafa Kılavuz",
+          "Refika Genç"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-15T00:00:00.000Z",
+        "activityAt": "2026-12-04T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132979/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "子痫前期产后期心理影响：抑郁与创伤后应激的比较研究",
+          "researchQuestion": "比较子痫前期产妇与血压正常妊娠产妇在产后抑郁和创伤后应激症状水平上的差异，以探讨子痫前期对产后心理的影响。",
+          "studyDesign": "横断面比较研究。",
+          "populationAndSample": "在土耳其加济安泰普一家公立医院开展，共纳入176名产后女性，其中88名诊断为子痫前期，88名血压正常妊娠。",
+          "methods": "使用社会人口学问卷、爱丁堡产后抑郁量表（EPDS）和改良围产期创伤后应激障碍问卷（PPQ）收集数据；采用独立样本t检验、Pearson相关分析和单因素方差分析比较组间及变量关系。",
+          "keyResults": "子痫前期女性EPDS及PPQ两个分量表（侵入性思维与回避、高唤醒与麻木）平均得分均显著高于血压正常女性（p < .001）。摘要指出这些发现提示子痫前期与产后抑郁和创伤后应激症状风险升高相关。",
+          "limitations": "摘要未报告明确局限性。",
+          "clinicalInterpretation": "结果提示子痫前期与产后不良心理结局相关；摘要建议医护人员对有子痫前期病史的女性实施常规心理筛查和早期干预。该结果为单篇研究关联，不能据此改写为临床指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "0d22863a62360595dbcb7901d6ba4b1fc86e86fe9588a5c29d66872bbc226bf3"
+      },
+      {
+        "id": "pmid:43133227",
+        "pmid": "43133227",
+        "doi": "10.1186/s12884-026-09841-4",
+        "title": "Pregnancy care to predict and prevent preterm birth - a survey of clinical practice predominantly from high-income settings.",
+        "abstract": "BACKGROUND: Preterm birth (PTB) before 37 weeks' gestation is a global public health concern. PTB is major contributor to neonatal deaths and long-term morbidity. Rates of preterm birth globally are static and the burden of PTB disproportionately affects low-and-middle income countries. By contrast, the majority of clinical practice guidance to predict and prevent PTB has been developed in high-income countries. This survey was performed to describe clinician practice to predict and prevent PTB and identify barriers to implementation of current recommendations in a sample predominantly drawn from high-income settings.\nMETHODS: The survey was designed using the International Federation of Gynecology and Obstetrics (FIGO) good practice recommendations to prevent PTB which were published in 2021. Feedback was received during the design process from clinicians working in high- and low-income settings, and consumer feedback from the Miracle Babies Foundation. Ethical approval was granted by the University of Sydney Human Research Ethics Committee (protocol 2023/409). The survey was implemented electronically at the Fetal Medicine Foundation World Congress in June 2023 and through the Perinatal Society of Australia and New Zealand in August 2023. The survey was administered in English only. Statistical analysis was conducted using R: A language and environment for statistical computing (R Foundation for Statistical Computing, Vienna, Austria).\nRESULTS: One hundred twenty-four clinicians responded to the survey including 23 participants (18.5%) from low-and-middle-income countries and 101 participants (81.5%) from high-income countries. Most clinicians (96.0%) performed history-based screening for PTB, 59.7% measured the cervical length in all pregnancies, and 33.1% only measured cervical length in pregnancies at increased risk for PTB. Most clinicians offered progesterone (94.4%) or cervical cerclage (93.5%) for prevention of PTB. The main barriers identified were late presentation for antenatal care and referral pathways to PTB clinics. Additional barriers reported more commonly by clinicians in low-and-middle income countries were lack of support or tools for risk assessment, cost of progesterone, and reduced access to progesterone and cerclage.\nCONCLUSIONS: This study shows that there are barriers to implementation of current recommendations for prediction and prevention of PTB among surveyed clinicians, predominantly from high- income settings, with limited representation from low-and-middle income countries. Future prevention initiatives for PTB should consider implementation in a variety of clinical settings, include strategies to overcome barriers to care and should evaluate uptake of recommendations.",
+        "journal": "BMC pregnancy and childbirth",
+        "authors": [
+          "A Gordon",
+          "A Ramachandran",
+          "J Hyett"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-07T00:00:00.000Z",
+        "activityAt": "2026-12-04T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133227/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "预测和预防早产的妊娠保健——主要来自高收入环境的临床实践调查",
+          "researchQuestion": "描述临床医生预测和预防早产的实践，并识别在当前建议实施中的障碍；样本主要来自高收入环境。",
+          "studyDesign": "临床实践调查。",
+          "populationAndSample": "共124名临床医生应答，其中23名（18.5%）来自低收入和中等收入国家，101名（81.5%）来自高收入国家。",
+          "methods": "调查依据2021年FIGO预防早产良好实践建议设计，设计过程中收集高收入和低收入环境临床医生反馈及Miracle Babies Foundation消费者反馈；获悉尼大学人类研究伦理委员会批准（protocol 2023/409）；于2023年6月胎儿医学基金会世界大会和2023年8月澳大利亚和新西兰围产学会以电子方式实施；调查仅使用英语；使用R进行统计分析。",
+          "keyResults": "96.0%的临床医生进行基于病史的早产筛查，59.7%在所有妊娠中测量宫颈长度，33.1%仅在早产风险增高的妊娠中测量宫颈长度；94.4%提供孕酮，93.5%提供宫颈环扎以预防早产。主要障碍为产前保健就诊晚和转诊至早产门诊的路径。低收入和中等收入国家临床医生更常报告风险评缺乏支持或工具、孕酮费用、孕酮和环扎可及性降低。",
+          "limitations": "摘要报告样本主要来自高收入环境，低收入和中等收入国家代表性有限；调查仅使用英语。",
+          "clinicalInterpretation": "研究显示受访临床医生在实施当前早产预测和预防建议方面存在障碍，且主要来自高收入环境；摘要提出未来早产预防举措应考虑在不同临床环境中实施、纳入克服照护障碍的策略并评估建议采纳情况。不能据此视为指南或共识。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "fce0573eb775d3e72d2abebc3dc20af9eef995a861f7761e8f37158ccb53ca92"
+      },
+      {
+        "id": "pmid:43133240",
+        "pmid": "43133240",
+        "doi": "10.1186/s12885-026-16900-8",
+        "title": "Spectrum and influencing factors of hematological adverse events associated with postoperative adjuvant concurrent chemoradiotherapy for cervical cancer.",
+        "abstract": "OBJECTIVE: To investigate the spectrum, independent risk factors, and clinical impact of hematological adverse events (HAEs) during postoperative adjuvant concurrent chemoradiotherapy (CRT) for cervical cancer (CC).\nMETHODS: This retrospective study included 284 patients with cervical cancer who underwent radical surgery followed by adjuvant CRT. HAEs were graded according to the Common Terminology Criteria for Adverse Events version 5.0. Patients were classified into a mild HAE group (grades 0-2; n = 163) and a severe HAE group (grades 3-4; n = 121) according to the maximum HAE grade observed during CRT. The incidence, onset, duration, treatment-related consequences, short-term response, and potential risk factors for HAEs were evaluated. Independent factors associated with severe HAEs were identified using multivariable logistic regression.\nRESULTS: Lymphopenia was the most frequent HAE (100.0%), with 37.67% of patients developing grade 3-4 lymphopenia. Leukopenia, neutropenia, anemia, and thrombocytopenia occurred in 93.66%, 74.65%, 60.92%, and 21.83% of patients, respectively. Lymphopenia occurred earliest, with a median onset time of 16.5 days, and reached grade 3-4 toxicity at a median of 25 days. Independent factors associated with severe HAEs were FIGO stage IIB-IIIC (OR = 2.148, 95% CI 1.271-3.628), pelvic bone marrow V40 ≥ 41% (OR = 7.389, 95% CI 3.712-14.710), and a history of neoadjuvant chemotherapy (OR = 2.438, 95% CI 1.156-5.141). Compared with the mild group, the severe group had longer HAE durations and higher rates of chemotherapy delay, dose reduction, and radiotherapy interruption. The 3-month complete response rate was lower in the severe group than in the mild group (70.3% vs. 82.8%, P = 0.012). Severe lymphopenia was also associated with a higher incidence of infection and a higher pretreatment neutrophil-to-lymphocyte ratio.\nCONCLUSION: HAEs were highly prevalent among patients receiving postoperative adjuvant CRT for cervical cancer, with lymphopenia occurring earliest and most frequently. Advanced FIGO stage, greater pelvic bone marrow exposure at V40, and previous neoadjuvant chemotherapy were independently associated with severe HAEs. Early risk assessment, bone marrow dose optimization, and individualized supportive management may help reduce severe hematological toxicity and treatment disruption.",
+        "journal": "BMC cancer",
+        "authors": [
+          "Sisui Gong",
+          "Tao Wu",
+          "Wei Tian",
+          "Yangfeng Du",
+          "Zemin Xiao",
+          "Zhenyu Zhang",
+          "Zongjuan Li"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-15T00:00:00.000Z",
+        "activityAt": "2026-12-04T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133240/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "宫颈癌术后辅助同步放化疗相关血液学不良事件谱及影响因素",
+          "researchQuestion": "探讨宫颈癌术后辅助同步放化疗期间血液学不良事件（HAEs）的谱系、独立危险因素及临床影响。",
+          "studyDesign": "回顾性研究。",
+          "populationAndSample": "纳入284名接受根治性手术后辅助同步放化疗的宫颈癌患者；按放化疗期间观察到的最高HAE分级分为轻度HAE组（0-2级，n=163）和重度HAE组（3-4级，n=121）。",
+          "methods": "按常见不良事件评价标准第5.0版对HAEs分级；评估HAEs发生率、发生时间、持续时间、治疗相关后果、短期疗效及潜在危险因素；采用多因素logistic回归识别与重度HAEs相关的独立因素。",
+          "keyResults": "淋巴细胞减少是最常见HAE（100.0%），37.67%患者发生3-4级淋巴细胞减少；白细胞减少、中性粒细胞减少、贫血和血小板减少分别发生于93.66%、74.65%、60.92%和21.83%患者。淋巴细胞减少发生最早，中位发生时间16.5天，中位25天达到3-4级毒性。与重度HAEs相关的独立因素包括FIGO IIB-IIIC期（OR=2.148，95% CI 1.271-3.628）、骨盆骨髓V40≥41%（OR=7.389，95% CI 3.712-14.710）和新辅助化疗史（OR=2.438，95% CI 1.156-5.141）。与轻度组相比，重度组HAE持续时间更长，化疗延迟、剂量降低和放疗中断率更高；3个月完全缓解率重度组低于轻度组（70.3% vs. 82.8%，P=0.012）。重度淋巴细胞减少还与感染发生率更高及治疗前中性粒细胞与淋巴细胞比值更高相关。",
+          "limitations": "摘要未报告明确局限性。",
+          "clinicalInterpretation": "在接受宫颈癌术后辅助同步放化疗的患者中HAEs高度常见，淋巴细胞减少发生最早且最常见；晚期FIGO分期、骨盆骨髓V40暴露较高和既往新辅助化疗与重度HAEs独立相关。摘要提出早期风险评估、骨髓剂量优化和个体化支持管理可能有助于减少重度血液学毒性和治疗中断；这些为研究结论，非临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "5cae360f21217f40152431cdcc9c0cccd10e47ac5d91027dcf438db1860c06b5"
+      },
+      {
+        "id": "pmid:43133369",
+        "pmid": "43133369",
+        "doi": "10.1186/s13048-026-02230-7",
+        "title": "Discovery of tepotinib as a novel LY75-targeting small-molecule inhibitor with anti-tumor activity in ovarian cancer via virtual screening.",
+        "abstract": "OBJECTIVE: To identify small-molecule inhibitors targeting LY75 and evaluate their anti-tumor activity and underlying mechanisms in ovarian cancer.\nMETHODS: LY75 expression and prognostic relevance were analyzed using TCGA and HPA datasets. Structure-based virtual screening of the TargetMol compound library was performed using the LY75 crystal structure (PDB: 8K8H), followed by docking, MM/GBSA, PLIF, and ADMET analyses. Candidate compounds were evaluated by CCK-8, apoptosis, migration, protein stability, SPR binding, and xenograft assays. To address the known MET-inhibitory background of Tepotinib, c-MET expression, MET-LY75 co-expression, and pharmacological controls with capmatinib were assessed.\nRESULTS: LY75 was significantly upregulated in ovarian cancer tissues and high LY75 expression was associated with shorter progression-free survival. Tepotinib was identified as the leading candidate and preferentially inhibited LY75-high SKOV3 and OVCAR-8 cells, with IC₅₀ values of 16.31 µM and 18.91 µM, respectively, while showing weaker activity in LY75-low HO8910 cells. SPR confirmed direct binding between Tepotinib and LY75 (kinetic K_ D = 2.52 µM; steady-state K_ D = 3.74 µM). Tepotinib induced apoptosis, inhibited migration, and downregulated LY75 protein by accelerating its degradation through a ubiquitin-proteasome-independent mechanism. In vivo, oral Tepotinib markedly suppressed SKOV3 xenograft growth, achieving a tumor inhibition rate of 79.6%, and reduced LY75 expression in tumor tissues. MET-related analyses and capmatinib controls suggested that MET inhibition alone was insufficient to account for the full anti-tumor activity of Tepotinib.\nCONCLUSION: This study identifies Tepotinib as a repurposed small molecule with LY75-binding and LY75-downregulating activity in ovarian cancer. These findings support LY75 as a potential therapeutic target and provide a rationale for further investigation of Tepotinib-based targeted therapy in ovarian cancer.",
+        "journal": "Journal of ovarian research",
+        "authors": [
+          "Jikai Cheng",
+          "Wei Kong",
+          "Wei Xia",
+          "Yanan Song",
+          "Yang Han",
+          "Yang Xiao"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-09T00:00:00.000Z",
+        "activityAt": "2026-12-04T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133369/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "通过虚拟筛选发现替泊替尼作为新型靶向LY75的小分子抑制剂并在卵巢癌中具有抗肿瘤活性",
+          "researchQuestion": "识别靶向LY75的小分子抑制剂，并评估其在卵巢癌中的抗肿瘤活性及潜在机制。",
+          "studyDesign": "临床前基础研究，包括生物信息学分析、虚拟筛选、体外实验和异种移植动物实验。",
+          "populationAndSample": "使用TCGA和HPA数据集分析LY75表达及预后相关性；体外使用卵巢癌细胞系SKOV3、OVCAR-8和LY75低的HO8910细胞；体内使用SKOV3异种移植模型。摘要未报告患者样本量。",
+          "methods": "利用LY75晶体结构（PDB: 8K8H）对TargetMol化合物库进行基于结构的虚拟筛选，随后进行对接、MM/GBSA、PLIF和ADMET分析；候选化合物通过CCK-8、凋亡、迁移、蛋白稳定性、SPR结合和异种移植实验评估。针对替泊替尼已知的MET抑制背景，评估c-MET表达、MET-LY75共表达，并使用卡马替尼进行药理学对照。",
+          "keyResults": "LY75在卵巢癌组织中显著上调，高LY75表达与较短无进展生存期相关。替泊替尼被确定为首选候选物，优先抑制LY75高的SKOV3和OVCAR-8细胞，IC₅₀分别为16.31 µM和18.91 µM，而对LY75低的HO8910细胞活性较弱。SPR证实替泊替尼与LY75直接结合（动力学K_D=2.52 µM；稳态K_D=3.74 µM）。替泊替尼诱导凋亡、抑制迁移，并通过加速降解以下调LY75蛋白，该降解机制不依赖泛素-蛋白酶体。体内口服替泊替尼明显抑制SKOV3异种移植瘤生长，肿瘤抑制率为79.6%，并降低肿瘤组织中LY75表达。MET相关分析和卡马替尼对照提示，仅抑制MET不足以解释替泊替尼的全部抗肿瘤活性。",
+          "limitations": "摘要未报告明确局限性。",
+          "clinicalInterpretation": "研究将替泊替尼识别为具有LY75结合和LY75下调活性的重定位小分子，支持LY75作为潜在治疗靶点，并为进一步研究基于替泊替尼的卵巢癌靶向治疗提供依据。该结果为临床前发现，尚不能视为临床治疗建议。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "e1cbd9b3fa52a78cbb34f9f2ee4f41e7796eb1fe021e8c7cab315d5b482decfb"
+      },
+      {
+        "id": "pmid:43133502",
+        "pmid": "43133502",
+        "doi": "10.1186/s13048-026-02241-4",
+        "title": "Chronic inflammation in ovarian cancer: molecular signaling pathways and advances in targeted therapeutic strategies.",
+        "abstract": "Ovarian cancer (OC) is one of the deadliest malignancies among women and is often diagnosed at advanced stages. Chronic inflammation plays a key role in the initiation and progression of this cancer by promoting tumor growth and spread through the continuous activation of signaling pathways such as NF-κB, JAK/STAT, PI3K/AKT, and MAPK. This review examines the relationship between chronic inflammation and OC and analyzes the molecular mechanisms regulated by inflammatory pathways, particularly within the tumor microenvironment. Additionally, the role of immune cells, including tumor-associated macrophages (TAMs), regulatory T cells (Tregs), and myeloid-derived suppressor cells (MDSCs), in sustaining chronic inflammation and influencing tumor properties is discussed. In the therapeutic domain, emerging opportunities for targeting inflammatory pathways are reviewed, focusing on agents such as bortezomib, ruxolitinib, everolimus, and trametinib. The combination of these targeted therapies with immunotherapy and other treatment strategies is also explored to enhance therapeutic response and overcome drug resistance. Finally, the challenges and limitations of implementing targeted therapies in OC management are examined.",
+        "journal": "Journal of ovarian research",
+        "authors": [
+          "Aseel Smerat",
+          "Kang Wang",
+          "Liming Tan"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-09-14T00:00:00.000Z",
+        "activityAt": "2026-12-04T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133502/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "卵巢癌中的慢性炎症：分子信号通路与靶向治疗策略进展",
+          "researchQuestion": "综述慢性炎症与卵巢癌的关系，分析炎症通路调控的分子机制，并讨论靶向炎症通路的治疗策略进展。",
+          "studyDesign": "综述。",
+          "populationAndSample": "摘要未报告。",
+          "methods": "综述慢性炎症与卵巢癌的关系，分析尤其肿瘤微环境中炎症通路调控的分子机制；讨论肿瘤相关巨噬细胞（TAMs）、调节性T细胞（Tregs）和髓源性抑制细胞（MDSCs）等免疫细胞在维持慢性炎症和影响肿瘤特性中的作用；回顾靶向炎症通路的治疗机会，聚焦硼替佐米、鲁索替尼、依维莫司和曲美替尼等药物，并探讨这些靶向治疗与免疫治疗及其他治疗策略联合以增强治疗反应和克服耐药；最后审视在卵巢癌管理中实施靶向治疗的挑战和局限性。",
+          "keyResults": "摘要指出慢性炎症通过持续激活NF-κB、JAK/STAT、PI3K/AKT和MAPK等信号通路促进肿瘤生长和扩散，在卵巢癌发生和进展中起关键作用；TAMs、Tregs和MDSCs参与维持慢性炎症并影响肿瘤特性；靶向炎症通路药物及与免疫治疗等联合策略被作为新兴治疗机会进行讨论。",
+          "limitations": "摘要未报告明确局限性。",
+          "clinicalInterpretation": "该综述总结慢性炎症相关分子通路、免疫细胞作用和靶向治疗策略，提出靶向炎症通路并与免疫治疗等联合的潜在方向；属于综述性总结，不能改写为临床指南或共识。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "2e4df86242cd114dba2c51f3eaa9afd447e9b5558dbf34df6fddbbdd12cd9bfa"
+      }
+    ]
+  }
+}
