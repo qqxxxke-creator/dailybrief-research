@@ -1,0 +1,261 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-05T23:03:50.403Z",
+    "dataAsOf": "2026-12-05T23:03:50.403Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及晚发型胎儿生长受限与正常妊娠的血液炎症特征及肠道菌群比较分析、改变妊娠期糖尿病诊断标准的影响（CDC4G）：一项阶梯楔形整群随机试验的医疗费用分析、构建基于机器学习的预测模型：预测卵巢储备功能减退患者三年内进展为早发性卵巢功能不全。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43140049",
+        "pmid": "43140049",
+        "doi": "10.1186/s12884-026-09965-7",
+        "title": "Comparative analysis of blood inflammatory profile and intestinal microbiota in late-fetal growth restriction vs. normal pregnancy.",
+        "abstract": "OBJECTIVE: To determine the association of blood inflammatory biomarkers and intestinal microbiota composition in women with late-onset fetal growth restriction.\nBACKGROUND: Fetal growth restriction (FGR) is a pathological condition in which fetus fails to achieve its genetically determined growth potential. FGR is associated with perinatal, childhood and long-term health consequences. FGR is typically classified into early-onset FGR (< 32 weeks) and late-onset FGR (≥ 32 weeks), based on the gestational age at diagnosis. The implication of blood inflammatory biomarkers and intestinal microbiota in mothers with late-onset FGR has been less studied.\nMETHODS: Pregnant women with late-onset FGR and controls were recruited during the third trimester and followed up until delivery. We employed Luminex and ELISA for blood inflammatory biomarkers and metagenomics (16S rRNA sequencing) for the intestinal microbiota to characterise late-onset FGR compared to normal pregnancies. Data were analysed using biostatistical methods, including both univariate and multivariate models.\nRESULTS: We identified a cluster of specific blood inflammatory biomarkers and intestinal microbiota microorganisms that, in our cohort, differentiated between women with late-onset FGR and women with normal pregnancy. This cluster is mainly characterised by lower lipopolysaccharide binding protein and increased levels of gamma interferon, interleukin 10, adiponectin and resistin, together with higher levels of Clostridium genus and a low abundance of the Parabacteroides, Ruminocooccaceae family, and Pseudomonas genus.\nCONCLUSION: This study provides insight into the main changes in inflammatory biomarkers and intestinal composition in mothers with late-onset FGR. Our findings showed that women with late-onset FGR, during the third trimester, harbour specific blood inflammatory biomarkers and intestinal microbiota composition that differ from those found in women with normal pregnancies. However, given the limited sample size and the absence of external validation, these findings should be considered hypothesis-generating. Future studies are encouraged to validate these findings clinically.\nTRIAL REGISTRATION: NCT04047966 (Registration date: 2019-08-07) https://clinicaltrials.gov/study/NCT04047966 .",
+        "journal": "BMC pregnancy and childbirth",
+        "authors": [
+          "Carolina Gómez-Llorente",
+          "Irene Casas",
+          "José Camacho",
+          "María Dolores Gómez-Roig",
+          "Miriam Pérez-Cruz",
+          "Oliver Polushkina Merchanskaya",
+          "Patricia Ferrer-Aguilar",
+          "Sergi Fernandez-Gonzalez"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-16T00:00:00.000Z",
+        "activityAt": "2026-12-05T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140049/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "晚发型胎儿生长受限与正常妊娠的血液炎症特征及肠道菌群比较分析",
+          "researchQuestion": "晚发型胎儿生长受限（FGR）孕妇的血液炎症生物标志物与肠道菌群组成之间是否存在关联？与正常妊娠相比有何差异？",
+          "studyDesign": "观察性比较研究：纳入晚发型FGR孕妇与正常妊娠对照，孕晚期招募并随访至分娩；研究已注册（NCT04047966）。",
+          "populationAndSample": "孕晚期招募的晚发型FGR孕妇与正常妊娠对照，随访至分娩；摘要未报告具体样本量。",
+          "methods": "采用Luminex与ELISA检测血液炎症生物标志物，采用宏基因组学（16S rRNA测序）分析肠道菌群；使用生物统计学方法分析，包括单变量和多变量模型。",
+          "keyResults": "研究识别出一组在本队列中可区分晚发型FGR孕妇与正常妊娠孕妇的血液炎症标志物与肠道微生物特征：脂多糖结合蛋白较低，γ干扰素、白细胞介素10、脂联素和抵抗素水平升高，同时梭菌属（Clostridium）水平较高，而Parabacteroides、Ruminococcaceae科及假单胞菌属（Pseudomonas）丰度较低。",
+          "limitations": "作者指出样本量有限且缺乏外部验证，结果应视为假设生成性；摘要未报告具体样本量、混杂因素控制细节及随访完整性。",
+          "clinicalInterpretation": "该研究提示晚发型FGR孕妇在孕晚期具有可检测的炎症标志物与肠道菌群差异，但作者明确将其定位为假设生成性发现，需进一步临床验证，不能据此形成筛查或干预建议。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "91677a94640736d49ed89dbf086048b705cb04e1ffcc9671e07ccedb1c74bbff"
+      },
+      {
+        "id": "doi:10.1111/1471-0528.18364",
+        "doi": "10.1111/1471-0528.18364",
+        "title": "Implications of Changing the Diagnostic Criteria for Gestational Diabetes Mellitus (CDC4G): A Healthcare Cost Analysis Alongside a Stepped Wedge Cluster Randomised Trial",
+        "abstract": "ABSTRACT Objective To estimate the effect on healthcare resource use after introducing the World Health Organization diagnostic criteria (WHO-2013) for gestational diabetes mellitus (GDM) compared to former criteria in Sweden (SWE-GDM). Design A cost-analysis alongside the Changing Diagnostic Criteria for Gestational Diabetes (CDC4G) randomised controlled trial. Setting Sweden, with risk-factor based screening for GDM. Population 47 080 pregnant women and their infants. Methods A register-based cost-analysis from a healthcare perspective alongside a stepped-wedge cluster RCT of switching from SWE-GDM to WHO-2013 criteria in 2018. Analyses were made on the population level and repeated in the subgroup affected by the intervention, that is, those with plasma glucose values between SWE-GDM and WHO-2013 criteria. Sensitivity analysis by bootstrapping was performed. Main Outcome Measures Estimated costs for obstetric surveillance (including GDM-management), delivery and neonatal healthcare until 28 days postpartum. Results On a population level, the WHO-2013 criteria were associated with increased costs of obstetric surveillance (adjusted mean [bootstrap confidence interval]) €94.0 [24.5–169.1], delivery care €20.4 [−33.5 to 75.4] and neonatal care €331.0 [75.1–589.0] per pregnancy, and in the affected subgroup €606.9 [377.7–872.4], €348.5 [126.0–542.0] and €129.3 [−559.0 to 980.9] respectively. Conclusions Implementation of the WHO-2013 criteria in Sweden was associated with increased costs for obstetric surveillance and delivery on a population level, driven by the affected subgroup. The increased costs for neonatal care were associated with large uncertainty. A detailed understanding of the changes in resource use can guide decisions to mitigate cost increases.",
+        "journal": "BJOG",
+        "authors": [
+          "Maryam de Brun, \nNaimi Johansson, \nDavid Simmons, \nScott Montgomery, \nKerstin Berntorp, \nStefan Jansson, \nUlla‐Britt Wennerholm, \nAnna‐Karin Wikström, \nHelena Strevens, \nFredrik Ahlsson, \nVerena Sengpiel, \nElisabeth Storck‐Lindholm, \nMartina Persson, \nKerstin Petersson, \nCarina Ursing, \nLinda Ryen, \nHelena Backman"
+        ],
+        "publicationTypes": [],
+        "publishedAt": "2026-12-04T16:36:05.000Z",
+        "activityAt": "2026-12-04T16:36:05.000Z",
+        "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.18364?af=R",
+        "sourceKinds": [
+          "journal-rss"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "改变妊娠期糖尿病诊断标准的影响（CDC4G）：一项阶梯楔形整群随机试验的医疗费用分析",
+          "researchQuestion": "在瑞典引入世界卫生组织2013年妊娠期糖尿病诊断标准（WHO-2013）替代原瑞典标准（SWE-GDM）后，对医疗资源使用（费用）产生何种影响？",
+          "studyDesign": "与“改变妊娠期糖尿病诊断标准”（CDC4G）随机对照试验同步开展的、基于登记资料的医疗费用分析；该试验为阶梯楔形整群随机设计，2018年由SWE-GDM切换为WHO-2013标准。",
+          "populationAndSample": "瑞典47 080名孕妇及其婴儿；筛查方式为基于危险因素的妊娠期糖尿病筛查。",
+          "methods": "从医疗保健视角开展基于登记资料的费用分析；在人群层面分析，并在受干预影响亚组（即血浆葡萄糖值介于SWE-GDM与WHO-2013标准之间者）中重复分析；采用自举法（bootstrapping）进行敏感性分析。主要结局为产科监测（含GDM管理）、分娩及产后28天内新生儿医疗的估计费用。",
+          "keyResults": "人群层面，WHO-2013标准与产科监测费用增加相关（校正均值[自举置信区间]）€94.0 [24.5–169.1]、分娩照护€20.4 [−33.5至75.4]、新生儿照护€331.0 [75.1–589.0]（每例妊娠）；在受影响亚组中分别为€606.9 [377.7–872.4]、€348.5 [126.0–542.0]和€129.3 [−559.0至980.9]。",
+          "limitations": "摘要未系统列出研究局限性；作者指出新生儿照护费用增加伴随较大不确定性（亚组置信区间跨越0），且分娩照护的人群层面估计置信区间亦跨越0。",
+          "clinicalInterpretation": "在瑞典实施WHO-2013标准与产科监测和分娩费用增加相关，人群层面效应主要由受影响亚组驱动；作者认为了解资源使用变化有助于指导减轻费用上升的决策，而非直接给出政策或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "b9ef1bc68406a5457b88e8861d0f2e263827a7faff10c206f1d9a7d412d05b47"
+      },
+      {
+        "id": "pmid:43133511",
+        "pmid": "43133511",
+        "doi": "10.1186/s13048-026-02258-9",
+        "title": "The construction of machine learning-based predictive models for progression to premature ovarian insufficiency within three years in patients with diminished ovarian reserve.",
+        "abstract": "BACKGROUND: Premature ovarian insufficiency (POI) leads to infertility in women before the age of 40 and significantly diminishes patients' quality of life. Diminished ovarian reserve (DOR) represents an earlier stage of ovarian aging compared to POI. However, clinical tools for prediction of this progression are currently lacking. Accordingly, this study sought to construct an interpretable machine learning-based prediction model to identify DOR patients at high risk of progressing to POI within three years.\nMETHODS: We enrolled 312 patients diagnosed with DOR at the First Hospital of Hunan University of Chinese Medicine between January 2014 and January 2024. After addressing missing values, the dataset was partitioned into training (70%) and validation (30%) cohorts by using stratified random sampling. Multicollinear variables were first removed via correlation analysis. Then we used LASSO and the Boruta, taking the intersection of variables selected by both methods. Seven machine learning algorithms were used to develop models. To assess model performance, we used the area under the curve (AUC), accuracy, sensitivity, specificity, calibration curves, and decision curve analysis. The SHapley Additive exPlanations (SHAP) method was then applied to provide visual interpretations of the optimal one.\nRESULTS: A total of 312 patients with DOR were included, of whom 153 (49.0%) progressed to POI within the three-year follow-up period. After comparing seven different models, the Random Forest model demonstrated the best performance. SHAP analysis revealed follicle-stimulating hormone (FSH) as the primary risk factor and identified seven key features contributing to POI progression, along with the direction of their effects.\nCONCLUSION: The interpretable Random Forest model established in this study enables prediction of three-year progression risk from DOR to POI. By facilitating identification of high-risk patients, this model may provide useful risk estimates to guide clinical decision making and patient counseling.",
+        "journal": "Journal of ovarian research",
+        "authors": [
+          "Hui You",
+          "Linzi Zhang",
+          "Ruien Yang",
+          "Wene Liu",
+          "Yazhuo Yang",
+          "Yuxin Li",
+          "Yuyi Xiong"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-11T00:00:00.000Z",
+        "activityAt": "2026-12-04T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133511/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "构建基于机器学习的预测模型：预测卵巢储备功能减退患者三年内进展为早发性卵巢功能不全",
+          "researchQuestion": "能否构建可解释的机器学习模型，识别卵巢储备功能减退（DOR）患者在三年内进展为早发性卵巢功能不全（POI）的高风险个体？",
+          "studyDesign": "回顾性队列研究及预测模型开发与内部验证：按分层随机抽样将数据划分为训练集（70%）与验证集（30%）。",
+          "populationAndSample": "2014年1月至2024年1月于湖南中医药大学第一附属医院诊断为DOR的312例患者；其中153例（49.0%）在三年随访期内进展为POI。",
+          "methods": "处理缺失值后分层随机抽样划分训练集与验证集；先通过相关性分析剔除多重共线性变量，再以LASSO与Boruta两种方法筛选变量并取交集；使用七种机器学习算法建模；以曲线下面积（AUC）、准确率、敏感度、特异度、校准曲线和决策曲线分析评估模型性能；采用SHAP方法对最优模型进行可视化解释。",
+          "keyResults": "共纳入312例DOR患者，153例（49.0%）在三年随访期内进展为POI。七种模型比较后，随机森林模型表现最佳。SHAP分析显示促卵泡激素（FSH）为首要风险因素，并识别出7个与POI进展相关的关键特征及其效应方向。",
+          "limitations": "摘要未报告外部验证结果；数据来自单一医院十年间的回顾性队列，摘要未报告样本代表性、随访缺失及模型校准在验证集中的具体数值。",
+          "clinicalInterpretation": "该研究提供了一个可解释的随机森林模型用于估算DOR向POI三年进展风险，作者认为其有助于识别高风险患者、为临床决策和患者咨询提供风险估计；摘要未将其表述为临床指南或可直接应用的诊断工具。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "e21767c5d88636d305feaafebef28100a980e62b6b72535be390928beb41e5c5"
+      },
+      {
+        "id": "pmid:43133976",
+        "pmid": "43133976",
+        "doi": "10.3802/jgo.2027.38.e41",
+        "title": "Fertility-sparing treatment outcomes in hereditary endometrial cancer and atypical hyperplasia.",
+        "abstract": "OBJECTIVE: To investigate fertility-sparing treatment outcomes in endometrial cancer (EC) and endometrial atypical hyperplasia (EAH) patients with hereditary syndromes, including Lynch syndrome (LS; germline mismatch repair [MMR] mutations), Cowden syndrome (CS; phosphatase and tensin homolog [ PTEN ] mutations), and hereditary breast and ovarian cancer syndrome (breast cancer gene 1/2 [ BRCA1/2 ] mutations).\nMETHODS: We retrospectively analyzed 589 EC/EAH patients undergoing fertility-sparing treatment with germline sequencing or molecular classification data. Eleven patients meeting germline testing indications but declining testing were excluded, leaving 578 patients for final analysis. The treatment outcomes were analyzed in hereditary patients and compared between those with germline and sporadic mutations.\nRESULTS: Molecular classification among 520 patients identified 463 non-specific molecular profile (89.0%), 35 mismatch repair deficient (MMRd; 6.7%), 13 POLE -mutated (2.5%), and 9 p53 abnormal (1.7%). Germline sequencing (n=298) revealed 23 (7.7%) with MMR mutations (LS), 7 (2.3%) with PTEN mutations, and 3 (1.0%) with BRCA1/2 mutations. Among 19 MMRd patients without germline mutations, 11 had somatic MMR mutations (MMR-SomMut), while 8 lacked alterations (MMR-SomWT, presumed MLH1 -methylated). Progesterone-treated MMR-SomWT patients showed non-significant trends toward reduced 40-week complete response (CR) rates (33.3% vs. 66.7% in LS and 75.0% in MMR-SomMut, p=0.293), prolonged treatment duration (44.00 vs. 32.14/30.43 weeks, p=0.537), and shorter post-CR relapse intervals (36.53 vs. 59.60/52.42 weeks, p=0.647). Patients with PTEN germline and somatic mutations demonstrated comparable CR rates, recurrence rates, and reproductive outcomes. All 3 BRCA1/2 mutation patients achieved CR within 24.0-50.1 weeks.\nCONCLUSION: Fertility-sparing treatment is feasible in selected hereditary EC/EAH patients. Outcomes for LS or CS were comparable to somatic MMR or PTEN mutations, with LS trending better than presumed MLH1 -methylated cases.",
+        "journal": "Journal of gynecologic oncology",
+        "authors": [
+          "Gang Chen",
+          "Qian Wang",
+          "Wei Jiang",
+          "Wei Liu",
+          "Weiwei Shan",
+          "Xiaojun Chen",
+          "Xintong Yang",
+          "Youting Dong",
+          "Yu Xue"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "activityAt": "2026-12-04T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133976/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "遗传性子宫内膜癌与非典型增生的保留生育功能治疗结局",
+          "researchQuestion": "合并遗传性综合征（Lynch综合征、Cowden综合征、遗传性乳腺癌卵巢癌综合征）的子宫内膜癌（EC）与子宫内膜非典型增生（EAH）患者，其保留生育功能治疗的结局如何？与散发性突变者相比是否存在差异？",
+          "studyDesign": "回顾性队列分析：纳入接受保留生育功能治疗且具备胚系测序或分子分型数据的EC/EAH患者。",
+          "populationAndSample": "初始589例EC/EAH患者，排除11例符合胚系检测指征但拒绝检测者，最终分析578例；分子分型可评估者520例，胚系测序者298例。",
+          "methods": "回顾性分析接受保留生育功能治疗患者的治疗结局，比较遗传性（胚系突变）患者与散发性（体细胞突变）患者；依据分子分型（非特异型、错配修复缺陷型、POLE突变型、p53异常型）和胚系测序结果（MMR、PTEN、BRCA1/2突变）进行分组比较。",
+          "keyResults": "520例分子分型中，非特异型463例（89.0%）、错配修复缺陷（MMRd）35例（6.7%）、POLE突变13例（2.5%）、p53异常9例（1.7%）。298例胚系测序中发现MMR突变（Lynch综合征）23例（7.7%）、PTEN突变7例（2.3%）、BRCA1/2突变3例（1.0%）。19例无胚系突变的MMRd患者中，11例存在体细胞MMR突变（MMR-SomMut），8例无相关改变（MMR-SomWT，推测为MLH1甲基化）。接受孕激素治疗的MMR-SomWT患者呈现非显著性趋势：40周完全缓解率较低（33.3% vs. Lynch综合征66.7%、MMR-SomMut 75.0%，p=0.293）、治疗时间延长（44.00周 vs. 32.14/30.43周，p=0.537）、完全缓解后复发间隔缩短（36.53周 vs. 59.60/52.42周，p=0.647）。PTEN胚系与体细胞突变者的完全缓解率、复发率及生殖结局相当。3例BRCA1/2突变者均在24.0–50.1周内达到完全缓解。",
+          "limitations": "回顾性设计；遗传性亚组样本量小（Lynch综合征23例、PTEN 7例、BRCA1/2 3例）；关键组间比较均未达统计学显著性（p=0.293、0.537、0.647），摘要未报告其他局限性。",
+          "clinicalInterpretation": "作者认为在经选择的遗传性EC/EAH患者中保留生育功能治疗可行，Lynch综合征或Cowden综合征的结局与体细胞MMR或PTEN突变者相近，Lynch综合征相对推测MLH1甲基化者呈更好趋势；上述为非显著性趋势，不构成治疗推荐。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "56f06cc28a8f7d85a98752205e0f98c32addf17da859103d18bf9fe69e8f657e"
+      },
+      {
+        "id": "pmid:43133977",
+        "pmid": "43133977",
+        "doi": "10.3802/jgo.2027.38.e47",
+        "title": "Multicenter comparative evaluation of two MSI detection kits in endometrial cancer and their sensitivity at low tumor fractions.",
+        "abstract": "OBJECTIVE: Microsatellite instability (MSI) testing in endometrial cancer is essential for detecting mismatch repair deficiency, guiding immunotherapy, and informing prognosis. Reliable diagnostic kits with robust sensitivity are required for clinical use. However, comparative real-world data across multiple centers and evaluations under low-tumor-DNA conditions are limited. This study aimed to evaluate the clinical performance of two MSI detection kits (U-TOP™ and dTOP™) using formalin-fixed paraffin-embedded (FFPE) tissues from a multicenter cohort of patients with endometrial cancer, and to compare their sensitivity under DNA dilution conditions simulating low tumor content samples.\nMETHODS: In total, 207 FFPE tissue samples collected from three hospitals were analyzed using both kits. U-TOP™ utilized melting temperature-based analysis, whereas dTOP™ employed quantitative polymerase chain reaction with peptide nucleic acid blocker and cycle threshold-based interpretation. Furthermore, 14 selected samples (10 microsatellite stable, 4 microsatellite instability high [MSI-H]) were assessed in a DNA dilution series to compare assay sensitivity.\nRESULTS: In the multicenter cohort, both kits demonstrated high concordance in MSI classification and showed equivalent clinical performance. However, in dilution experiments, dTOP™ retained higher detection rates for MSI-H at 1/20, 1/50, and 1/100 dilution ratios, whereas U-TOP™ showed marked loss of MSI-H detection beyond moderate dilutions.\nCONCLUSION: Both MSI detection kits provide reliable diagnostic performance for FFPE endometrial cancer tissue samples. dTOP™ may be clinically advantageous for low tumor contents, such as small biopsies, curettage specimens, and future liquid-biopsy-based MSI testing.",
+        "journal": "Journal of gynecologic oncology",
+        "authors": [
+          "Hee Kyoung Song",
+          "Jung Yoon Ho",
+          "Min Jin Jeong",
+          "Sang Il Kim",
+          "Seong Eun Bak",
+          "Soo Young Hur",
+          "Youn Jin Choi"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "activityAt": "2026-12-04T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133977/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "两种MSI检测试剂盒在子宫内膜癌中的多中心比较评估及其在低肿瘤比例下的敏感性",
+          "researchQuestion": "两种微卫星不稳定（MSI）检测试剂盒（U-TOP™与dTOP™）在子宫内膜癌FFPE组织中的临床性能如何？在模拟低肿瘤DNA含量的稀释条件下敏感性有何差异？",
+          "studyDesign": "多中心诊断性比较评估，并附加DNA稀释系列的实验室敏感性比较。",
+          "populationAndSample": "来自三家医院的207份子宫内膜癌FFPE组织样本；另选取14份样本（10份微卫星稳定、4份微卫星高度不稳定[MSI-H]）用于DNA稀释系列检测。",
+          "methods": "全部207份样本同时使用两种试剂盒检测：U-TOP™基于熔解温度分析，dTOP™采用肽核酸阻断的定量聚合酶链反应并以循环阈值判读；对14份样本进行DNA稀释（1/20、1/50、1/100）以比较检测敏感性。",
+          "keyResults": "在多中心队列中，两种试剂盒的MSI分类高度一致，临床性能相当。在稀释实验中，dTOP™在1/20、1/50和1/100稀释比例下对MSI-H的检出率更高，而U-TOP™在超过中等稀释度后MSI-H检出明显丢失。",
+          "limitations": "摘要未报告研究局限性；稀释敏感性分析仅基于14份选定样本（4份MSI-H），摘要未报告临床结局或长期随访数据。",
+          "clinicalInterpretation": "作者认为两种试剂盒对FFPE子宫内膜癌样本均具有可靠的诊断性能，dTOP™在低肿瘤含量情形（如小活检、刮宫标本及未来液体活检MSI检测）可能具有临床优势；该表述为潜在优势判断，非检测指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "1b0a5803b265266d35c3063448ab0af78d84b4b54853ae50a91927402cbba6ef"
+      }
+    ]
+  }
+}
