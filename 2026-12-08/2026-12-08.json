@@ -1,0 +1,277 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-07T23:11:54.445Z",
+    "dataAsOf": "2026-12-07T23:11:54.445Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及剖宫产后再开腹手术：危险因素与结局——系统综述与Meta分析、Rinatabart sesutecan治疗晚期卵巢癌及晚期或复发性子宫内膜癌：I/II期RAINFOL-01研究剂量优化队列结果、妊娠期糖尿病女性产后心脏代谢风险因素筛查：系统综述与Meta分析。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43145223",
+        "pmid": "43145223",
+        "doi": "10.1007/s00404-026-08577-y",
+        "title": "Relaparotomy after cesarean delivery: risk factors and outcomes-a systematic review and meta-analysis.",
+        "abstract": "PURPOSE: To estimate the incidence of relaparotomy after cesarean delivery (CD) and identify maternal and surgical factors associated with relaparotomy.\nMETHODS: MEDLINE, EMBASE, Web of Science, the Cochrane Library, and ClinicalTrials.gov were searched from inception through October 2025. Eligible observational studies evaluated postpartum relaparotomy after CD and included a control group without relaparotomy. Abstract-only reports, case reports, reviews, and editorials were excluded. Logit-transformed proportions, crude odds ratios (ORs), mean differences (MDs), and study-reported adjusted ORs (aORs) were pooled using restricted maximum likelihood random effects with modified Hartung-Knapp confidence intervals. Risk of bias was assessed with QUIPS and certainty with GRADE.\nRESULTS: 14 studies were included: 11 primary cohorts and 3 hemorrhage-specific studies. The primary cohorts reported 646 relaparotomies among 181,383 eligible CDs; pooled incidence was 0.400% (95% CI 0.269%-0.593%; I 2 = 92.7%), approximately 1 in 250. Hemorrhage accounted for 307/424 (72.4%) reported indication assignments among 422 classifiable institutional cases. Hysterectomy occurred in 60/407 cases (pooled 16.6%, 95% CI 5.1%-42.3%; k = 7), transfusion in 196/323 (62.1%, 21.8%-90.6%; k = 5), and maternal death in 17/533 (3.2%, 0.8%-12.0%; k = 9). Multiple gestation (aOR 4.37, 95% CI 2.04-9.35; k = 4) and placenta previa (aOR 4.60, 1.01-21.01; k = 3) remained positively associated after study-specific adjustment.\nCONCLUSION: Relaparotomy following CD is rare but associated with substantial maternal morbidity and affecting about 1 of every 250 CDs. Hemorrhage is the leading indication although indications are clinically heterogeneous.",
+        "journal": "Archives of gynecology and obstetrics",
+        "authors": [
+          "Adi Dayan-Schwartz",
+          "Haya Hassan",
+          "Ido Izhaki",
+          "Liron Kogan",
+          "Manal Massalha",
+          "Rula Iskander",
+          "Suzan Abd Elgani"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-09-16T00:00:00.000Z",
+        "activityAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43145223/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "剖宫产后再开腹手术：危险因素与结局——系统综述与Meta分析",
+          "researchQuestion": "估计剖宫产（CD）后再开腹手术的发生率，并识别与再开腹手术相关的母体因素和手术因素。",
+          "studyDesign": "系统综述与Meta分析，纳入观察性研究；共14项研究，包括11项主要队列研究和3项出血特异性研究。",
+          "populationAndSample": "11项主要队列研究报告181,383例符合条件剖宫产中646例再开腹手术；另纳入3项出血特异性研究。",
+          "methods": "检索MEDLINE、EMBASE、Web of Science、Cochrane Library和ClinicalTrials.gov，检索时间自建库至2025年10月。纳入评估剖宫产后产后再开腹手术且包含无再开腹对照组的研究；排除仅摘要、病例报告、综述和社论。采用限制最大似然随机效应模型合并logit转换比例、粗比值比（OR）、均数差（MD）及研究报告的校正OR（aOR），并使用改良Hartung-Knapp置信区间；采用QUIPS评估偏倚风险，GRADE评估证据确定性。",
+          "keyResults": "主要队列汇总发生率为0.400%（95% CI 0.269%-0.593%；I²=92.7%），约每250例剖宫产中1例。在422例可分类机构病例中，出血占307/424（72.4%）的报告指征分配。子宫切除60/407例（汇总16.6%，95% CI 5.1%-42.3%；k=7），输血196/323例（62.1%，21.8%-90.6%；k=5），孕产妇死亡17/533例（3.2%，0.8%-12.0%；k=9）。研究特异调整后，多胎妊娠（aOR 4.37，95% CI 2.04-9.35；k=4）和前置胎盘（aOR 4.60，1.01-21.01；k=3）仍呈正相关。",
+          "limitations": "摘要报告汇总发生率异质性高（I²=92.7%）；采用QUIPS和GRADE评估，但摘要未报告具体偏倚风险或证据确定性分级；其他局限性摘要未报告。",
+          "clinicalInterpretation": "剖宫产后再开腹手术罕见，但与显著的母体发病率相关，约每250例剖宫产中1例；出血是主要指征，但指征在临床上具有异质性。上述因素为关联，不能推断因果关系。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "36d3f7a48861f98adba7a65fedf046bdd73065443ce54559b14dce3700505f6f"
+      },
+      {
+        "id": "pmid:43144653",
+        "pmid": "43144653",
+        "doi": "10.1016/j.ijgc.2026.105683",
+        "title": "Rinatabart sesutecan in advanced ovarian cancer and advanced or recurrent endometrial cancer: results from dose-optimization cohorts in the phase I/II RAINFOL-01 study.",
+        "abstract": "OBJECTIVE: Rinatabart sesutecan is an investigational antibody-drug conjugate composed of a folate receptor α-directed monoclonal antibody, hydrophilic linker, and topoisomerase I inhibitor (exatecan) payload. The safety and anti-tumor activity of rinatabart sesutecan were evaluated in advanced ovarian and advanced/recurrent endometrial cancer in dose-optimization cohorts of the phase I/II RAINFOL-01 study (NCT05579366).\nMETHODS: The advanced ovarian cancer cohort enrolled patients with previously treated metastatic/unresectable ovarian cancer; patients were randomized 1:1 to rinatabart sesutecan 100 mg/m 2 or 120 mg/m 2 . The advanced/recurrent endometrial cancer cohort enrolled patients with previously treated metastatic/unresectable endometrial cancer; a non-randomized group received 120 mg/m 2 , and a second group was randomized 1:1 to 100 mg/m 2 or 120 mg/m 2 . The primary end point was safety. Secondary end points included anti-tumor activity per Response Evaluation Criteria in Solid Tumors version 1.1.\nRESULTS: Forty-two patients with advanced ovarian cancer (median number of prior lines of therapy: 3) were enrolled (100 mg/m 2 , n = 22; 120 mg/m 2 , n = 20). Objective response rates were 22.7% (95% confidence interval 7.8%-45.4%) with 100 mg/m 2 and 55.6% (95% confidence interval 30.8%-78.5%) with 120 mg/m 2 , including 4 complete responses. Sixty-four patients with advanced/recurrent endometrial cancer (median number of prior lines of therapy: 3) were enrolled (100 mg/m 2 , n = 22; randomized/non-randomized 120 mg/m 2 , n = 42). Objective response rates were 50.0% (95% confidence interval 28.2%-71.8%) with 100 mg/m 2 , including 2 complete responses, and 44.1% (95% confidence interval 27.2%-62.1%) with 120 mg/m 2 , including 1 complete response. In both the advanced ovarian and advanced/recurrent endometrial cancer cohorts, the most common treatment-emergent adverse events were hematologic and low-grade gastrointestinal events; the most common grade ≥3 treatment-emergent adverse events were anemia (45.0%-45.5% and 36.4%-54.8%), neutropenia (40.9%-45.0% and 50.0%-52.4%), and thrombocytopenia (9.1%-35.0% and 9.1%-26.2%), respectively.\nCONCLUSIONS: In advanced ovarian and advanced/recurrent endometrial cancers, rinatabart sesutecan showed encouraging anti-tumor activity and a tolerable safety profile with manageable adverse events. Ongoing phase III trials are evaluating rinatabart sesutecan in the platinum-resistant ovarian cancer (NCT06619236) and recurrent/progressive endometrial cancer (NCT07166094) settings.",
+        "journal": "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society",
+        "authors": [
+          "Alexander Spira",
+          "Andrea Jewell",
+          "Anton Melnyk",
+          "Biyi Shen",
+          "Cara Mathews",
+          "Debra L Richardson",
+          "Douglas Orr",
+          "Edward Kavalerchik",
+          "Elizabeth K Lee",
+          "Gottfried E Konecny",
+          "Ian Anderson",
+          "Ira Winer",
+          "Janelle Croissette",
+          "Jessica Thomes Pepin",
+          "Joseph Buscema",
+          "Justin Call",
+          "Leigh Seamon",
+          "Lyndsay J Willmott",
+          "Noelle Cloven",
+          "Oladapo Yeku",
+          "Ramez N Eskander",
+          "Teng Jin Ong",
+          "Xiaohua Wu"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-09T00:00:00.000Z",
+        "activityAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43144653/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "Rinatabart sesutecan治疗晚期卵巢癌及晚期或复发性子宫内膜癌：I/II期RAINFOL-01研究剂量优化队列结果",
+          "researchQuestion": "在I/II期RAINFOL-01研究的剂量优化队列中，评估rinatabart sesutecan在晚期卵巢癌及晚期/复发性子宫内膜癌中的安全性和抗肿瘤活性。",
+          "studyDesign": "I/II期研究（NCT05579366）的剂量优化队列；卵巢癌队列按1:1随机分配至100 mg/m²或120 mg/m²；子宫内膜癌队列包括一个非随机120 mg/m²组和一个按1:1随机分配至100 mg/m²或120 mg/m²的组。",
+          "populationAndSample": "晚期卵巢癌42例（中位既往治疗线数3；100 mg/m² n=22，120 mg/m² n=20）；晚期/复发性子宫内膜癌64例（中位既往治疗线数3；100 mg/m² n=22，随机/非随机120 mg/m² n=42）。",
+          "methods": "Rinatabart sesutecan为研究性抗体药物偶联物，由叶酸受体α导向单克隆抗体、亲水性连接子和拓扑异构酶I抑制剂（exatecan）载荷组成。主要终点为安全性；次要终点包括按RECIST 1.1评估的抗肿瘤活性。",
+          "keyResults": "卵巢癌客观缓解率：100 mg/m²为22.7%（95% CI 7.8%-45.4%），120 mg/m²为55.6%（95% CI 30.8%-78.5%），包括4例完全缓解。子宫内膜癌客观缓解率：100 mg/m²为50.0%（95% CI 28.2%-71.8%），包括2例完全缓解；120 mg/m²为44.1%（95% CI 27.2%-62.1%），包括1例完全缓解。两队列最常见治疗中出现的不良事件为血液学和低级别胃肠道事件；最常见≥3级治疗中出现的不良事件分别为贫血（卵巢癌45.0%-45.5%，子宫内膜癌36.4%-54.8%）、中性粒细胞减少（40.9%-45.0%和50.0%-52.4%）及血小板减少（9.1%-35.0%和9.1%-26.2%）。",
+          "limitations": "摘要未报告。",
+          "clinicalInterpretation": "在晚期卵巢癌和晚期/复发性子宫内膜癌中，rinatabart sesutecan显示出鼓舞人心的抗肿瘤活性和可耐受的安全性，不良事件可管理；正在开展的III期试验评估其在铂耐药卵巢癌（NCT06619236）和复发性/进展性子宫内膜癌（NCT07166094）中的应用。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "36fd389dd1e1e5d101788b5cabeaa79f600205a71191cd9907fab7b25a42c498"
+      },
+      {
+        "id": "pmid:43144722",
+        "pmid": "43144722",
+        "doi": "10.1016/j.diabres.2026.113713",
+        "title": "Postpartum screening for cardiometabolic risk factors in women with gestational diabetes: a systematic review and meta-analysis.",
+        "abstract": "Women with prior gestational diabetes face an increased lifetime risk of type 2 diabetes, cardiovascular and renal disease, yet postpartum screening remains inconsistent. This review evaluated postpartum cardiometabolic screening following GDM. PubMed, Web of Science, Cochrane Reviews, Embase and ProQuest Dissertations and Theses Global were searched to 5 February 2026 for studies from 2015 to 2026 reporting postpartum cardiometabolic screening after gestational diabetes. Risk of bias was assessed using the Mixed Methods Appraisal Tool and proportional meta-analyses estimated screening rates by test type and intervention effects. Overall, 141 studies involving 392,884 participants (128 observational, 13 randomised controlled trials) from 37 countries were included. Pooled postpartum diabetes screening from 127 observational studies was 39% (95%CI 36-42), declining from 48.6% within 12 months to 13.3% by 5 years. Screening improved with discharge information (OR 6.04, 95%CI 4.09-8.90) and reminders (OR 2.02, 95%CI 1.40-2.92). Cardiovascular screening was infrequently reported (12 studies), ranging from 72% for blood pressure to 27% for lipids. No studies reported renal screening rates. Substantial heterogeneity limits the certainty of pooled estimates. Postpartum cardiometabolic screening following gestational diabetes remains suboptimal, highlighting the need for individual and system-level strategies for long-term risk management.",
+        "journal": "Diabetes research and clinical practice",
+        "authors": [
+          "Barbara Daly",
+          "Catherine Baco",
+          "Jessica Brosnahan",
+          "Julia Slark",
+          "Zhenqiang Wu"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-06T00:00:00.000Z",
+        "activityAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43144722/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "妊娠期糖尿病女性产后心脏代谢风险因素筛查：系统综述与Meta分析",
+          "researchQuestion": "评估妊娠期糖尿病（GDM）后产后心脏代谢筛查的实施情况。",
+          "studyDesign": "系统综述与Meta分析，纳入141项研究，其中128项观察性研究和13项随机对照试验（RCT），来自37个国家。",
+          "populationAndSample": "共392,884名参与者；产后糖尿病筛查的合并估计来自127项观察性研究；心血管筛查报告来自12项研究。",
+          "methods": "检索PubMed、Web of Science、Cochrane Reviews、Embase和ProQuest Dissertations and Theses Global，检索至2026年2月5日，纳入2015年至2026年报告GDM后产后心脏代谢筛查的研究。采用混合方法评价工具（MMAT）评估偏倚风险，并按检测类型和干预效果进行比例Meta分析。",
+          "keyResults": "127项观察性研究的产后糖尿病筛查合并率为39%（95% CI 36%-42%），从12个月内的48.6%下降至5年时的13.3%。出院信息与筛查改善相关（OR 6.04，95% CI 4.09-8.90），提醒与筛查改善相关（OR 2.02，95% CI 1.40-2.92）。心血管筛查报告不常见（12项研究），范围从血压的72%至血脂的27%。无研究报告肾脏筛查率。",
+          "limitations": "显著异质性限制了合并估计的确定性；其他局限性摘要未报告。",
+          "clinicalInterpretation": "GDM后产后心脏代谢筛查仍不理想，提示需要个体层面和系统层面的策略来进行长期风险管理；出院信息和提醒与筛查改善相关，不能据此推断因果关系。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "cadda8ec9d197df31fb405ef3a0bd655f53fa2bb40884c9c1c02a8bbb317cb93"
+      },
+      {
+        "id": "pmid:43145356",
+        "pmid": "43145356",
+        "doi": "10.1186/s12905-026-04713-7",
+        "title": "The relationship between serum E2F1 and MMP-9 levels and clinical and pathological characteristics and prognosis in patients with epithelial ovarian cancer.",
+        "abstract": "OBJECTIVE: To investigate the association between serum levels of E2F transcription factor 1 (E2F1) and matrix metalloproteinase 9 (MMP-9) in patients with epithelial ovarian cancer (EOC) and their clinical and pathological characteristics and prognosis, with the aim of identifying potential biomarkers for EOC prognosis assessment.\nMETHODS: A retrospective study was conducted on 80 patients with EOC admitted to our hospital between January 2021 and January 2024. Based on 2-year follow-up outcomes, patients were divided into a survival group (n = 54) and a death group (n = 26). Serum levels of E2F1 and MMP-9 were measured using enzyme-linked immunosorbent assay (ELISA). The associations between biomarker levels and clinicopathological characteristics were analyzed using chi-square tests. Prognostic factors were identified via Cox regression analysis. Kaplan-Meier curves and ROC analyses were performed to evaluate predictive performance. External validation was conducted using the Kaplan-Meier Plotter public database (http://kmplot.com). A nomogram integrating clinicopathological features and biomarkers was constructed and evaluated by calibration curve and decision curve analysis (DCA). Internal validation of the multivariate Cox model was performed using Bootstrap resampling with 1000 iterations.\nRESULTS: High E2F1 and MMP-9 expression were significantly associated with advanced FIGO stage, poor differentiation, and lymph node metastasis (all P<0.05). Multivariate Cox regression analysis revealed that FIGO stages III-IV, low tumor differentiation, lymph node metastasis, high E2F1 expression, and high MMP-9 expression were independent risk factors for poor prognosis in EOC patients (all P < 0.05). KM curves showed that high E2F1 (HR=8.036, 95%CI:3.018-21.390), high MMP-9 (HR=6.936, 95%CI:3.052-15.760), and combined high expression (HR=16.410, 95%CI:6.763-39.830) were significantly associated with increased mortality risk (all P<0.001). The combined AUC was 0.941, superior to individual markers and CA125 (AUC=0.787, P=0.017 for DeLong test). Public database validation confirmed that high E2F1 (HR=1.25, 95%CI:1.05-1.48, P=0.01) and MMP-9 (HR=1.35, 95%CI:1.14-1.60, P=0.00052) mRNA expression were associated with poorer OS. The nomogram incorporating E2F1, MMP-9, FIGO stage, grade, and lymph node metastasis achieved an AUC of 0.960 (95%CI:0.918-0.991) after Bootstrap internal validation, significantly outperforming FIGO stage alone (AUC=0.793, 95%CI:0.705-0.878), with DCA demonstrating superior net clinical benefit.\nCONCLUSION: Serum E2F1 and MMP-9 may serve as independent prognostic biomarkers in EOC. Combined detection appears to significantly improve prognostic prediction, and the nomogram incorporating these biomarkers shows potential to outperform traditional FIGO staging, suggesting a practical tool for risk stratification and personalized management. These findings are exploratory and warrant further validation in prospective cohorts.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Huijuan Tao",
+          "Lei Li",
+          "Maohong Sun",
+          "Yunhong Kong"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-16T00:00:00.000Z",
+        "activityAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43145356/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "上皮性卵巢癌患者血清E2F1和MMP-9水平与临床病理特征及预后的关系",
+          "researchQuestion": "探讨上皮性卵巢癌（EOC）患者血清E2F转录因子1（E2F1）和基质金属蛋白酶9（MMP-9）水平与临床病理特征及预后的关联，以识别潜在的EOC预后评估生物标志物。",
+          "studyDesign": "单中心回顾性研究，纳入80例EOC患者；按2年随访结局分为生存组（n=54）和死亡组（n=26）；并进行公共数据库外部验证、列线图构建及Bootstrap内部验证。",
+          "populationAndSample": "2021年1月至2024年1月于本院收治的80例EOC患者；生存组54例，死亡组26例；外部验证使用Kaplan-Meier Plotter公共数据库。",
+          "methods": "采用酶联免疫吸附试验（ELISA）检测血清E2F1和MMP-9水平；采用卡方检验分析生物标志物水平与临床病理特征的关联；采用Cox回归分析识别预后因素；采用Kaplan-Meier曲线和ROC分析评估预测性能；利用Kaplan-Meier Plotter公共数据库进行外部验证；构建整合临床病理特征和生物标志物的列线图，并用校准曲线和决策曲线分析（DCA）评估；采用1000次Bootstrap重采样对多因素Cox模型进行内部验证。",
+          "keyResults": "高E2F1和高MMP-9表达与晚期FIGO分期、低分化和淋巴结转移显著相关（均P<0.05）。多因素Cox回归显示，FIGO III-IV期、肿瘤低分化、淋巴结转移、高E2F1表达和高MMP-9表达是EOC患者不良预后的独立危险因素（均P<0.05）。KM曲线显示，高E2F1（HR=8.036，95% CI 3.018-21.390）、高MMP-9（HR=6.936，95% CI 3.052-15.760）及两者联合高表达（HR=16.410，95% CI 6.763-39.830）与死亡风险增加显著相关（均P<0.001）。联合AUC为0.941，优于单个标志物和CA125（AUC=0.787，DeLong检验P=0.017）。公共数据库验证显示，高E2F1 mRNA表达（HR=1.25，95% CI 1.05-1.48，P=0.01）和高MMP-9 mRNA表达（HR=1.35，95% CI 1.14-1.60，P=0.00052）与较差总生存相关。整合E2F1、MMP-9、FIGO分期、分级和淋巴结转移的列线图经Bootstrap内部验证后AUC为0.960（95% CI 0.918-0.991），显著优于单独FIGO分期（AUC=0.793，95% CI 0.705-0.878），DCA显示更优的净临床获益。",
+          "limitations": "摘要指出这些发现为探索性，需在前瞻性队列中进一步验证；研究为单中心回顾性研究，样本量80例；外部验证基于公共数据库mRNA表达数据；其他局限性摘要未报告。",
+          "clinicalInterpretation": "血清E2F1和MMP-9可能作为EOC的独立预后生物标志物；联合检测似乎可显著改善预后预测；整合这些生物标志物的列线图显示出优于传统FIGO分期的潜力，可能作为风险分层和个体化管理的工具；上述发现为探索性，需进一步验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "18fbf12ded0e6a4c9c220a1970fa1424986594b66158fe63a4428d96fa2dfbeb"
+      },
+      {
+        "id": "pmid:43145423",
+        "pmid": "43145423",
+        "doi": "10.1186/s12905-026-04889-y",
+        "title": "Associations between pelvic MRI findings and symptom presence in uterine leiomyoma and adenomyosis: a quantitative analysis.",
+        "abstract": "OBJECTIVE: To evaluate the relationship between pelvic MRI findings and symptom presence in patients with leiomyoma and adenomyosis, and to determine whether these imaging parameters are independently associated with the presence of symptoms.\nMETHODS: This single-center retrospective study enrolled 150 patients who underwent pelvic MRI and were stratified into three groups based on pathological diagnosis: leiomyoma only (n = 75), adenomyosis only (n = 36), and concurrent pathology (n = 39). Leiomyoma assessment included International Federation of Gynecology and Obstetrics (FIGO) classification, maximum diameter, cavity distortion, and apparent diffusion coefficient (ADC) values; for adenomyosis, junctional zone (JZ) thickness and involvement pattern served as primary parameters. Composite MRI burden scores were constructed for each pathology. Imaging features independently associated with symptom presence were identified by binary logistic regression, and model discrimination was assessed with internal validation by bootstrap resampling.\nRESULTS: Symptom prevalence differed substantially across groups - 64.0% in the leiomyoma group, 72.2% in the adenomyosis group, and 97.4% in patients with concurrent pathology (p < 0.001). Each 1 mm increase in JZ thickness raised the odds ratio (OR) of symptoms 1.31-fold in the adenomyosis group (OR = 1.31; 95% confidence interval [CI]: 1.08-1.58; p = 0.006), with JZ thickness correlating with pelvic pain at r = 0.61. FIGO type 0-2 location was the imaging feature most strongly associated with abnormal uterine bleeding (AUB) among leiomyoma patients (OR = 6.82; 95% CI: 2.87-16.21; p < 0.001). ADC values were markedly lower in symptomatic leiomyomas (0.91 vs. 1.14 × 10⁻³ mm²/s; p < 0.001). The apparent area under the curve (AUC) was 0.809 for the symptom model and 0.821 for the AUB model, with optimism-corrected values of 0.785 and 0.796, respectively, on bootstrap internal validation.\nCONCLUSION: Pelvic MRI findings in leiomyoma and adenomyosis are independently associated with the presence of symptoms, with JZ thickness, leiomyoma localization relative to the endometrial cavity, lesion size, and cavity distortion showing the strongest associations. Because these associations were derived and tested within a single cross-sectional sample, they should be regarded as hypothesis-generating and require prospective, externally validated confirmation before they can guide treatment decisions.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Ela Kaplan",
+          "Selçuk Kaplan"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-16T00:00:00.000Z",
+        "activityAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43145423/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "子宫肌瘤和子宫腺肌症中盆腔MRI表现与症状存在的关联：定量分析",
+          "researchQuestion": "评估子宫肌瘤和子宫腺肌症患者的盆腔MRI表现与症状存在之间的关系，并确定这些影像参数是否独立与症状存在相关。",
+          "studyDesign": "单中心回顾性研究，纳入150例接受盆腔MRI并基于病理诊断分组的患者；采用二元logistic回归识别独立相关影像特征，并通过Bootstrap重采样进行内部验证评估模型区分度。",
+          "populationAndSample": "150例患者，分为三组：仅子宫肌瘤（n=75）、仅子宫腺肌症（n=36）和合并病理（n=39）。",
+          "methods": "肌瘤评估包括FIGO分类、最大直径、宫腔变形和表观扩散系数（ADC）值；腺肌症以结合带（JZ）厚度和累及模式为主要参数；为每种病理构建复合MRI负担评分；采用二元logistic回归识别与症状存在独立相关的影像特征，并以Bootstrap重采样进行内部验证评估模型区分度。",
+          "keyResults": "症状患病率在组间差异显著：肌瘤组64.0%，腺肌症组72.2%，合并病理组97.4%（P<0.001）。腺肌症组中，JZ厚度每增加1 mm，症状OR增加1.31倍（OR=1.31；95% CI 1.08-1.58；P=0.006），JZ厚度与盆腔痛相关（r=0.61）。肌瘤患者中，FIGO 0-2型位置是与异常子宫出血（AUB）关联最强的影像特征（OR=6.82；95% CI 2.87-16.21；P<0.001）。有症状肌瘤的ADC值显著更低（0.91 vs 1.14×10⁻³ mm²/s；P<0.001）。症状模型AUC为0.809，AUB模型AUC为0.821；Bootstrap内部验证的乐观校正值分别为0.785和0.796。",
+          "limitations": "这些关联在单中心横断面样本中推导和检验，应视为假设生成，需前瞻性、外部验证确认后方可用于指导治疗决策；其他局限性摘要未报告。",
+          "clinicalInterpretation": "子宫肌瘤和子宫腺肌症的盆腔MRI表现与症状存在独立相关，其中JZ厚度、肌瘤相对子宫内膜腔的位置、病灶大小和宫腔变形显示最强关联；由于研究为单中心横断面设计，这些关联不能推断因果关系，仅用于假设生成。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "210aded900261ac057958dcb60c93677ac29d77f0b9651bc9a52fedcb6730fa1"
+      }
+    ]
+  }
+}
