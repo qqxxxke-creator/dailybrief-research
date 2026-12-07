@@ -1,0 +1,262 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-07T00:34:49.384Z",
+    "dataAsOf": "2026-12-07T00:34:49.384Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及磁共振成像评估宫颈癌治疗后局部病变的诊断性能：系统综述与荟萃分析、磁共振成像引导自适应近距离放疗与传统近距离放疗在局部晚期宫颈癌中的比较有效性与安全性：系统综述与荟萃分析、残余胆固醇与高血压：结局定义和基线血压调整如何影响合并关联——系统综述与荟萃分析。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43140462",
+        "pmid": "43140462",
+        "doi": "10.3389/fonc.2026.1927160",
+        "title": "Diagnostic performance of magnetic resonance imaging for local disease assessment after treatment of cervical cancer: a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Accurate assessment of local disease after treatment is important for treatment planning in cervical cancer and is associated with patient prognosis. This meta-analysis evaluated the diagnostic performance of magnetic resonance imaging (MRI) for assessing local disease after treatment of cervical cancer.\nMETHODS: PubMed, Embase, Web of Science, and the Cochrane Library were searched from 1 January 1996 to 1 April 2026 for studies evaluating post-treatment MRI in patients with cervical cancer. Eligible studies used histopathology or clinical/imaging follow-up as the reference standard. The review was reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Diagnostic Test Accuracy Studies. Risk of bias was assessed using the Quality Assessment of Diagnostic Accuracy Studies-2 tool. Subgroup analysis, meta-regression, and leave-one-out analysis were conducted to explore the heterogeneity. Deeks' funnel plot asymmetry test was used to assess small-study effects.\nRESULTS: A total of 18 studies involving 1,363 patients were included. Of these patients, 1,004 were included in the diagnostic accuracy analysis; the remaining 359 were excluded because of insufficient MRI-reference standard pairs or uncertain MRI interpretations. The bivariate model yielded a pooled sensitivity of 74.4% (95% CI: 66.8%-80.8%) and a pooled specificity of 76.0% (95% CI: 57.6%-88.1%) for detecting local lesions; the area under the curve was 0.775. In meta-regression, reference standard (global χ² = 7.56, P = 0.023; relative sensitivity/specificity 0.89/1.54) and MRI protocol (global χ² = 7.95, P = 0.019; relative sensitivity/specificity 0.86/1.80) showed nominal associations, primarily with specificity.\nCONCLUSIONS: MRI showed moderate sensitivity and accuracy for detecting local disease after treatment in patients with cervical cancer. Additional MRI sequences such as diffusion-weighted imaging (DWI) or dynamic contrast-enhanced imaging (DCE) were associated with higher specificity.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Ru Yang",
+          "Xiaochun Wang"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-20T00:00:00.000Z",
+        "activityAt": "2026-12-06T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140462/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "磁共振成像评估宫颈癌治疗后局部病变的诊断性能：系统综述与荟萃分析",
+          "researchQuestion": "评估磁共振成像（MRI）在宫颈癌治疗后局部病变评估中的诊断性能。",
+          "studyDesign": "诊断准确性系统综述与荟萃分析，按照PRISMA-DTA报告，并使用QUADAS-2评估偏倚风险。",
+          "populationAndSample": "纳入18项研究、共1363例患者；其中1004例进入诊断准确性分析，359例因缺乏足够的MRI-参考标准配对或MRI判读不确定而被排除。",
+          "methods": "检索PubMed、Embase、Web of Science和Cochrane Library（1996年1月1日至2026年4月1日），纳入评估宫颈癌治疗后MRI的研究，参考标准为组织病理学或临床/影像学随访；采用双变量模型合并诊断准确性，并进行亚组分析、meta回归和留一法分析以探索异质性，使用Deeks漏斗图不对称检验评估小样本效应。",
+          "keyResults": "检测局部病变的合并敏感度为74.4%（95% CI：66.8%-80.8%），合并特异度为76.0%（95% CI：57.6%-88.1%），曲线下面积为0.775。Meta回归中，参考标准（全局χ²=7.56，P=0.023；相对敏感度/特异度0.89/1.54）和MRI方案（全局χ²=7.95，P=0.019；相对敏感度/特异度0.86/1.80）显示名义上的关联，主要涉及特异度。",
+          "limitations": "摘要未报告叙述性局限性；结果中提及359例因MRI-参考标准配对不足或MRI判读不确定而被排除，meta回归所示关联为名义关联。",
+          "clinicalInterpretation": "该荟萃分析提示，MRI用于宫颈癌治疗后局部病变检测时具有中等敏感度和准确性；附加MRI序列如弥散加权成像（DWI）或动态对比增强成像（DCE）与更高特异度相关。该证据来自诊断准确性荟萃分析，不能单独确立临床路径。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "785e45872a95a9d4837c8f3a6e779af4cd1a33a66de29fa9a4cf62a8f79121dc"
+      },
+      {
+        "id": "pmid:43141369",
+        "pmid": "43141369",
+        "doi": "10.3389/fonc.2026.1976143",
+        "title": "Comparative effectiveness and safety of magnetic resonance imaging-guided adaptive brachytherapy versus conventional brachytherapy in locally advanced cervical cancer: a systematic review and meta-analysis.",
+        "abstract": "PURPOSE: To evaluate the comparative effectiveness and safety of MRI-based and image-guided brachytherapy in patients with locally advanced cervical cancer (LACC), with analyses stratified by historical conventional or non-volumetric brachytherapy and contemporary CT-guided brachytherapy comparators.\nMATERIALS AND METHODS: PubMed, Embase, Web of Science, and the Cochrane Library were searched from inception to May 12, 2026, with an updated search conducted on October 4, 2026. Retrospective comparative cohort studies comparing MRI-based or other image-guided brachytherapy strategies with historical conventional or non-volumetric brachytherapy or contemporary CT-guided brachytherapy were included. Time-to-event outcomes were synthesized using hazard ratios (HRs), and dichotomous outcomes were summarized using risk ratios (RRs). The certainty of evidence was assessed using the GRADE framework.\nRESULTS: Twelve retrospective comparative cohort studies involving 2,129 patients were included. MRI-based/image-guided brachytherapy was associated with improved overall survival (OS) compared with historical conventional or non-volumetric brachytherapy (HR = 0.50, 95% CI 0.36-0.71), whereas no statistically significant OS difference was observed versus contemporary CT-guided brachytherapy (HR = 0.59, 95% CI 0.27-1.29). Similar patterns were observed for PFS/DFS-related outcomes, with a favorable association against historical comparators (HR = 0.31, 95% CI 0.20-0.50) but no statistically significant difference versus contemporary CT-guided brachytherapy (HR = 0.81, 95% CI 0.43-1.51). Pelvic disease control was improved compared with historical conventional or non-volumetric brachytherapy (HR = 0.19, 95% CI 0.09-0.42). No statistically significant difference was observed in late grade ≥3 gastrointestinal toxicity between MRI-based or MRI-assisted and contemporary CT-guided brachytherapy (RR = 1.26, 95% CI 0.72-2.22).\nCONCLUSION: MRI-based/image-guided brachytherapy was associated with improved survival and disease control compared with historical conventional or non-volumetric brachytherapy. However, current evidence does not demonstrate a clear incremental clinical benefit of MRI guidance over contemporary CT-guided brachytherapy. Given the retrospective design, limited direct MRI-versus-CT evidence, and potential confounding by treatment era and evolving brachytherapy techniques, these findings should be interpreted cautiously. Further prospective comparative studies are needed to clarify the incremental value of MRI-guided adaptive brachytherapy.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Di Zhang",
+          "Lijuan Zhang",
+          "Yujia Fang"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-20T00:00:00.000Z",
+        "activityAt": "2026-12-06T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43141369/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "磁共振成像引导自适应近距离放疗与传统近距离放疗在局部晚期宫颈癌中的比较有效性与安全性：系统综述与荟萃分析",
+          "researchQuestion": "在局部晚期宫颈癌（LACC）患者中，比较基于MRI的近距离放疗与图像引导近距离放疗相对于历史传统/非体积近距离放疗或当代CT引导近距离放疗的有效性与安全性，并按 comparator 分层分析。",
+          "studyDesign": "系统综述与荟萃分析，纳入回顾性比较队列研究，并使用GRADE框架评估证据确定性。",
+          "populationAndSample": "纳入12项回顾性比较队列研究，共2129例患者。",
+          "methods": "检索PubMed、Embase、Web of Science和Cochrane Library（自建库至2026年5月12日，并于2026年10月4日更新检索）；纳入比较基于MRI或其他图像引导近距离放疗与历史传统/非体积近距离放疗或当代CT引导近距离放疗的回顾性比较队列研究；时间到事件结局采用风险比（HR）合并，二分类结局采用风险比（RR）合并。",
+          "keyResults": "与历史传统/非体积近距离放疗相比，基于MRI/图像引导近距离放疗与总生存改善相关（HR=0.50，95% CI 0.36-0.71）；与当代CT引导近距离放疗相比，总生存差异无统计学意义（HR=0.59，95% CI 0.27-1.29）。PFS/DFS相关结局呈相似模式：相对历史 comparator 有利（HR=0.31，95% CI 0.20-0.50），相对当代CT引导近距离放疗无统计学显著差异（HR=0.81，95% CI 0.43-1.51）。与历史传统/非体积近距离放疗相比，盆腔疾病控制改善（HR=0.19，95% CI 0.09-0.42）。基于MRI或MRI辅助近距离放疗与当代CT引导近距离放疗相比，晚期≥3级胃肠道毒性无统计学显著差异（RR=1.26，95% CI 0.72-2.22）。",
+          "limitations": "作者指出，纳入研究为回顾性设计，直接比较MRI与CT的证据有限，且可能存在治疗年代和近距离放疗技术演变的混杂；因此应谨慎解释这些发现，需要进一步前瞻性比较研究。",
+          "clinicalInterpretation": "该荟萃分析提示，与历史传统/非体积近距离放疗相比，基于MRI/图像引导近距离放疗与生存和疾病控制改善相关；但当前证据未显示其相对当代CT引导近距离放疗具有明确的增量临床获益。上述为回顾性研究合并的关联，不能改写为因果结论或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "868e8c317ac11e8b307322389ec3050e56ff2e4a4be34f2c9ea7fd4bd5771601"
+      },
+      {
+        "id": "pmid:43140973",
+        "pmid": "43140973",
+        "doi": "10.3389/fcvm.2026.1950197",
+        "title": "Remnant cholesterol and hypertension: how outcome definition and baseline blood pressure adjustment shape the pooled association - a systematic review and meta-analysis.",
+        "abstract": "OBJECTIVE: To systematically evaluate the association between remnant cholesterol (RC) and hypertension and examine how outcome definition, exposure scale, and adjustment for baseline blood pressure affect pooled estimates.\nMETHODS: This review was registered in INPLASY (INPLASY202670098). PubMed, Embase, Web of Science Core Collection, and the Cochrane Library were searched through October 12, 2026. Reference lists of included studies and relevant systematic reviews and available supplementary materials were also examined. Observational studies evaluating RC and hypertension were included, with evidence organized separately for incident, prevalent, and maternal outcomes. Compatible HRs or ORs were pooled using inverse-variance random-effects models, with each potentially overlapping source population contributing one estimate per analysis. Uncertainty was assessed using modified Hartung-Knapp intervals, 95% prediction intervals when at least three independent sources were available, source-replacement analyses, and exploratory subgroup analyses. An exploratory two-stage linear dose-response analysis was also performed.\nRESULTS: Twenty-three study reports were included. For the highest versus lowest baseline RC categories, the pooled HR for incident hypertension from five independent source populations was 1.40 (95% CI: 1.05-1.85; I 2 = 97.5%), and the pooled OR for prevalent hypertension from three source populations was 1.60 (95% CI: 1.17-2.19; I 2 = 95.0%). The corresponding modified Hartung-Knapp intervals were 0.93-2.09 and 0.80-3.19. Pooled HRs were 1.92 and 1.17 in models without and with baseline blood pressure adjustment, respectively, although populations and other covariates also differed between groups. Four independent source populations contributed to the two-stage linear dose-response meta-analysis. The pooled HR for incident hypertension per 1 mmol/L higher RC was 1.32 (95% CI: 1.18-1.47; I 2 = 40.9%), with a modified Hartung-Knapp interval of 1.08-1.61 and a 95% prediction interval of 0.88-1.98. After replacing the CHARLS report, the pooled HR was 1.27 (95% CI: 1.14-1.40). A pooled nonlinear association was not evaluated. The pooled OR for preeclampsia was 1.83 (95% CI: 1.47-2.29), based on only two sources, with a modified interval of 0.44-7.65.\nCONCLUSIONS: Higher RC was positively associated with incident and prevalent hypertension, and the exploratory dose-response analysis suggested a positive linear trend. High heterogeneity, few independent sources, differences in adjustment strategies, and approximations in dose-response reconstruction limit assessment of association magnitude and applicability across populations. Causality and clinical utility require further investigation.\nSYSTEMATIC REVIEW REGISTRATION: https://doi.org/10.37766/inplasy2026.7.0098, identifier INPLASY202670098.",
+        "journal": "Frontiers in cardiovascular medicine",
+        "authors": [
+          "Jiayuan Song",
+          "Jiuhua She",
+          "Xiao Shao",
+          "XiaoPing Meng",
+          "Xue Li",
+          "ZhaoZhi Zhang"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-13T00:00:00.000Z",
+        "activityAt": "2026-12-06T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140973/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 11.25,
+          "recency": 10,
+          "total": 96.25,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "残余胆固醇与高血压：结局定义和基线血压调整如何影响合并关联——系统综述与荟萃分析",
+          "researchQuestion": "系统评估残余胆固醇（RC）与高血压之间的关联，并考察结局定义、暴露尺度及基线血压调整如何影响合并估计。",
+          "studyDesign": "系统综述与荟萃分析，纳入观察性研究，已在INPLASY注册（INPLASY202670098）。",
+          "populationAndSample": "纳入23项研究报道；分析包括来自5个独立源人群的 incident hypertension、来自3个源人群的 prevalent hypertension、来自4个独立源人群的两阶段线性剂量反应分析，以及仅基于2个来源的子痫前期分析。",
+          "methods": "检索PubMed、Embase、Web of Science核心合集和Cochrane Library至2026年10月12日，并检查纳入研究、相关系统综述的参考文献及可获取补充材料；按 incident、prevalent 和 maternal 结局分别组织证据；采用逆方差随机效应模型合并相容的HR或OR，每个可能重叠的源人群在每个分析中贡献一个估计；使用改良Hartung-Knapp区间、至少3个独立来源时的95%预测区间、源替换分析和探索性亚组分析评估不确定性，并进行探索性两阶段线性剂量反应分析。",
+          "keyResults": "最高 versus 最低基线RC类别：来自5个独立源人群的 incident hypertension 合并HR为1.40（95% CI：1.05-1.85；I²=97.5%）；来自3个源人群的 prevalent hypertension 合并OR为1.60（95% CI：1.17-2.19；I²=95.0%）。相应的改良Hartung-Knapp区间分别为0.93-2.09和0.80-3.19。未调整和调整基线血压的模型中，合并HR分别为1.92和1.17，但组间人群和其他协变量也不同。两阶段线性剂量反应荟萃分析纳入4个独立源人群：RC每升高1 mmol/L， incident hypertension 的合并HR为1.32（95% CI：1.18-1.47；I²=40.9%），改良Hartung-Knapp区间为1.08-1.61，95%预测区间为0.88-1.98；替换CHARLS报告后，合并HR为1.27（95% CI：1.14-1.40）。未评估合并非线性关联。子痫前期合并OR为1.83（95% CI：1.47-2.29），仅基于2个来源，改良区间为0.44-7.65。",
+          "limitations": "作者指出，高异质性、独立来源较少、调整策略差异以及剂量反应重建中的近似限制了关联幅度评估和跨人群适用性；因果关系和临床效用需进一步研究。",
+          "clinicalInterpretation": "该观察性证据提示，较高的RC与 incident 和 prevalent hypertension 呈正相关，探索性剂量反应分析提示正向线性趋势；但高异质性、来源数量有限及调整差异限制了解释，不能据此推断因果或形成临床建议。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "e33974d2bd900e9427f6c05d3353b2bb47385ec5f99fc3cb1702b254c43243b8"
+      },
+      {
+        "id": "pmid:43133437",
+        "pmid": "43133437",
+        "doi": "10.1186/s12906-026-05515-y",
+        "title": "Efficacy and safety of chinese herbal medicine for menstrual resumption in women with primary ovarian insufficiency: a randomized double-blind placebo-controlled trial.",
+        "abstract": "BACKGROUND: Primary ovarian insufficiency (POI), causes ovarian dysfunction before age 40, leading to menstrual irregularities, infertility, and long-term health risks such as osteoporosis and cardiovascular disease. Conventional hormone replacement therapy (HRT) alleviates symptoms but fails to restore ovarian function. The Huyang Yangkun (HYYK) formula, derived from a classical traditional Chinese medicine (TCM) prescription, has demonstrated preclinical efficacy in enhancing follicular development, and menstrual regularity in POI patients. However, robust clinical evidence supporting its therapeutic role is lacking. The aim of this study was to evaluate the efficacy and safety of HYYK in restoring menstruation in women with POI.\nMETHODS: A randomized, double-blind, placebo-controlled trial was conducted from September 2017 to May 2019 in Guangzhou, China. Seventy-two women were randomized to either the HYYK (n=48) or placebo group (n=24) for 12 weeks. Primary outcomes included menstrual resumption; secondary outcomes included follicle counts (antral follicle count [AFC] and dominant follicle count [DFC]), serum hormone levels (FSH, E2, AMH), and Menopause Rating Scale (MRS) scores.\nRESULTS: The HYYK group showed significantly more menstrual cycles (P=0.027) and greater menstrual resumption efficiency (P=0.006). HYYK group had a higher number of DFC (P = 0.037) and total follicles (P = 0.017) after 4 weeks, as well as a higher AFC (P = 0.004) and total follicles (P = 0.011) after 12 weeks. No significant differences were observed in hormone levels. The MRS scores improved in the HYYK group, particularly for hot flushes (P=0.044) and heart discomfort (P=0.037). No severe adverse effects were reported.\nCONCLUSIONS: The HYYK formula is effective in restoring menstrual cycles, promoting follicular development, and alleviating menopausal symptoms in women with POI.\nTRIAL REGISTRATION: This study was prospectively registered at Chinese Clinical Trial Registry on the 14th of September 2017 (ID: ChiCTR-INR-17012674 ).",
+        "journal": "BMC complementary medicine and therapies",
+        "authors": [
+          "Daning Feng",
+          "Fangping Cheng",
+          "Guangning Nie",
+          "Hongyan Yang",
+          "Jian Huang",
+          "Jian Liu",
+          "Minghua Wen",
+          "Qiaolin Du",
+          "Xuefang Liang",
+          "Yang Li",
+          "Zhaorui Wen"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-09-04T00:00:00.000Z",
+        "activityAt": "2026-12-04T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133437/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 7.5,
+          "total": 96.25,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "中药治疗原发性卵巢功能不全女性月经恢复的疗效与安全性：随机双盲安慰剂对照试验",
+          "researchQuestion": "评估HYYK复方在原发性卵巢功能不全（POI）女性中恢复月经的疗效与安全性。",
+          "studyDesign": "随机、双盲、安慰剂对照试验。",
+          "populationAndSample": "2017年9月至2019年5月在中国广州开展，共72例女性随机分配至HYYK组（n=48）或安慰剂组（n=24），治疗12周。",
+          "methods": "随机双盲安慰剂对照设计；主要结局为月经恢复；次要结局包括卵泡计数（窦卵泡计数[AFC]和优势卵泡计数[DFC]）、血清激素水平（FSH、E2、AMH）及绝经评定量表（MRS）评分。",
+          "keyResults": "HYYK组月经周期数显著更多（P=0.027），月经恢复效率更高（P=0.006）。HYYK组在4周后DFC更多（P=0.037）、总卵泡数更多（P=0.017）；12周后AFC更高（P=0.004）、总卵泡数更多（P=0.011）。激素水平未见显著差异。HYYK组MRS评分改善，尤其潮热（P=0.044）和心脏不适（P=0.037）。未报告严重不良事件。",
+          "limitations": "摘要未报告明确的局限性。",
+          "clinicalInterpretation": "该随机双盲安慰剂对照试验提示，在POI女性中，HYYK复方与月经周期恢复、卵泡发育促进及部分更年期症状改善相关，未观察到激素水平显著差异，未报告严重不良事件。作为单篇试验证据，不能据此形成指南或普遍临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "11b0e15fa0c350c2edd643ae8866ea0c96c5e3336855b53a8d13f288f749d396"
+      },
+      {
+        "id": "pmid:43140382",
+        "pmid": "43140382",
+        "doi": "10.1177/21501319261515342",
+        "title": "A Cross-Sectional Study of Factors Associated with Perceived Provider Cultural Competence During Cervical Cancer Screening: Insights from Muslim Women in Ghana.",
+        "abstract": "BackgroundGhana has a growing multicultural and multiethnic society, but its healthcare system has not prioritised transcultural care policies. Evidence shows that Muslim women may be avoiding cervical cancer screening due to providers' culturally insensitive care practices. The impact of perceived provider cultural competence on women's consistent screening behaviour from the perspective of Islamic women is poorly understood.AimThe study aims to assess factors associated with perceived provider cultural competence during cervical cancer screening among previously screened Muslim women in Kumasi Metropolis of Ghana.MethodA community-based cross-sectional analytical study was conducted from November 2, 2023, to January 29, 2024, in the Ayigya and Anloga communities of the Ashanti Region. A multistage systematic sampling technique was used to recruit eligible participants. The study was guided by the STROBE guideline. Data were collected using structured sociodemographic and interviewer-administered, validated assessment tools. Statistical analyses included the Kruskal-Wallis test, Mann-Whitney U test, Spearman correlation and multiple linear regression to estimate regression coefficients (β) as well as unstandardized coefficients (B) with 95% confidence intervals. The data were analysed with SPSS version 27, with significance set at p-values < 0.05.ResultsThe study sampled 500 practising Muslim women. Perceived satisfaction with care (mean=6.04); perceived effective communication (mean=5.83); perceived shared decision-making (mean=6.19); perceived trust (mean=6.22); perceived language access (mean=4.92), and perceived provider cultural competence (mean=6.31). Perceived provider cultural competence was significantly associated with perceived provider communication (β= 0.28, p <0.001); perceived provider shared decision-making (β= 0.21, p< 0.001); and perceived trust (β= 0.38, p <0.001).ConclusionPerceived provider cultural competence was high, despite the lack of deliberate investment in provider cultural competency education and training. Trust in the provider, effective communication and shared decision-making were strongly associated with provider cultural competence. However, this outcome does not independently establish that providers objectively demonstrated high actual levels of cultural competence. These favourable ratings may reflect individual heterogeneity among Muslim women, individual provider attributes, social desirability bias, or previous use of alternative healthcare settings rather than being the outcome of the implementation of a system wide provider cultural competency policy or training. Interventions to improve perceived provider cultural competence should focus on strengthening patients' trust, provider communication, and shared decision-making through structured cultural competency education and training.",
+        "journal": "Journal of primary care & community health",
+        "authors": [
+          "Abdul-Karim Abubakari",
+          "Dennis Bardoe",
+          "Emmanuel Obeng",
+          "Isaac Kwabena Boateng"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-05T00:00:00.000Z",
+        "activityAt": "2026-12-06T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140382/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "宫颈癌筛查中与感知医疗服务提供者文化能力相关因素的横断面研究：加纳穆斯林女性的见解",
+          "researchQuestion": "在加纳Kumasi大都市此前接受过宫颈癌筛查的穆斯林女性中，评估宫颈癌筛查期间与感知医疗服务提供者文化能力相关的因素。",
+          "studyDesign": "社区横断面分析研究，遵循STROBE指南。",
+          "populationAndSample": "2023年11月2日至2024年1月29日在Ashanti地区Ayigya和Anloga社区开展，采用多阶段系统抽样，纳入500名 practising Muslim women。",
+          "methods": "使用结构化社会人口学问卷及访谈员实施的验证评估工具收集数据；统计分析包括Kruskal-Wallis检验、Mann-Whitney U检验、Spearman相关和多重线性回归，估计回归系数（β）及非标准化系数（B）和95%置信区间；使用SPSS version 27分析，显著性设为p<0.05。",
+          "keyResults": "感知照护满意度均值6.04；感知有效沟通均值5.83；感知共享决策均值6.19；感知信任均值6.22；感知语言可及性均值4.92；感知医疗服务提供者文化能力均值6.31。感知医疗服务提供者文化能力与感知提供者沟通显著相关（β=0.28，p<0.001）、与感知共享决策显著相关（β=0.21，p<0.001）、与感知信任显著相关（β=0.38，p<0.001）。",
+          "limitations": "作者指出，该结局不能独立证明医疗服务提供者客观上表现出高实际文化能力； favorable ratings 可能反映穆斯林女性个体异质性、提供者个体特征、社会赞许偏倚或既往使用替代医疗场所，而非系统化文化能力政策或培训实施的结果。横断面设计亦限制因果推断。",
+          "clinicalInterpretation": "在该横断面研究中，此前接受筛查的穆斯林女性对提供者文化能力评分较高，感知沟通、共享决策和信任与感知文化能力显著相关；但该研究不能确立因果关系，也不能证明提供者实际文化能力水平。作者提出干预可关注通过结构化文化能力教育培训加强信任、沟通和共享决策，但需避免将此表述为指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "e24781fdafe2abef9ee2d517900d4b65252459492f19318a0c4ba806c79c2154"
+      }
+    ]
+  }
+}
