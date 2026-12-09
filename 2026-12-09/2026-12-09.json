@@ -1,0 +1,271 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-09T02:29:04.164Z",
+    "dataAsOf": "2026-12-09T02:29:04.164Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及不孕症个体述情障碍的水平及相关因素：系统综述与荟萃分析、靶向PD-1/PD-L1的免疫检查点抑制剂在铂耐药卵巢癌中的疗效与安全性：一项荟萃分析、可解释人工智能在宫颈癌筛查的巴氏涂片和宫颈细胞学图像分析中的应用：一项系统综述。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43150135",
+        "pmid": "43150135",
+        "doi": "10.1186/s12905-026-04882-5",
+        "title": "Levels and correlates of alexithymia among individuals experiencing infertility: a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Infertility is accompanied by considerable psychological demands, yet emotional processing difficulties such as alexithymia have received comparatively limited attention. Although alexithymia has been examined among individuals experiencing infertility, its overall level, differences from comparison populations, and associations with psychological distress remain unclear. This systematic review and meta-analysis aimed to comprehensively assess alexithymia levels among individuals experiencing infertility and to synthesize the available evidence on between-group differences and psychological correlates.\nMETHODS: Six databases were searched from inception to October 30, 2024, for English- or Chinese-language studies assessing alexithymia using the 20-item Toronto Alexithymia Scale (TAS-20) among individuals experiencing infertility. Study selection, data extraction, and methodological quality appraisal were conducted independently by two reviewers. Random-effects models were used to pool mean TAS-20 scores, between-group differences using Hedges' g, and correlation coefficients. Exploratory subgroup analyses, meta-regression, and leave-one-out sensitivity analysis were also conducted.\nRESULTS: Ten studies involving 1,705 individuals experiencing infertility contributed to the primary meta-analysis. The pooled mean TAS-20 score was 50.52 (95% CI 47.47-53.57), with substantial between-study heterogeneity (I² = 97.64%). Across three case-control studies involving 315 individuals experiencing infertility and 216 healthy or fertile comparison participants, TAS-20 scores were higher among individuals experiencing infertility (Hedges' g = 0.36, 95% CI 0.18-0.54). Alexithymia was moderately correlated with depressive symptoms across three studies involving 683 participants (r = 0.51, 95% CI 0.44-0.58) and with state anxiety across two studies involving 330 participants (r = 0.40, 95% CI 0.30-0.49).\nCONCLUSIONS: Alexithymia appears to be a relevant psychological characteristic among individuals experiencing infertility and is closely associated with concurrent psychological distress. Difficulties in identifying and describing emotions may represent an important aspect of psychological need that warrants attention during infertility care and may inform individualized communication and psychosocial support. However, the current evidence is insufficient to support routine TAS-20 screening or any specific alexithymia-focused intervention. Further longitudinal and more representative research is needed to clarify how alexithymia manifests across infertility populations and how it relates to psychological distress over the course of infertility and its treatment.\nTRIAL REGISTRATION: CRD42024607972.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Junrui Chen",
+          "Lu Liu",
+          "Qiao Deng",
+          "Xueli Lei",
+          "Yanhui Zhou",
+          "Yujiao Li",
+          "Yuting Wu",
+          "Zi Ye"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-09-18T00:00:00.000Z",
+        "activityAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150135/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "不孕症个体述情障碍的水平及相关因素：系统综述与荟萃分析",
+          "researchQuestion": "在不孕症个体中，述情障碍的总体水平如何，与对照人群是否存在差异，以及与心理困扰的相关性如何？",
+          "studyDesign": "系统综述与荟萃分析。",
+          "populationAndSample": "主要荟萃分析纳入10项研究、1,705名不孕症个体；组间比较纳入3项病例对照研究，包括315名不孕症个体和216名健康或生育力正常对照；抑郁症状相关性分析纳入3项研究、683名参与者；状态焦虑相关性分析纳入2项研究、330名参与者。",
+          "methods": "检索6个数据库，时间自建库至2024年10月30日，纳入使用20条目多伦多述情障碍量表（TAS-20）评估不孕症个体述情障碍的英文或中文研究。两名评审独立完成研究筛选、数据提取和方法学质量评价。采用随机效应模型合并TAS-20平均分、组间差异（Hedges' g）和相关系数，并进行探索性亚组分析、荟萃回归和留一法敏感性分析。",
+          "keyResults": "TAS-20合并平均分为50.52（95% CI 47.47–53.57），研究间异质性较大（I²=97.64%）。在3项病例对照研究中，不孕症个体的TAS-20评分高于健康或生育力正常对照（Hedges' g=0.36，95% CI 0.18–0.54）。述情障碍与抑郁症状呈中度相关（3项研究、683名参与者；r=0.51，95% CI 0.44–0.58），与状态焦虑相关（2项研究、330名参与者；r=0.40，95% CI 0.30–0.49）。",
+          "limitations": "研究间异质性较大（I²=97.64%）。摘要指出当前证据不足以支持常规TAS-20筛查或任何特定的述情障碍干预；需要进一步纵向研究和更具代表性的研究，以明确述情障碍在不孕症人群中的表现及其在不孕症和治疗过程中的心理困扰关联。",
+          "clinicalInterpretation": "述情障碍似乎是不孕症个体中一个相关的心理特征，并与同时存在的心理困扰密切相关。识别和描述情绪的困难可能是心理需求的重要方面，值得在不孕症照护中关注，并可能为个体化沟通和心理社会支持提供参考；但当前证据不支持常规TAS-20筛查或特定述情障碍干预。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "5a184ef7695e7c685da1075e1accefe99ca1e055088d4b8ad014f23992b42157"
+      },
+      {
+        "id": "pmid:43150997",
+        "pmid": "43150997",
+        "doi": "10.3389/fonc.2026.1978187",
+        "title": "Efficacy and safety of immune checkpoint inhibitors targeting PD-1/PD-L1 in platinum-resistant ovarian cancer: a meta-analysis.",
+        "abstract": "BACKGROUND: Therapeutic options for patients with platinum-resistant ovarian cancer (PROC) remain limited, and prognosis is poor. Prior meta-analyses evaluating PD-1/PD-L1 immune checkpoint inhibitors (ICIs) in PROC are constrained by heterogeneous study populations and recurring methodological limitations.\nMETHODS: This systematic review and meta-analysis employed two complementary analytical strategies. First, comparative efficacy and safety were synthesized exclusively from randomized controlled trials (RCTs) for two prespecified comparisons: ICI plus chemotherapy vs. chemotherapy alone, and ICI monotherapy vs. chemotherapy alone. Second, a descriptive single-arm meta-analysis was performed to generate pooled outcome estimates.\nRESULTS: Sixteen studies involving 1,960 participants were included, of whom 1,293 received ICI-containing regimens. RCT-based analysis showed ICI plus chemotherapy significantly improved progression-free survival (PFS; HR = 0.73, 95% CI: 0.63-0.84) and overall survival (OS; HR = 0.84, 95% CI: 0.72-0.97) vs. chemotherapy alone, with a 20% increased risk of grade ≥3 treatment-related adverse events (TRAEs; RR = 1.20, 95% CI: 1.07-1.34; absolute risk difference: +9.7 percentage points, 95% CI: 3.4-16.5 percentage points). The objective response rate (ORR) was numerically higher with combination therapy, but the pooled estimate (RR = 1.83, 95% CI: 0.71-4.68) showed high heterogeneity (I² = 82.7%) and no statistical significance, requiring cautious interpretation. ICI monotherapy had numerically lower ORR (non-significant), significantly inferior disease control rate (DCR) and PFS, and comparable OS vs. chemotherapy. Monotherapy safety estimates are purely descriptive due to extreme between-study heterogeneity. The single-arm synthesis yielded pooled ORR of 20%, DCR of 61%, and grade ≥3 TRAE incidence of 37%. These were purely descriptive, hypothesis-generating reference values derived from studies combining ICI monotherapy and multiple heterogeneous combination regimens. Given that RECIST assessment versions and windows for confirming stable disease varied across studies, they cannot be interpreted as comparative treatment efficacy relative to chemotherapy. All subgroup findings were exploratory and hypothesis-generating.\nCONCLUSIONS: PD-1/PD-L1 inhibitors plus chemotherapy show modest but statistically significant antitumor activity in PROC, whereas ICI monotherapy shows limited efficacy and is inferior to standard chemotherapy. The overall certainty of evidence is limited; large well-designed RCTs are required to define optimal therapeutic strategies.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO/, identifier CRD420251240995.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Beining An",
+          "Chong Lu",
+          "Yu Kang"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "activityAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150997/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "靶向PD-1/PD-L1的免疫检查点抑制剂在铂耐药卵巢癌中的疗效与安全性：一项荟萃分析",
+          "researchQuestion": "在铂耐药卵巢癌（PROC）中，PD-1/PD-L1免疫检查点抑制剂（ICIs）的疗效和安全性如何，特别是ICI联合化疗对比单纯化疗、ICI单药对比单纯化疗的差异，以及单臂研究的汇总结局如何？",
+          "studyDesign": "系统综述与荟萃分析，采用两种互补分析策略：基于随机对照试验（RCT）的比较性疗效与安全性合成，以及描述性单臂荟萃分析。",
+          "populationAndSample": "纳入16项研究、1,960名参与者，其中1,293名接受含ICI方案。摘要未分别报告两个预设比较所纳入的RCT数量。",
+          "methods": "采用系统综述与荟萃分析方法。比较性疗效与安全性仅从RCT中合成，预设两个比较：ICI联合化疗对比单纯化疗，以及ICI单药对比单纯化疗。另进行描述性单臂荟萃分析以生成汇总结局估计。摘要未报告检索数据库和检索时间。",
+          "keyResults": "基于RCT的分析显示，与单纯化疗相比，ICI联合化疗显著改善无进展生存期（PFS；HR=0.73，95% CI 0.63–0.84）和总生存期（OS；HR=0.84，95% CI 0.72–0.97），但≥3级治疗相关不良事件（TRAEs）风险增加20%（RR=1.20，95% CI 1.07–1.34；绝对风险差+9.7个百分点，95% CI 3.4–16.5个百分点）。联合治疗的客观缓解率（ORR）在数值上更高，但汇总估计为RR=1.83（95% CI 0.71–4.68），异质性较高（I²=82.7%），无统计学显著性，需谨慎解读。ICI单药对比化疗：ORR在数值上更低（无统计学显著性），疾病控制率（DCR）和PFS显著更差，OS相近。由于研究间异质性极大，单药安全性估计仅为描述性。单臂合成显示汇总ORR为20%、DCR为61%、≥3级TRAE发生率为37%；这些仅为描述性、假设生成性参考值，来源于结合ICI单药和多种异质性联合方案的研究。由于各研究采用的RECIST评估版本和确认疾病稳定的时间窗不同，不能将这些结果解释为相对于化疗的比较性疗效。所有亚组结果均为探索性和假设生成性。",
+          "limitations": "总体证据确定性有限。联合治疗ORR汇总估计异质性较高（I²=82.7%）；单药安全性估计因研究间异质性极大而仅为描述性；单臂汇总估计为描述性和假设生成性，不能作为与化疗比较的疗效解释；亚组结果仅为探索性。需要大型、设计良好的RCT来确定最佳治疗策略。",
+          "clinicalInterpretation": "在PROC中，PD-1/PD-L1抑制剂联合化疗显示出适度但统计学显著的抗肿瘤活性，而ICI单药疗效有限且劣于标准化疗。总体证据确定性有限，尚需大型、设计良好的RCT来界定最佳治疗策略；该荟萃分析结果不能直接转化为临床指南或常规治疗指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "e2206f46c92c61215e7e781345b75d252b05d0e12d94e68102d1a4d6f40c2af5"
+      },
+      {
+        "id": "pmid:43151608",
+        "pmid": "43151608",
+        "doi": "10.3389/fsysb.2026.1975987",
+        "title": "Explainable artificial intelligence in Pap smear and cervical cytology image analysis for cervical cancer screening: a systematic review.",
+        "abstract": "UNLABELLED: Explainable artificial intelligence (XAI) has emerged as a promising approach to improve the transparency of deep learning models used in Pap smear and cervical cytology image analysis. However, it remains uncertain whether generated explanations are rigorously evaluated or mainly presented as visually intuitive outputs. This systematic review examined how XAI techniques have been applied to Pap smear and cervical cytology imaging, how explanations have been evaluated, and whether current evidence supports their potential to enhance clinical trust, transparency, and adoption in cervical cancer screening. The review followed PRISMA 2020 and was prospectively registered in PROSPERO (CRD420261419902). Searches across six electronic databases identified 73 eligible studies published from January 2019 to March 2026. Data extraction covered image type, dataset source, model architecture, analytical task, XAI technique, explanation scope and timing, output, evaluation strategy, and trust-related outcomes. Methodological quality was assessed using QUADAS-2 for diagnostic accuracy and screening studies and PROBAST for prediction-model studies. Inter-reviewer agreement for risk-of-bias assessment was almost perfect (Cohen's κ = 0.835) according to Landis and Koch. Most studies examined two-dimensional Pap smear or cervical cytology images. Public datasets were used in 41 studies (56.2%), private or clinical datasets in 29 (39.7%), and mixed or unclear sources in three (4.1%). Explanation assessment was predominantly qualitative (57.5%); 38.4% used formal or semi-formal evaluation and 4.1% reported no structured evaluation. Localization-based assessment was common (80.8%), whereas explanation faithfulness, clinical usability, and clinician trust were reported in only 8.2%, 23.3%, and 12.3% of studies, respectively. External validation was performed in 23.3%, and 27.4% incorporated clinician review. XAI research in cervical cytology is advancing rapidly, but rigorous validation and clinical assessment remain limited. Future studies should prioritize external validation, clinician-centered evaluation, and robust measures of explanation reliability to support safe integration into routine cervical cancer screening.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO/view/CRD420261419902, identifier CRD420261419902.",
+        "journal": "Frontiers in systems biology",
+        "authors": [
+          "Alia Al-Mohtaseb",
+          "Amal A Alzu'bi",
+          "Hamza Abuuqteish",
+          "Hiam Alquran",
+          "Mohammad Y Khatatbeh",
+          "Norhayati Mohd Zain",
+          "Salem Alhatamleh",
+          "Sham Obeidat",
+          "Shatha Salameh",
+          "Wan Azani Mustafa",
+          "Wlla E Al-Hammad"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "activityAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151608/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "可解释人工智能在宫颈癌筛查的巴氏涂片和宫颈细胞学图像分析中的应用：一项系统综述",
+          "researchQuestion": "可解释人工智能（XAI）技术如何应用于巴氏涂片和宫颈细胞学图像分析，解释结果如何被评估，以及当前证据是否支持其提升临床信任、透明度和在宫颈癌筛查中应用的可能？",
+          "studyDesign": "系统综述，遵循PRISMA 2020，并在PROSPERO前瞻性注册。",
+          "populationAndSample": "纳入2019年1月至2026年3月发表的73项符合条件的研究。",
+          "methods": "检索6个电子数据库。数据提取涵盖图像类型、数据集来源、模型架构、分析任务、XAI技术、解释范围和时机、输出、评估策略及信任相关结局。使用QUADAS-2评估诊断准确性和筛查研究的方法学质量，使用PROBAST评估预测模型研究。评审者间偏倚风险评估一致性几乎完美（Cohen's κ=0.835）。",
+          "keyResults": "多数研究分析二维巴氏涂片或宫颈细胞学图像。41项研究（56.2%）使用公共数据集，29项（39.7%）使用私有或临床数据集，3项（4.1%）为混合或来源不明。解释评估以定性为主（57.5%）；38.4%采用正式或半正式评估，4.1%未报告结构化评估。基于定位的评估较常见（80.8%），而解释忠实性、临床可用性和临床医生信任分别仅在8.2%、23.3%和12.3%的研究中报告。23.3%的研究进行了外部验证，27.4%纳入了临床医生审查。",
+          "limitations": "宫颈细胞学中的XAI研究进展迅速，但严格验证和临床评估仍然有限；解释忠实性、临床可用性和临床医生信任的报告比例较低，外部验证和临床医生审查不足。未来研究应优先进行外部验证、以临床医生为中心的评估，并采用可靠的解释可靠性测量，以支持安全整合到常规宫颈癌筛查。",
+          "clinicalInterpretation": "XAI在宫颈细胞学图像分析中发展迅速，但当前证据在严格验证和临床评估方面仍有限，尚不足以支持将其安全整合到常规宫颈癌筛查。解释评估多为定性或定位性，关于忠实性、临床可用性和临床医生信任的证据较少；后续研究需优先关注外部验证和临床医生参与的评价。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "fa21d6cf4a090d52bcb81ee8b206185326c9e158296ef44f19fb9536dc954289"
+      },
+      {
+        "id": "pmid:43152425",
+        "pmid": "43152425",
+        "doi": "10.1002/14651858.cd016395",
+        "title": "Interventions to treat obesity or insulin resistance during progestin therapy for the primary management of atypical hyperplasia and endometrial cancer.",
+        "abstract": "This is a protocol for a Cochrane review (intervention). The objectives are as follows: To assess the effectiveness and safety of interventions to reduce weight or improve insulin resistance in people with atypical endometrial hyperplasia and early-stage endometrial cancer being managed with progestin therapy.",
+        "journal": "The Cochrane database of systematic reviews",
+        "authors": [
+          "Emma J Davidson",
+          "Helen Clarke",
+          "Holly Baker-Rand",
+          "Sarah Kitson",
+          "Vanitha Sivalingam"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "activityAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43152425/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "在接受孕激素治疗以进行非典型增生和子宫内膜癌初始管理期间，治疗肥胖或胰岛素抵抗的干预措施",
+          "researchQuestion": "在接受孕激素治疗的非典型子宫内膜增生和早期子宫内膜癌患者中，减轻体重或改善胰岛素抵抗的干预措施的有效性和安全性如何？",
+          "studyDesign": "Cochrane系统综述（干预）方案。",
+          "populationAndSample": "接受孕激素治疗的非典型子宫内膜增生和早期子宫内膜癌患者。摘要未报告纳入研究数量或样本量。",
+          "methods": "摘要未报告（本文为Cochrane系统综述方案，仅报告研究目标）。",
+          "keyResults": "摘要未报告（本文为方案，未提供结果）。",
+          "limitations": "摘要未报告（本文为方案，未提供纳入研究、证据或局限性信息）。",
+          "clinicalInterpretation": "该文献仅为Cochrane系统综述方案，旨在评估在接受孕激素治疗的非典型子宫内膜增生和早期子宫内膜癌患者中，减重或改善胰岛素抵抗干预的有效性和安全性；摘要未报告结果，不能据此形成临床建议。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "a87690bfc84bca62ac1a367e214daf7f9febc8fe124b552020607c759bac0a74"
+      },
+      {
+        "id": "pmid:43152797",
+        "pmid": "43152797",
+        "doi": "10.25259/ijmr_742_2026",
+        "title": "Comparison of episiotomy outcomes and obstetric anal sphincter injury (OASIS) using Episcissors-60 vs. Busch scissors: A randomised controlled trial.",
+        "abstract": "Background and objectives Obstetric anal sphincter injuries (OASIS) are a significant cause of maternal morbidity. The episiotomy angle plays a key role in determining OASIS risk. The present study compared the effectiveness of Episcissors-60 with conventional Busch scissors in reducing OASIS. Methods In this parallel-arm randomised controlled trial, 400 primigravida women undergoing vaginal delivery were randomised to mediolateral episiotomy using either Episcissors-60 (n=200) or Busch scissors (n=200). Primary outcomes included episiotomy angle, episiotomy characteristics, and incidence of OASIS. Secondary outcomes included vaginal tears and postpartum haemorrhage. Results The mean episiotomy angle was significantly higher in the Episcissors-60 group compared to the Busch group (38.4° vs. 35.6°, P=0.013). OASIS incidence was significantly lower with Episcissors-60 [5 (2.5%) vs. 15 (7.5%); P=0.017), corresponding to a 73.3% risk reduction. There were no significant differences in episiotomy length, distance from anus, birth weight, or postpartum haemorrhage. Vaginal tears occurred only in the Busch group but were not statistically significant. Interpretation and conclusions Episcissors-60 results in more optimal episiotomy angles and significantly reduces OASIS without increasing complications. These findings support its use for improving perineal outcomes during vaginal delivery.",
+        "journal": "The Indian journal of medical research",
+        "authors": [
+          "Chippy Tess Mathew",
+          "Krishna Priya Leela",
+          "Latha Maheswari",
+          "Maheswari Somasundaram",
+          "Siddharth Polapragada Venkata Murali",
+          "Zinia T Nujum"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "activityAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43152797/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 98.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "比较Episcissors-60与Busch剪刀的会阴切开结局及产科肛门括约肌损伤（OASIS）：一项随机对照试验",
+          "researchQuestion": "与常规Busch剪刀相比，Episcissors-60能否降低产科肛门括约肌损伤（OASIS），并改善会阴切开角度和会阴切开相关结局？",
+          "studyDesign": "平行组随机对照试验（RCT）。",
+          "populationAndSample": "400名经阴道分娩的初产妇，随机分配至会阴侧切时使用Episcissors-60组（n=200）或Busch剪刀组（n=200）。",
+          "methods": "平行组RCT。初产妇经阴道分娩时会阴侧切使用Episcissors-60或Busch剪刀。主要结局包括会阴切开角度、会阴切开特征和OASIS发生率；次要结局包括阴道撕裂和产后出血。",
+          "keyResults": "Episcissors-60组的平均会阴切开角度显著大于Busch组（38.4° vs. 35.6°，P=0.013）。Episcissors-60组OASIS发生率显著更低[5例（2.5%）vs. 15例（7.5%）；P=0.017]，相当于73.3%的风险降低。会阴切开长度、距肛门距离、出生体重或产后出血方面无显著差异。阴道撕裂仅发生于Busch组，但无统计学显著性。",
+          "limitations": "摘要未报告该RCT的局限性。",
+          "clinicalInterpretation": "该RCT报告，Episcissors-60可获得更理想的会阴切开角度，并显著降低OASIS且未增加并发症；作者认为这些发现支持其在阴道分娩中用于改善会阴结局。该结果来自单篇随机对照试验，不能直接改写为指南或常规临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "06f7894e1e0a2a711923d71c029931a5fbd73512b384d388c61a5bf70c9d5aa1"
+      }
+    ]
+  }
+}
