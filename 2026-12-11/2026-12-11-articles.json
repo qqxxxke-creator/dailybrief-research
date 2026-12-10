@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "sourceId": "medpage-today-headlines",
+      "title": "First Generic Progesterone Vaginal Gel Approved for Infertility",
+      "url": "https://www.medpagetoday.com/endocrinology/infertility/124229",
+      "excerpt": "(MedPage Today) -- The FDA on Thursday approved the first generic progesterone vaginal gel, 8%, for infertile women with progesterone deficiency undergoing assisted reproductive technology (ART) treatment. Applied via a prefilled, single-use applicator...",
+      "publishedAt": "2026-12-10T22:39:05.000Z",
+      "category": "politics",
+      "source": "MedPage Today",
+      "summary": "FDA批准首个通用型黄体酮阴道凝胶（8%），用于接受辅助生殖技术（ART）治疗且存在黄体酮缺乏的不孕女性，采用预充式一次性给药器。",
+      "reviewStatus": "accepted",
+      "lowPriority": false
+    }
+  ]
+}
