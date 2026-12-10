@@ -1,0 +1,264 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-10T06:45:45.366Z",
+    "dataAsOf": "2026-12-10T06:45:45.366Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及多囊卵巢综合征女性的自杀倾向与抑郁：系统评价与荟萃分析、接受化疗的卵巢癌患者症状群的纵向变化：系统评价、局部晚期宫颈癌新辅助免疫治疗疗效与安全性的荟萃分析。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43155692",
+        "pmid": "43155692",
+        "doi": "10.1186/s12902-026-02554-x",
+        "title": "Suicidality and depression in women with polycystic ovary syndrome: a systematic review and meta-analysis.",
+        "abstract": "Polycystic ovary syndrome (PCOS) affects approximately 10% of women of reproductive age and is associated with infertility, hyperandrogenism, and insulin resistance, which may increase the risk of psychiatric disorders. Although previous studies have reported associations between PCOS, depression, and suicidal ideation or attempts. However, the evidence remains limited and inconsistent. This meta-analysis assessed these associations to clarify the psychiatric burden of PCOS and inform mental health screening and suicide prevention in affected women.We searched PubMed, Web of Science, and Google Scholar using the keywords: polycystic ovary syndrome, Stein-Leventhal syndrome, sclerocystic ovarian conditions, suicide, self-harm, suicidality, suicidal ideation, suicidal attempts, depression, mental disorders, and psychiatric disorders. The search covered publications from database inception through February 15, 2026. Out of the 209 articles retrieved, 27 remained after the removal of duplication, 17 full texts were screened, and 10 studies were included in the meta-analysis. Suicidal ideation odds ratio = 1.11, 95% CI [1.01, 1.21], suicidal attempts, log ratios = 4.98, 95% CI [1.32, 18.88], and depression, Odds ratio = 1.17, 95% CI [1.08, 1.27] were higher in patients with PCOS compared to controls without the syndrome. Suicidal attempts were even more powered in a subgroup analysis after removing a study with high contribution to heterogeneity, log ratios = 8.47, 95% CI [7.55, 9.50]. Women with PCOS showed more serious suicidal ideation/attempts, and depression was higher in patients with PCOS compared to controls without the syndrome. Further prospective studies investigating the prevalence of depression and suicide in PCOS are needed to suggest the best treatment.",
+        "journal": "BMC endocrine disorders",
+        "authors": [
+          "Hyder Mirghani",
+          "Yazeed Albalawi"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-09-17T00:00:00.000Z",
+        "activityAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155692/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "多囊卵巢综合征女性的自杀倾向与抑郁：系统评价与荟萃分析",
+          "researchQuestion": "评估多囊卵巢综合征（PCOS）女性中自杀意念、自杀尝试及抑郁与PCOS的关联，以澄清PCOS的精神心理负担。",
+          "studyDesign": "系统评价与荟萃分析",
+          "populationAndSample": "PCOS患者与无PCOS对照；检索到209篇文献，去重后27篇，筛选17篇全文，最终纳入10项研究进行荟萃分析。",
+          "methods": "检索PubMed、Web of Science和Google Scholar，检索词覆盖PCOS、自杀、自伤、自杀意念、自杀尝试、抑郁及精神疾病等，覆盖建库至2026年2月15日；合并OR及95%CI，并在剔除对异质性贡献高的研究后进行亚组分析。",
+          "keyResults": "与无PCOS对照相比，PCOS患者自杀意念OR=1.11，95%CI 1.01-1.21；自杀尝试log ratios=4.98，95%CI 1.32-18.88；抑郁OR=1.17，95%CI 1.08-1.27。剔除异质性贡献高的研究后，自杀尝试log ratios=8.47，95%CI 7.55-9.50。",
+          "limitations": "摘要称既往证据有限且不一致，需进一步前瞻性研究；摘要未报告纳入研究的偏倚风险、异质性统计量及发表偏倚评估。",
+          "clinicalInterpretation": "结果提示PCOS女性中自杀意念/尝试及抑郁的关联OR更高，精神健康负担值得关注；但这是观察性研究汇总，不能推断PCOS导致上述结局，也不能据此形成筛查或预防指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "671ffbc077dc0753815dacf2206bd4845fe4bf1a79cbedbb1e54cc91d540e454"
+      },
+      {
+        "id": "pmid:43156422",
+        "pmid": "43156422",
+        "doi": "10.3389/fonc.2026.1972258",
+        "title": "Longitudinal changes in symptom clusters in ovarian cancer patients undergoing chemotherapy: a systematic review.",
+        "abstract": "UNLABELLED: Ovarian cancer patients undergoing chemotherapy experience multiple co-occurring symptoms that change over time, but how these symptom clusters evolve across treatment phases remains unclear. This systematic review synthesizes longitudinal evidence on changes in symptom cluster composition in this population. We searched eight databases from inception to April 10, 2026, for longitudinal studies assessing symptom clusters at two or more time points in adults receiving chemotherapy for ovarian cancer. Two reviewers independently screened studies, extracted data, and assessed methodological quality using the NHLBI Quality Assessment Tool for Observational Cohort and Cross-Sectional Studies. Nine studies (1,139 patients) met inclusion criteria; methodological quality was good in four studies and moderate in five. One study identified a potential high-symptom subgroup, with 8%-25% of patients experiencing persistent burden across time points. Specifically, this study reported that 74.9% of patients remained in their assigned symptom class from pre-chemotherapy through cycle four. Symptom cluster composition shifted with treatment: psychological symptoms dominated early, while gastrointestinal and neurotoxic symptoms emerged later. Lower educational attainment, unemployment, anxiety, and depression were associated with persistent high symptom burden, which was consistently associated with poorer quality of life. Clinicians should assess symptoms before chemotherapy, prioritize psychological support early, and monitor gastrointestinal and neurotoxic symptoms as treatment progresses. Patients with anxiety, depression, or low education need closer monitoring. Future research should adopt person-centered approaches with adequate power and transparent reporting of participation rates and attrition.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/prospero/, identifier CRD420261281625.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Fulan Wang",
+          "Hong Jiang",
+          "Juju Chen",
+          "Qian Wu",
+          "Siyu Wang",
+          "Yan Hu",
+          "Ying Liu"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "activityAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43156422/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "接受化疗的卵巢癌患者症状群的纵向变化：系统评价",
+          "researchQuestion": "综合纵向证据，了解接受化疗的卵巢癌患者症状群组成随治疗阶段如何演变。",
+          "studyDesign": "系统评价（纵向研究）",
+          "populationAndSample": "接受化疗的成人卵巢癌患者；纳入9项研究、1,139例患者；方法学质量4项良好、5项中等。",
+          "methods": "检索8个数据库，覆盖建库至2026年4月10日，纳入在2个或以上时间点评估症状群的纵向研究；两名评价者独立筛选研究、提取数据，并使用NHLBI观察性队列和横断面研究质量评估工具评价方法学质量。",
+          "keyResults": "一项研究识别出潜在高症状亚组，8%-25%的患者跨时间点持续承受症状负担；该研究报告74.9%的患者从化疗前至第4周期仍保持原症状分类。症状群组成随治疗变化：心理症状早期占主导，胃肠道和神经毒性症状后期出现。较低教育程度、失业、焦虑和抑郁与持续高症状负担相关，持续高症状负担与较差生活质量一致相关。",
+          "limitations": "纳入研究数量有限（9项）；摘要指出未来研究需采用以患者为中心的方法、足够效能，并透明报告参与率和失访；摘要未报告各研究偏倚风险细节及异质性量化。",
+          "clinicalInterpretation": "作者提出化疗前评估症状、早期优先心理支持、治疗进展中监测胃肠道和神经毒性症状，并对焦虑、抑郁或低教育程度患者加强监测。这些是作者基于纵向证据的建议，单篇系统评价不能替代临床指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "ec73e1926d2b4d1c37f0a5ae2878b20ac2b08c75fb7a2fe4d70d4b33e674151c"
+      },
+      {
+        "id": "pmid:43156739",
+        "pmid": "43156739",
+        "doi": "10.3389/fimmu.2026.1990466",
+        "title": "Meta-analysis of the efficacy and safety of neoadjuvant immunotherapy for locally advanced cervical cancer.",
+        "abstract": "BACKGROUND: Cisplatin-based chemoradiotherapy is standard for locally advanced cervical cancer (LACC), yet local recurrence and distant metastasis risks persist. Platinum-based neoadjuvant chemotherapy shows controversial survival benefits and low pathological complete response (pCR) rates. Immune checkpoint inhibitors offer new avenues, but neoadjuvant immunochemotherapy research in LACC remains limited. This study assessed its efficacy and safety to inform new strategies.\nMETHODS: Literature searches were conducted in electronic databases including PubMed, Web of Science, Embase, and Cochrane and were searched until December 30, 2025. This meta-analysis, conducted in accordance with the 2020 Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines, included studies on neoadjuvant immunotherapy for locally advanced cervical cancer. Imaging and pathological efficacy indicators, as well as data on adverse events, were extracted for analysis. The registration number in PROSPERO was CRD420261494075.\nRESULTS: A total of 7 clinical trials were included, involving 242 patients, of whom 216 underwent surgery. In terms of efficacy: the pooled ORR from 7 studies was 87% (95%CI:79%-94%), the pooled pCR rate from 5 studies was 39% (95%CI:23%-55%), the pooled OPR from 2 studies was 66% (95%CI:46%-86%), and the pooled DCR from 5 studies was 98% (95%CI:96%-100%). Regarding adverse reactions: the pooled rate of ≥Grade 3 treatment-related adverse events (TRAEs) from 4 studies was 37% (95%CI:30%-44%), the pooled rate of all-grade immune-related adverse events (iRAEs) from 4 studies was 31% (95%CI: 4%-58%), and the pooled rate of postoperative complications from 4 studies was 20% (95%CI:1%-38%). Exploratory subgroup analyses revealed a tentative efficacy signal for chemoimmunotherapy without bevacizumab in cohorts from China. Common treatment-related adverse events included leukopenia, lymphopenia, alopecia, neutropenia, and anemia.\nCONCLUSION: This exploratory meta-analysis identifies encouraging efficacy signals for neoadjuvant immunotherapy prior to surgery in LACC. Its safety profile is manageable but requires close attention. A tentative pCR signal was noted in stage IB3 and IIA2 disease, while stage-stratified analyses were constrained by limited data. Additional high-quality evidence will be required in the future.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO, identifier CRD420261494075.",
+        "journal": "Frontiers in immunology",
+        "authors": [
+          "Jia Liu",
+          "Minghua Zou",
+          "Ni Zhang",
+          "Qinke Li",
+          "Xiaohui Bao",
+          "Yonghong Chen"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "activityAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43156739/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "局部晚期宫颈癌新辅助免疫治疗疗效与安全性的荟萃分析",
+          "researchQuestion": "评估新辅助免疫治疗在局部晚期宫颈癌（LACC）中的疗效和安全性，以探索新的治疗策略。",
+          "studyDesign": "系统评价与荟萃分析（探索性）",
+          "populationAndSample": "局部晚期宫颈癌患者；纳入7项临床试验、242例患者，其中216例接受手术。",
+          "methods": "检索PubMed、Web of Science、Embase和Cochrane，截止2025年12月30日；按PRISMA 2020进行，PROSPERO注册号CRD420261494075；提取影像学和病理学疗效指标及不良事件数据进行合并，并开展探索性亚组分析。",
+          "keyResults": "7项研究的合并ORR为87%（95%CI 79%-94%）；5项研究的合并pCR率为39%（95%CI 23%-55%）；2项研究的合并OPR为66%（95%CI 46%-86%）；5项研究的合并DCR为98%（95%CI 96%-100%）。4项研究的≥3级治疗相关不良事件（TRAEs）合并率为37%（95%CI 30%-44%）；4项研究的全等级免疫相关不良事件（iRAEs）合并率为31%（95%CI 4%-58%）；4项研究的术后并发症合并率为20%（95%CI 1%-38%）。探索性亚组分析显示，中国队列中不含贝伐珠单抗的化疗免疫治疗有初步疗效信号；常见治疗相关不良事件包括白细胞减少、淋巴细胞减少、脱发、中性粒细胞减少和贫血。摘要还提到IB3期和IIA2期疾病有初步pCR信号，但分期分层分析受数据有限限制。",
+          "limitations": "为探索性荟萃分析；仅7项临床试验、242例患者，部分结局合并研究数少（如OPR仅2项）；分期分层分析受数据限制；作者认为需要更多高质量证据。",
+          "clinicalInterpretation": "结果提供新辅助免疫治疗在LACC术前治疗中的初步疗效信号，安全性需密切关注；但为探索性证据，不能据此形成治疗推荐或改变临床实践。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "3ef684fd28e54ddf54a534aa79666915fb468cf277d64234b365bd148fe7b3bc"
+      },
+      {
+        "id": "pmid:43159771",
+        "pmid": "43159771",
+        "doi": "10.1159/000552625",
+        "title": "The Role of Dietary Supplements in the Management of Endometriosis-Related Symptoms: Current Evidence Based on a Systematic Review of Randomized Controlled Trials.",
+        "abstract": "INTRODUCTION: Endometriosis is characterized by a persistent inflammatory process and is commonly shown to be associated with pelvic pain, dysmenorrhea, and a deterioration in overall quality of life. Due to limitations and side effects of current medical and surgical treatments, nutrition-based adjunctive strategies have gained attention. The purpose of this research was to critically examine the latest scientific evidence based on randomized controlled trials about dietary supplement treatment and the therapeutic management of endometriosis-related symptoms.\nMETHODS: The conduct of this systematic review adhered to PRISMA methodological principles, with prior registration of the protocol in PROSPERO (CRD42024624094). PubMed, Scopus, and Web of Science databases were comprehensively explored.\nRESULTS: Eleven randomized controlled trials involving 739 participants were included. The mean intervention duration was 12.3 ± 6.03 weeks. Eight trials evaluated vitamin supplementation, and three assessed herbal or bioactive compounds. Combined vitamin C and E supplementation consistently demonstrated reductions in pain-related outcomes across five trials. In contrast, findings regarding vitamin D were inconsistent, with only one of three studies reporting significant improvement compared to placebo. Among herbal interventions, two of three trials reported significant reductions in pain-related symptoms.\nCONCLUSION: Overall methodological quality ranged from good to fair. However, the available literature restricts conclusions due to limited sample sizes and methodological differences. Larger, well-designed trials with standardized protocols and biomarker-guided approaches are needed.",
+        "journal": "Gynecologic and obstetric investigation",
+        "authors": [
+          "Nagihan Kırcalı-Haznedar",
+          "Tuba Nur Yıldız-Kopuz"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "activityAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159771/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "膳食补充剂在子宫内膜异位症相关症状管理中的作用：基于随机对照试验系统评价的当前证据",
+          "researchQuestion": "基于随机对照试验，批判性评估膳食补充剂治疗子宫内膜异位症相关症状的最新科学证据。",
+          "studyDesign": "随机对照试验的系统评价",
+          "populationAndSample": "纳入11项随机对照试验、739名参与者；平均干预时长12.3±6.03周；8项试验评估维生素补充，3项评估草药或生物活性化合物。",
+          "methods": "按PRISMA原则进行，PROSPERO注册号CRD42024624094；检索PubMed、Scopus和Web of Science数据库。",
+          "keyResults": "联合补充维生素C和E在5项试验中一致显示疼痛相关结局降低；维生素D研究结果不一致，3项研究中仅1项报告相较安慰剂有显著改善；草药干预中，3项试验有2项报告疼痛相关症状显著减轻。",
+          "limitations": "总体方法学质量为良至中等；样本量有限和方法学差异限制结论；作者提出需更大样本、设计良好、方案标准化和生物标志物导向的试验。",
+          "clinicalInterpretation": "现有随机对照试验证据提示联合维生素C和E在5项试验中一致降低疼痛相关结局，但维生素D及草药/生物活性化合物结果不一致；因样本量和方法学限制，不能据此推荐常规使用膳食补充剂，需进一步高质量试验。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "12b36f4b86e5e6cd1b5ab228c343c55ebcf44c961eedb3d5d8c3ec31509b1c35"
+      },
+      {
+        "id": "pmid:43153455",
+        "pmid": "43153455",
+        "doi": "10.1371/journal.pone.0364299",
+        "title": "Cervical cancer screening uptake and associated factors among female sex workers in low- and middle-income countries: A systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Cervical cancer screening remains a major public health challenge, particularly in low- and middle-income countries. Female sex workers are at increased risk of cervical cancer because of greater exposure to human papillomavirus and other sexual and structural vulnerabilities. However, pooled evidence on cervical cancer screening uptake among female sex workers in low- and middle-income countries remains limited. Therefore, this systematic review and meta-analysis aimed to estimate the pooled prevalence of cervical cancer screening uptake and identify associated factors among female sex workers in low- and middle-income countries.\nMETHODS: A protocol was registered on PROSPERO. Comprehensive searches were conducted in MEDLINE (via PubMed), Scopus, Web of Science, CINAHL, PsycINFO, and other sources, including theses, dissertations, and manual citation searches. Four reviewers independently screened studies, and the risk of bias was assessed using the Joanna Briggs Institute checklist. Data were extracted and pooled using a random-effects meta-analysis. Subgroup analyses, sensitivity analyses, and meta-regression were conducted to explore heterogeneity. Publication bias was assessed with funnel plots and Egger's test.\nRESULTS: In this review, 14 datasets with 5,424 female sex workers were included. The pooled prevalence of cervical cancer screening uptake among the female sex workers in low- and middle-income countries was 25.0% (95% CI [18.0-32.0%]) with substantial heterogeneity (I2 = 84.94%, p < 0.001). Geographic variation in screening uptake was observed, with the highest prevalence in Western Africa (39.0%; 95% CI: 33.0-45.0) and the lowest in Asia (11.0%; 95% CI: 5.0-17.0). The findings showed that knowledge about screening (AOR = 5.43; 95% CI: 1.25-23.62), receiving health care providers' recommendations (AOR = 4.26; 95% CI: 2.02-8.99), and frequent health facility visits (AOR = 5.05; 95% CI: 3.00-8.48) were significantly associated with cervical cancer screening uptake.\nCONCLUSIONS: One in four female sex workers in low- and middle-income countries had undergone cervical cancer screening, highlighting the low level of screening uptake in this population. Knowledge, provider recommendation, and frequency of health facility visits were significantly associated with cervical cancer screening uptake. These findings imply that targeted behavioral interventions, provider involvement, and improved structural access to screening services are urgently needed.",
+        "journal": "PloS one",
+        "authors": [
+          "Abdurezak Kemal",
+          "Afework Tadele",
+          "Firanbon Teshome",
+          "Kalkidan Hassen",
+          "Morankar Sudhakar",
+          "Tadesse Nigussie",
+          "Zewdie Birhanu"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "activityAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43153455/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 7.5,
+          "total": 97.5,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "低收入和中等收入国家女性性工作者宫颈癌筛查接受率及相关因素：系统评价与荟萃分析",
+          "researchQuestion": "估计低收入和中等收入国家女性性工作者宫颈癌筛查接受率的合并患病率，并识别相关因素。",
+          "studyDesign": "系统评价与荟萃分析",
+          "populationAndSample": "低收入和中等收入国家的女性性工作者；纳入14个数据集、5,424名女性性工作者。",
+          "methods": "PROSPERO注册；检索MEDLINE（经PubMed）、Scopus、Web of Science、CINAHL、PsycINFO及其他来源，包括学位论文和手工引文检索；4名评价者独立筛选研究，使用Joanna Briggs Institute清单评估偏倚风险；采用随机效应模型合并数据，并进行亚组分析、敏感性分析、meta回归及漏斗图和Egger检验评估发表偏倚。",
+          "keyResults": "女性性工作者宫颈癌筛查接受率的合并患病率为25.0%（95%CI 18.0%-32.0%），异质性高（I2=84.94%，p<0.001）。地域差异明显：西非最高为39.0%（95%CI 33.0%-45.0%），亚洲最低为11.0%（95%CI 5.0%-17.0%）。筛查知识（AOR=5.43；95%CI 1.25-23.62）、获得卫生保健提供者推荐（AOR=4.26；95%CI 2.02-8.99）和频繁就诊卫生机构（AOR=5.05；95%CI 3.00-8.48）与筛查接受率显著相关。",
+          "limitations": "异质性高（I2=84.94%）；关联性结果不能推断因果；摘要未报告各原始研究偏倚风险细节及混杂控制细节。",
+          "clinicalInterpretation": "该人群宫颈癌筛查接受率约为四分之一，筛查知识、提供者推荐和频繁就诊与接受率相关；提示知识教育、提供者参与和结构可及性是值得研究的方向，但单篇系统评价不能作为筛查指南或实施指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "08041aecdd2e3f7dd81fa3028b61198cd0eaae891041e2ba385eb6b663174686"
+      }
+    ]
+  }
+}
