@@ -1,0 +1,280 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-12T07:36:37.700Z",
+    "dataAsOf": "2026-12-12T07:36:37.700Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及2015-2025年女性性工作者中人乳头瘤病毒当代全球患病率及基因型分布：一项更新的系统综述与荟萃分析、从胎盘功能障碍到早产儿多器官损伤：整合神经、肺和视网膜结局的临床、微生物学、生化及影像学生物标志物：系统综述与荟萃分析、一项生活方式干预随机对照试验对主要为波多黎各裔、超重或肥胖女性产后体力活动的影响：Proyecto Mamá。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43167751",
+        "pmid": "43167751",
+        "doi": "10.1186/s12905-026-04920-2",
+        "title": "Contemporary global prevalence and genotype distribution of human papillomavirus among female sex workers, 2015-2025: an updated systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Female sex workers experience disproportionate exposure to human papillomavirus (HPV), but estimates of HPV prevalence and genotype distribution vary according to geography, specimen type, diagnostic method, and genotype coverage. This updated systematic review and meta-analysis synthesized contemporary evidence published between February 2015 and December 2025.\nMETHODS: PubMed/MEDLINE, Scopus, and Web of Science were systematically searched without language restrictions. Two reviewers independently screened records, extracted data, and critically appraised included studies using the JBI checklist for prevalence studies. One independent estimate was retained per study population for the primary analysis to avoid double-counting. Overall and type-specific HPV prevalence estimates were synthesized using random-effects generalized linear mixed models with logit transformation. Heterogeneity, prediction intervals, subgroup patterns, and sensitivity analyses were examined. The review was not prospectively registered.\nRESULTS: Thirty-six independent study/population estimates from 23 countries included 12,193 female sex workers, of whom 5,586 were HPV positive. The pooled HPV prevalence was 39.0% (95% confidence interval, 30.0%-48.9%), with very high heterogeneity (I²=97.6%) and a wide prediction interval (5.0%-88.6%). Prevalence varied across World Bank geographic regions, country income groups, diagnostic methods, and specimen types. Among genotypes assessed in at least 10 studies, HPV-52 had the highest pooled prevalence, followed by HPV-53 and HPV-16; HPV-58, HPV-35, and HPV-66 each had a pooled prevalence of 5.8%. Sensitivity analyses did not materially change the overall interpretation.\nCONCLUSIONS: The available contemporary evidence indicates a substantial overall burden of HPV among female sex workers, although prevalence varies markedly across populations and settings. The broad genotype distribution includes both vaccine-targeted and non-vaccine types and underscores the relevance of vaccination, cervical cancer screening, and integrated STI/HIV prevention services for this population.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Afsane Vaezi",
+          "Bahar Mohamadi",
+          "Fariba Dorostkar",
+          "Javad Allahverdy",
+          "Mahdieh Abbasi",
+          "Mohammad Farahmand",
+          "Niloufar Rashidi"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-09-22T00:00:00.000Z",
+        "activityAt": "2026-12-11T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167751/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "2015-2025年女性性工作者中人乳头瘤病毒当代全球患病率及基因型分布：一项更新的系统综述与荟萃分析",
+          "researchQuestion": "在2015年2月至2025年12月发表的当代证据中，女性性工作者HPV总体及型别特异性患病率和基因型分布如何，并是否随地理区域、国家收入组、标本类型、诊断方法和基因型覆盖范围变化？",
+          "studyDesign": "更新的系统综述与荟萃分析；摘要报告该综述未前瞻性注册。",
+          "populationAndSample": "来自23个国家的36项独立研究/人群估计，共12,193名女性性工作者，其中5,586人HPV阳性。",
+          "methods": "系统检索PubMed/MEDLINE、Scopus和Web of Science，无语言限制；两名评价者独立筛选记录、提取数据，并使用JBI患病率研究清单对纳入研究进行质量评价；每个研究人群保留一个独立估计以避免重复计数；采用随机效应广义线性混合模型（logit转换）合并总体及型别特异性HPV患病率；检查异质性、预测区间、亚组模式和敏感性分析。",
+          "keyResults": "合并HPV患病率为39.0%（95%CI 30.0%-48.9%），异质性很高（I²=97.6%），预测区间宽（5.0%-88.6%）。患病率随世界银行地理区域、国家收入组、诊断方法和标本类型变化。在至少10项研究中评估的基因型中，HPV-52合并患病率最高，其次为HPV-53和HPV-16；HPV-58、HPV-35和HPV-66的合并患病率均为5.8%。敏感性分析未实质性改变总体解释。",
+          "limitations": "摘要报告该综述未前瞻性注册；异质性很高（I²=97.6%），预测区间宽（5.0%-88.6%）。其他局限性摘要未报告。",
+          "clinicalInterpretation": "当代证据提示女性性工作者HPV总体负担较高，但不同人群和环境中的患病率差异显著；基因型分布广泛，包括疫苗靶向型和非疫苗型。摘要强调疫苗接种、宫颈癌筛查及整合的STI/HIV预防服务对该人群的相关性；不能据此改写为指南、共识或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "234ee8fc6c8817ed3b30a96dfadb00f24f82b16565f54af4d67030af5ca338dd"
+      },
+      {
+        "id": "pmid:43170632",
+        "pmid": "43170632",
+        "doi": "10.7417/ct.2027.1546",
+        "title": "From placental dysfunction to multiorgan injury in preterm infants: integrating clinical, microbiological, biochemical, and imaging biomarkers of neurologic, pulmonary, and retinal outcomes: a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Preterm birth is a leading cause of neonatal morbidity, and its neurological, pulmonary, and retinal sequelae are increasingly attributed to placental dysfunction and antenatal infection/inflammation rather than isolated, organ-specific events. This systematic review synthesized primary-study evidence on clinical, microbiological, placental, and biochemical biomarkers associated with neurological (intraventricular hemorrhage, IVH), pulmonary (bronchopulmonary dysplasia, BPD), and retinal (retinopathy of prematurity, ROP) outcomes in preterm infants, to determine whether shared biomarkers reflect a multiorgan vulnerability phenotype.\nMETHODS: Primary cohort and case-control studies addressing maternal/fetal vascular malperfusion, chorioamnionitis/funisitis, fetal growth restriction with abnormal Doppler findings, fetal inflammatory response biomarkers, and angiogenic biomarkers were identified via systematic search, screened against PECOS criteria, and reported per PRISMA 2020 (PROSPERO CRD420261476781). Existing systematic reviews and meta-analyses on the same exposures were excluded from the evidence base and used only for background comparison. Random-effects meta-analysis was performed where ≥2 comparable studies were available. The complete (reconstructed) search strategies for all databases are reported in Supplementary Appendix S2.\nRESULTS: Twelve primary cohort studies were eligible (n = 8,329 infants). Chorioamnionitis was independently associated with severe IVH in the largest cohort (adjusted OR 1.62, 95% CI 1.17-2.24, n=3,094) but not with BPD after gestational-age adjustment in another large cohort (OR 1.18, 95% CI 0.66-2.11, n=1,687). Abnormal umbilical artery Doppler was associated with a composite adverse outcome among 1,116 growth-restricted fetuses (11.5% vs. 1.3%, P<0.001). A random-effects meta-analysis of four comparable chorioamnionitis-BPD cohorts showed no statistically significant association (pooled OR 1.39, 95% CI 0.82-2.35; I²=64.7%). Full texts were available for 7 of the 12 studies; sensitivity analyses excluding the study assessed from its abstract only (OR 1.58, 95% CI 0.71-3.51) or the study contributing a model-predicted exposure (OR 1.18, 95% CI 0.74-1.88) gave similarly non-significant results.\nCONCLUSIONS: Primary-study evidence supports an association between antenatal placental dysfunction/inflammation and organ-specific injury in preterm infants, but with greater heterogeneity and some null or reversed findings, particularly for chorioamnionitis and BPD/ROP than the existing pooled meta-analytic literature suggests. These discrepancies appear largely attributable to gestational-age confounding and to clinical versus histologic definitions of chorioamnionitis.",
+        "journal": "La Clinica terapeutica",
+        "authors": [
+          "Abdelhalim Mohamed Nagy",
+          "Abdellatif Salah Eldin Elolimy",
+          "Ahmed Abdalla Mohamed Ahmed",
+          "Alshimaa Mahmoud Khidewy Mohamed",
+          "Ayman Gamil Morzk",
+          "Latifa Gueddah",
+          "Maysam Alsalihi",
+          "Mohammad Abdulaziz Alhasoon",
+          "Mohammed Abbas",
+          "Mostafa Ebead Alsayed Alfeky",
+          "Radwa Mohamed Nouby",
+          "Sara Mohamed Abdelmoteleb",
+          "Sherif A Mohamed",
+          "Sherouk ElSheiwi",
+          "Zainab Shehata Sayd"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2027-01-01T00:00:00.000Z",
+        "activityAt": "2026-12-11T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43170632/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "从胎盘功能障碍到早产儿多器官损伤：整合神经、肺和视网膜结局的临床、微生物学、生化及影像学生物标志物：系统综述与荟萃分析",
+          "researchQuestion": "在早产儿中，与神经（IVH）、肺（BPD）和视网膜（ROP）结局相关的临床、微生物学、胎盘和生化生物标志物有哪些；共享生物标志物是否反映多器官易损表型？",
+          "studyDesign": "系统综述与荟萃分析；检索并筛选队列和病例对照研究，按PECOS标准，PRISMA 2020报告，PROSPERO CRD420261476781；排除同一暴露的现有系统综述和荟萃分析，仅用于背景比较。",
+          "populationAndSample": "12项符合条件的原创队列研究，n=8,329名婴儿；具体人群特征摘要未报告。",
+          "methods": "系统检索涉及母/胎血管灌注不良、绒毛膜羊膜炎/脐带炎、伴多普勒异常的胎儿生长受限、胎儿炎症反应生物标志物和血管生成生物标志物的原创队列和病例对照研究；在≥2项可比研究时进行随机效应荟萃分析；所有数据库的完整（重建）检索策略报告于补充附录S2。",
+          "keyResults": "绒毛膜羊膜炎在最大队列中与严重IVH独立相关（校正OR 1.62，95%CI 1.17-2.24，n=3,094），但在另一大型队列中经胎龄校正后与BPD无关（OR 1.18，95%CI 0.66-2.11，n=1,687）。异常脐动脉多普勒与1,116名生长受限胎儿的复合不良结局相关（11.5% vs. 1.3%，P<0.001）。四项可比绒毛膜羊膜炎-BPD队列的随机效应荟萃分析显示无统计学显著关联（合并OR 1.39，95%CI 0.82-2.35；I²=64.7%）。12项研究中7项可获取全文；排除仅从摘要评估的研究（OR 1.58，95%CI 0.71-3.51）或贡献模型预测暴露的研究（OR 1.18，95%CI 0.74-1.88）的敏感性分析结果同样无统计学显著性。",
+          "limitations": "摘要报告仅7/12项研究可获取全文，部分研究仅基于摘要或使用模型预测暴露；存在异质性和部分无效或反向结果，尤其在绒毛膜羊膜炎与BPD/ROP方面；差异可能主要归因于胎龄混杂和绒毛膜羊膜炎的临床与组织学定义差异。其他局限性摘要未报告。",
+          "clinicalInterpretation": "原创研究证据支持产前胎盘功能障碍/炎症与早产儿器官特异性损伤之间存在关联，但异质性较大，部分结果无效或反向，尤其绒毛膜羊膜炎与BPD/ROP的关联弱于现有汇总荟萃分析文献所示。解读需考虑胎龄混杂及绒毛膜羊膜炎定义差异；不能据此形成指南、共识或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "1f8dfd2e25d0feaf2fde18e8d19acf4ca04f33b981142588d404d2628a1eff7c"
+      },
+      {
+        "id": "pmid:43145345",
+        "pmid": "43145345",
+        "doi": "10.1186/s12889-026-29436-0",
+        "title": "The impact of a randomized controlled trial of a lifestyle intervention on postpartum physical activity among predominantly Puerto Rican women with overweight and obesity: Proyecto Mamá.",
+        "abstract": "BACKGROUND: Engaging in physical activity during pregnancy decreases the risk of gestational diabetes and excessive weight gain, thereby reducing postpartum risk of type 2 diabetes and postpartum weight retention. Such long-term adverse health outcomes disproportionately affect Hispanic women and women with overweight or obesity. However, few interventions have been tailored for these at-risk groups. Therefore, we assessed the impact of a culturally modified, motivationally targeted, individually-tailored intervention on postpartum PA and PA self-efficacy among predominantly Puerto Rican women with overweight and obesity.\nMETHODS: Proyecto Mamá was a randomized controlled trial among predominantly Puerto Rican women with overweight or obese pre-pregnancy BMI in Western Massachusetts (data collected 2014-2020, analyzed 2021-2022, n = 123). Women were randomized at < 20 weeks gestation to a Lifestyle Intervention (LI, n = 57) focusing on healthy exercise and diet or to a comparison Health and Wellness Intervention (HW, n = 66). Active intervention occurred from early pregnancy through 6 months postpartum with follow-up continuing to one year postpartum. PA and self-efficacy were secondary outcomes of the trial and were assessed via the Pregnancy PA Questionnaire (PPAQ) and the Self-Efficacy for PA Questionnaire, respectively at baseline, and at 6-weeks, 6-months, and 12-months postpartum. An intent-to-treat analysis was conducted using generalized linear mixed effects models.\nRESULTS: In intent-to-treat analyses, women in the LI arm performed significantly more sports/exercise (3.4 MET-hrs/wk, 95% CI: 0.3, 6.4), household/caregiving (31.3 MET-hrs/wk, 95% CI: 4.0, 58.6), and light intensity PA (22.7 MET-hrs/wk, 95% CI: 0.3, 45.1) from early pregnancy through one year postpartum, compared to women in the HW arm. Women in the LI were 2.2 times more likely to meet American College of Obstetricians and Gynecologists (ACOG) PA guidelines from early pregnancy through one year postpartum, compared to women in the HW (OR = 2.2, 95% CI: 1.3, 3.6). There were no differences in occupational, transportation, sedentary, moderate, vigorous, and combined moderate-vigorous PA or PA self-efficacy over time between intervention groups.\nCONCLUSIONS: In this randomized trial among pregnant predominantly Puerto Rican women with overweight or obese pre-pregnancy BMI, we found that a culturally modified, individually tailored intervention had a beneficial impact on several PA domains from early pregnancy through one year postpartum.\nTRIAL REGISTRATION: This study is registered at www.\nCLINICALTRIALS: gov NCT01868230; registration date: 5/29/2013.",
+        "journal": "BMC public health",
+        "authors": [
+          "Barry Braun",
+          "Bess H Marcus",
+          "JoAnn E Manson",
+          "Kathryn A Wagner",
+          "Lisa Chasan-Taber",
+          "Milagros C Rosal",
+          "Penelope Pekow",
+          "Susan Park Marcotte"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-09-16T00:00:00.000Z",
+        "activityAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43145345/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 5,
+          "total": 93.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "一项生活方式干预随机对照试验对主要为波多黎各裔、超重或肥胖女性产后体力活动的影响：Proyecto Mamá",
+          "researchQuestion": "在主要为波多黎各裔、孕前BMI超重或肥胖的女性中，文化调适、动机靶向、个体化量身定制的生活方式干预对产后体力活动（PA）及PA自我效能有何影响？",
+          "studyDesign": "随机对照试验；意向性治疗分析。",
+          "populationAndSample": "美国马萨诸塞州西部主要为波多黎各裔、孕前BMI超重或肥胖的孕妇；数据收集2014-2020，分析2021-2022，n=123；妊娠<20周随机分组：生活方式干预（LI）n=57，健康与保健比较干预（HW）n=66。",
+          "methods": "主动干预从妊娠早期至产后6个月，随访至产后1年；PA和自我效能为次要结局，分别用妊娠期PA问卷（PPAQ）和自我效能（PA）问卷评估，在基线、产后6周、6个月和12个月评估；意向性治疗分析使用广义线性混合效应模型。试验注册NCT01868230，注册日期2013-05-29。",
+          "keyResults": "在意向性治疗分析中，与HW组相比，LI组从妊娠早期至产后1年显著更多进行运动/锻炼（3.4 MET-hrs/wk，95%CI 0.3-6.4）、家务/照护（31.3 MET-hrs/wk，95%CI 4.0-58.6）和轻强度PA（22.7 MET-hrs/wk，95%CI 0.3-45.1）。LI组达到ACOG PA指南的可能性是HW组的2.2倍（OR=2.2，95%CI 1.3-3.6）。两组在职业、交通、久坐、中等、剧烈及合并中等-剧烈PA或PA自我效能随时间变化方面无差异。",
+          "limitations": "摘要未报告。",
+          "clinicalInterpretation": "在这项随机试验中，文化调适、个体化量身定制的干预对主要为波多黎各裔、孕前超重或肥胖孕妇从妊娠早期至产后1年的若干PA领域有有益影响；但这是单篇试验结果，不能据此推广为指南、共识或临床指令。摘要未报告对临床硬结局的影响。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "557708539f44a6a328a18292cc60e2d87dfcc19f3819925777d414dbd2b265b6"
+      },
+      {
+        "id": "pmid:43155014",
+        "pmid": "43155014",
+        "doi": "10.29271/jcpsp.2026.12.1590",
+        "title": "Clinical Efficacy of Local<em> versus</em> Intramuscular Injection of Methotrexate in the Treatment of Caesarean Scar Pregnancy: A Meta-Analysis.",
+        "abstract": "This meta-analysis compared the clinical efficacy of local methotrexate (MTX) injection with systemic intramuscular MTX administration in treating caesarean scar pregnancy. The control group received intramuscular MTX injection combined with hysteroscopic electroresection, whereas the experimental group received ultrasound-guided local MTX injection combined with hysteroscopic electroresection. Differences between the two groups were compared in terms of serum β-hCG normalisation time, blood loss volume, hospital stay duration, complication rate, success rate, operation time, and resumption of menstruation. Local injection of MTX under ultrasound guidance had several advantages, including reduced bleeding, shorter hospitalisation duration, rapid decline in serum β-hCG levels, prompt restoration of menstruation, high therapeutic success rate, and minimal complications, making it a favourable and clinically valuable approach worthy of broader application. Key Words: Caesarean scar pregnancy, Local injection of methotrexate, Systemic intramuscular injection of methotrexate, Ultrasound-guided, Hysteroscopy.",
+        "journal": "Journal of the College of Physicians and Surgeons--Pakistan : JCPSP",
+        "authors": [
+          "Huihui Sun",
+          "Jingjie Song",
+          "Peipei Zhou",
+          "Yunxia Ke"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "activityAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155014/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "minimally-invasive-surgery"
+        ],
+        "assignedTopicId": "minimally-invasive-surgery",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 7.5,
+          "recency": 7.5,
+          "total": 90,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "局部与肌内注射甲氨蝶呤治疗剖宫产瘢痕妊娠的临床疗效：一项荟萃分析",
+          "researchQuestion": "局部注射甲氨蝶呤与全身肌内注射甲氨蝶呤治疗剖宫产瘢痕妊娠的临床疗效如何比较？",
+          "studyDesign": "荟萃分析。",
+          "populationAndSample": "摘要未报告纳入研究数量、样本量或人群特征。",
+          "methods": "对照组接受肌内MTX注射联合宫腔镜电切术，实验组接受超声引导下局部MTX注射联合宫腔镜电切术；比较血清β-hCG正常化时间、出血量、住院时间、并发症率、成功率、手术时间和月经恢复情况。摘要未报告检索策略、纳入标准、偏倚评价或合并模型。",
+          "keyResults": "摘要报告超声引导下局部注射MTX具有减少出血、缩短住院时间、血清β-hCG水平下降更快、月经恢复更早、治疗成功率高和并发症少等优势；具体数值、置信区间和异质性未报告。",
+          "limitations": "摘要未报告局限性；摘要未报告纳入研究数量、样本量、异质性、偏倚风险或证据质量。",
+          "clinicalInterpretation": "摘要作者认为局部MTX注射联合宫腔镜电切术是值得更广泛应用的有价值方法；但这是单篇荟萃分析结论，不能改写为指南、共识或临床指令，且摘要未提供可量化的疗效估计。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "280b4cab2ac1d13675bbc48807f1e6933db172c2d729e81c458eee77b7d02bb0"
+      },
+      {
+        "id": "pmid:43161826",
+        "pmid": "43161826",
+        "doi": "10.1186/s12905-026-04894-1",
+        "title": "Effect of a preoperative single dose of intravenous dexamethasone on 24-hour postoperative nausea and vomiting in women undergoing laparoscopic gynecologic surgery: a randomized controlled trial.",
+        "abstract": "BACKGROUND: Postoperative nausea and vomiting (PONV) are frequent and distressing complications following laparoscopic gynecologic surgery, affecting up to 70-80% of high-risk women. Dexamethasone is a low-cost, well-tolerated corticosteroid with established antiemetic effects; however, data specific to gynecologic laparoscopy remain limited. This study evaluated the effect of preoperative intravenous dexamethasone on 24-h PONV and explored patient related factors associated with its occurrence.\nMETHODS: In this single-blind randomized controlled trial, 120 women undergoing elective laparoscopic gynecologic surgery were randomized 1:1 to receive intravenous dexamethasone (5 mg) or placebo at anesthesia induction. The primary outcome was PONV within 24 h. Sensitivity analysis accounted for the baseline imbalance in previous PONV, and exploratory associations with PONV were assessed using multivariable logistic regression.\nRESULTS: PONV occurred in 26/60 (43.3%) patients receiving dexamethasone and 45/60 (75.0%) controls (RR 0.58, 95% CI 0.42-0.80). After adjustment for previous PONV, the treatment effect was attenuated (adjusted RR 0.66, 95% CI 0.42-1.04). No significant between-group differences were observed in exploratory secondary recovery outcomes. In multivariable analysis, higher BMI was associated with increased odds of PONV (adjusted OR 1.11 per kg/m², 95% CI 1.02-1.21).\nCONCLUSIONS: A single preoperative 5-mg dose of intravenous dexamethasone was associated with a lower incidence of 24-h PONV following laparoscopic gynecologic surgery. However, the substantial baseline imbalance in history of PONV between treatment groups and the reduced effect estimate after statistical adjustment warrant cautious interpretation. Future adequately powered, prospectively registered, double-blind multicenter trials are needed to confirm the magnitude and generalizability of this effect.\nTRIAL REGISTRATION: The trial was retrospectively registered at ClinicalTrials.gov (NCT07421817) on 12 February 2026.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Fizza Fatima",
+          "Ghazia Shahid",
+          "Muhammad Umer Asghar",
+          "Noor Ul Ain",
+          "Sara Ejaz Abbassi",
+          "Sara Malik",
+          "Sobia Nawaz",
+          "Zabunisa Khokhar"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-09-21T00:00:00.000Z",
+        "activityAt": "2026-12-10T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161826/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "minimally-invasive-surgery"
+        ],
+        "assignedTopicId": "minimally-invasive-surgery",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 7.5,
+          "recency": 7.5,
+          "total": 88.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "术前单次静脉注射地塞米松对接受腹腔镜妇科手术女性术后24小时恶心呕吐的影响：一项随机对照试验",
+          "researchQuestion": "术前单次静脉注射地塞米松是否能降低腹腔镜妇科手术后24小时恶心呕吐（PONV）发生率，并探索与PONV发生相关的患者因素？",
+          "studyDesign": "单盲随机对照试验；敏感性分析校正基线既往PONV不平衡；探索性关联用多因素logistic回归。试验回顾性注册于ClinicalTrials.gov（NCT07421817），注册日期2026年2月12日。",
+          "populationAndSample": "120名接受择期腹腔镜妇科手术的女性，1:1随机接受静脉地塞米松5 mg（n=60）或安慰剂（n=60）；具体年龄等特征摘要未报告。",
+          "methods": "麻醉诱导时给予静脉地塞米松5 mg或安慰剂；主要结局为24小时内PONV；敏感性分析校正既往PONV基线不平衡；探索性关联用多因素logistic回归评估。摘要未报告盲法实施细节和样本量计算。",
+          "keyResults": "地塞米松组26/60（43.3%）发生PONV，对照组45/60（75.0%）（RR 0.58，95%CI 0.42-0.80）。校正既往PONV后，治疗效果减弱（校正RR 0.66，95%CI 0.42-1.04）。探索性次要恢复结局两组间无显著差异。多因素分析中，较高BMI与PONV odds增加相关（每kg/m²校正OR 1.11，95%CI 1.02-1.21）。",
+          "limitations": "摘要报告两组既往PONV病史存在明显基线不平衡，统计校正后效应估计减弱；试验为单盲、回顾性注册；需要足够把握度、前瞻性注册的双盲多中心试验确认效应幅度和可推广性。其他局限性摘要未报告。",
+          "clinicalInterpretation": "术前单次5 mg静脉地塞米松与腹腔镜妇科手术后24小时PONV发生率较低相关，但由于基线不平衡和校正后效应估计减弱，应谨慎解读；不能据此形成指南、共识或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "a8315a3e6eaa83ee389ba913c86d5ed65c96709b371ff27aa7ce518ab8202fbe"
+      }
+    ]
+  }
+}
