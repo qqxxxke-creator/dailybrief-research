@@ -1,0 +1,268 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-12T23:58:11.435Z",
+    "dataAsOf": "2026-12-12T23:58:11.435Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及深部浸润型子宫内膜异位症中经逆行吲哚菁绿注射后近红外荧光成像腹腔镜输尿管可视化：LAVIC试验、妊娠期糖尿病的心脏代谢表型及其与胎儿生长和妊娠结局的关联：一项双队列研究、穴位磁疗对痰湿型多囊卵巢综合征患者辅助生殖结局的影响：一项随机对照试验。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43165059",
+        "pmid": "43165059",
+        "doi": "10.1007/s00404-026-08559-0",
+        "title": "Laparoscopic visualisation of the ureters using near-infrared fluorescence imaging after retrograde indocyanine green injection in deep infiltrating endometriosis: the LAVIC trial.",
+        "abstract": "OBJECTIVE: To evaluate the feasibility and safety of intraureteral indocyanine green fluorescence for real-time ureter visualisation during laparoscopic surgery for deep infiltrating endometriosis.\nMATERIALS AND METHODS: In this prospective, single-arm feasibility study, premenopausal women undergoing minimally invasive surgery for suspected deep infiltrating endometriosis received bilateral retrograde intraureteral indocyanine green following laparoscopic confirmation of the disease. Near-infrared fluorescence imaging was used for real-time ureteral visualisation. The primary outcome was the rate of successful ureteral visualisation. Secondary outcomes included fluorescence characteristics, the extent of ureterolysis, and procedure-related adverse events. Data were analysed primarily using descriptive statistics, with exploratory analyses performed where appropriate.\nRESULTS: Fifty-one patients with a mean age of 36 years were included. The mean duration of surgery was 217.3 ± 81.1 min. The mean duration of cystoscopy was 7.0 ± 5.0 min, and for intraureteral ICG injection 4.3 ± 3.3 min. Bilateral ureteral fluorescence was achieved in 50 of 51 patients (98%). Visualisation was immediate in all cases and persisted throughout surgery. Ureterolysis was required in 45% of patients. No ureteral injuries or ICG-related complications occurred.\nCONCLUSION: Intraureteral ICG fluorescence appears feasible for real-time ureteral visualisation during complex surgery for deep infiltrating endometriosis. No adverse events attributable to intraureteral ICG administration were observed; however, its clinical utility requires further evaluation in comparative studies.\nTRIAL REGISTRATION: The trial protocol is registered at clinicaltrials.gov, NCT05206279.",
+        "journal": "Archives of gynecology and obstetrics",
+        "authors": [
+          "Anna-Sophie Villiger",
+          "Bettina Schlatter",
+          "Cloé Vaineau",
+          "Franziska Siegenthaler",
+          "Marietta Gulz",
+          "Michael D Mueller",
+          "Sara Imboden"
+        ],
+        "publicationTypes": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-21T00:00:00.000Z",
+        "activityAt": "2026-12-10T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165059/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 21.25,
+          "clinicalActionability": 7.5,
+          "recency": 7.5,
+          "total": 86.25,
+          "evidenceRank": 0.85
+        },
+        "summaryZh": {
+          "titleZh": "深部浸润型子宫内膜异位症中经逆行吲哚菁绿注射后近红外荧光成像腹腔镜输尿管可视化：LAVIC试验",
+          "researchQuestion": "在深部浸润型子宫内膜异位症腹腔镜手术中，经输尿管逆行注射吲哚菁绿进行近红外荧光实时输尿管可视化是否可行且安全？",
+          "studyDesign": "前瞻性、单臂可行性研究（临床试验，注册号NCT05206279）。",
+          "populationAndSample": "51例因疑似深部浸润型子宫内膜异位症接受微创手术的绝经前女性；平均年龄36岁。",
+          "methods": "在腹腔镜确认深部浸润型子宫内膜异位症后，行双侧输尿管逆行吲哚菁绿注射，并使用近红外荧光成像实时显示输尿管。主要结局为输尿管可视化成功率；次要结局包括荧光特征、输尿管松解范围及操作相关不良事件。数据分析主要采用描述性统计，并在适当情况下进行探索性分析。",
+          "keyResults": "手术平均时长217.3±81.1分钟；膀胱镜检查平均时长7.0±5.0分钟；输尿管内吲哚菁绿注射平均时长4.3±3.3分钟。51例中50例（98%）实现双侧输尿管荧光。所有病例均即刻显影，并持续至整个手术过程。45%的患者需要输尿管松解。未发生输尿管损伤或吲哚菁绿相关并发症。",
+          "limitations": "单臂可行性研究，无对照；摘要指出其临床效用仍需在比较性研究中进一步评估；其他局限性摘要未报告。",
+          "clinicalInterpretation": "该单臂试验提示，在深部浸润型子宫内膜异位症复杂手术中，输尿管内吲哚菁绿荧光用于实时输尿管可视化具有可行性，且未观察到归因于输尿管内吲哚菁绿给药的不良事件；但其临床效用尚未由比较研究证实，不能据此形成临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "5913e887c0e1f0f778cad2a9a58027d5bc85d598fc9eff8577b48ab240c391a3"
+      },
+      {
+        "id": "pmid:43161838",
+        "pmid": "43161838",
+        "doi": "10.1186/s12933-026-03433-4",
+        "title": "Cardiometabolic phenotypes of gestational diabetes and associations with fetal growth and pregnancy outcomes: a two-cohort study.",
+        "abstract": "BACKGROUND: Gestational diabetes mellitus (GDM) is characterized by substantial cardiometabolic heterogeneity that may not be fully captured by oral glucose tolerance test (OGTT) thresholds alone. We aimed to identify reproducible GDM phenotypes using routinely available glycemic and cardiometabolic markers and examine their associations with fetal growth and pregnancy outcomes.\nMETHODS: We included 860 women with singleton pregnancies and GDM in a retrospective discovery cohort in Chongqing and 897 women in a prospective external validation cohort in Shanghai. K-medoids clustering incorporated fasting, 1-h, and 2-h OGTT glucose, maternal age, prepregnancy body mass index, and second-trimester lipid measures. Longitudinal fetal growth trajectories were evaluated using serial ultrasonography and generalized linear mixed models in the discovery cohort. Associations between phenotypes and pregnancy and neonatal outcomes were estimated using logistic regression and evaluated in the external validation cohort.\nRESULTS: Three cardiometabolic phenotypes were identified in Chongqing: phenotype 1 (n = 249), characterized by low cardiometabolic risk; phenotype 2 (n = 421), by intermediate cardiometabolic risk; and phenotype 3 (n = 190), by high cardiometabolic risk. Compared with phenotype 1, phenotypes 2 and 3 showed greater estimated fetal weight and abdominal circumference across gestation, with differences becoming significant from approximately 27 weeks. Phenotype 2 was associated with higher odds of large-for-gestational-age (LGA) birth (adjusted odds ratio [aOR] 3.31, 95% CI: 1.25-8.72) and cesarean delivery (aOR 1.72, 95% CI: 1.15-2.56). Phenotype 3 was associated with higher odds of LGA birth (aOR 7.60, 95% CI 2.85-20.27), cesarean delivery (aOR 2.01, 95% CI: 1.27-3.17), and preterm birth (aOR 2.83, 95% CI: 1.25-6.44). When the Chongqing-derived classification algorithm was applied to the external Shanghai cohort, the phenotypes showed similar cardiometabolic profiles, where phenotypes 2 and 3 were also associated with higher odds of LGA birth (aOR 1.83, 95% CI: 1.05-3.18 and aOR 4.11, 95% CI: 2.37-7.16, respectively).\nCONCLUSIONS: Routinely available glycemic and cardiometabolic markers identified reproducible GDM phenotypes associated with distinct fetal growth patterns and pregnancy risks. These findings support phenotype-based characterisation as a framework for understanding GDM heterogeneity, although its incremental clinical utility and potential to inform individualised management require further validation.",
+        "journal": "Cardiovascular diabetology",
+        "authors": [
+          "Guiling Liang",
+          "Hongbo Qi",
+          "Ling-Jun Li",
+          "Mengjiao Liu",
+          "Qian Yang",
+          "Qing Yi Chen",
+          "Weiying Liu",
+          "Ximeng Wang",
+          "Yankun Wang",
+          "Yu Xuan Teo",
+          "Yufan Wang"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Validation Study"
+        ],
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "activityAt": "2026-12-10T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161838/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 17.5,
+          "clinicalActionability": 11.25,
+          "recency": 7.5,
+          "total": 86.25,
+          "evidenceRank": 0.7
+        },
+        "summaryZh": {
+          "titleZh": "妊娠期糖尿病的心脏代谢表型及其与胎儿生长和妊娠结局的关联：一项双队列研究",
+          "researchQuestion": "能否利用常规可获得的血糖和心脏代谢标志物识别可重复的妊娠期糖尿病表型，并描述这些表型与胎儿生长和妊娠结局的关联？",
+          "studyDesign": "双队列研究：重庆回顾性发现队列和上海前瞻性外部验证队列。",
+          "populationAndSample": "发现队列为重庆860例单胎妊娠且患妊娠期糖尿病的女性；外部验证队列为上海897例单胎妊娠且患妊娠期糖尿病的女性。",
+          "methods": "采用K-medoids聚类，纳入空腹、1小时和2小时OGTT血糖、母亲年龄、孕前BMI及孕中期血脂指标。发现队列中使用连续超声检查和广义线性混合模型评估胎儿生长轨迹；使用逻辑回归估计表型与妊娠及新生儿结局的关联，并在外部验证队列中评估。",
+          "keyResults": "在重庆队列中识别出3种心脏代谢表型：表型1（n=249）为低心脏代谢风险，表型2（n=421）为中等心脏代谢风险，表型3（n=190）为高心脏代谢风险。与表型1相比，表型2和表型3在整个孕期估计胎儿体重和腹围更大，差异约从27周起显著。表型2与大于胎龄儿（LGA）出生（aOR 3.31，95%CI 1.25-8.72）和剖宫产（aOR 1.72，95%CI 1.15-2.56）的较高 odds 相关。表型3与LGA出生（aOR 7.60，95%CI 2.85-20.27）、剖宫产（aOR 2.01，95%CI 1.27-3.17）和早产（aOR 2.83，95%CI 1.25-6.44）的较高 odds 相关。将重庆来源的分类算法应用于上海外部队列时，表型显示相似的心脏代谢特征，表型2和表型3也与LGA出生较高 odds 相关（分别为aOR 1.83，95%CI 1.05-3.18和aOR 4.11，95%CI 2.37-7.16）。",
+          "limitations": "观察性研究，所报告为关联而非因果；摘要指出表型的增量临床效用及用于个体化管理的潜力仍需进一步验证；其他局限性摘要未报告。",
+          "clinicalInterpretation": "该双队列研究提示，常规血糖和心脏代谢标志物可识别与不同胎儿生长模式和妊娠风险相关的可重复妊娠期糖尿病表型，支持以表型为基础理解妊娠期糖尿病异质性；但这不是因果证据，也不能据此改变临床管理。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "c306c4a89ac634d0430ac15215d94944e6fa43fc3bf12b9402af709573fa9d1b"
+      },
+      {
+        "id": "pmid:43162205",
+        "pmid": "43162205",
+        "doi": "10.13703/j.0255-2930.20260331-0001",
+        "title": "[Assisted reproductive outcomes of acupoint magnetotherapy in patients with polycystic ovary syndrome of phlegm and dampness: a randomized controlled trial].",
+        "abstract": "OBJECTIVE: To observe the effects of acupoint magnetotherapy on assisted reproductive outcomes, ovarian function, and glucose metabolism in patients with polycystic ovary syndrome (PCOS) of phlegm and dampness.\nMETHODS: A total of 72 patients with PCOS of phlegm and dampness undergoing in vitro fertilization-embryo transfer (IVF-ET) were randomly assigned to a trial group (36 cases, 3 cases dropped out) and a control group (36 cases, 4 cases dropped out).Patients in the trial group received acupoint magnetotherapy prior to controlled ovarian hyperstimulation (COH), at Zhongwan(CV12), and bilateral Tianshu (ST25), Zigong (EX-CA1), Pishu (BL20), and Shenshu (BL23). Each session lasted 30 min,2 or 3 days of interventions per week after the end of menstruation, and for 2 consecutive menstrual cycles. Patients in the control group received sham magnetotherapy, with the same operational procedure and treatment course as the trial group.The clinical pregnancy rates, the levels of serum estradiol (E 2 ), luteinizing hormone (LH), and progesterone (P) on the trigger day; gonadotropin administration duration and total dose, oocyte retrieval rate, oocyte maturation rate, normal fertilization rate, cleavage rate, transplantable embryo rate, and high-quality embryo rate were compared between the two groups. Before and after treatment, the relevant indexes were observed in two groups, including ovarian antral follicle count (AFC), ovarian volume, body mass index (BMI), waist circumference (WC), hip circumference (HC), waist-to-hip ratio (WHR), oral glucose tolerance test results (fasting plasma-glucose [FPG], 1-hour plasma glucose concentration [1 h PG], 2-hour plasma glucose concentration [2 h PG], and blood glucose area under the curve [AUC]); and the scores of polycystic ovary syndrome related quality of life questionnaire (ChiPCOSQ), self-rating anxiety scale (SAS) and phlegm-dampness syndrome.\nRESULTS: The clinical pregnancy rates in the two groups were 84.85% (28/33) and 71.88% (23/32), respectively; no statistically significant difference was observed between the two groups ( P >0.05). After treatment, the trial group exhibited the decrease in AFC,ovarian volume, BMI, WC, HC, WHR, FPG, 1 h PG, 2 h PG, and glucose AUC in comparison with the baseline ( P <0.05);and the control group showed the decrease in AFC, BMI, WC, HC, FPG, 1 h PG, and glucose AUC compared with the baseline ( P <0.05); the AFC, ovarian volume, WC, 2 h PG in the trial group were lower than those in the control group ( P <0.05). The oocyte maturation rate in the trial group (84.10%, 550/654) was higher than that in the control group (79.76%,536/672, P <0.05). After treatment, in the trial group, the total score of ChiPCOSQ, and the domain score for emotion,hirsutism, weight, infertility, and menstruation were elevated compared with baseline ( P <0.05); and the total score of SAS and the domain score for affective/subjective anxiety, somatic/autonomic symptoms, and motor restlessness/behavior were reduced ( P <0.05); in the control group, the total score of SAS, and each domain score for affective/subjective anxiety,somatic/autonomic symptoms were lower than those before treatment ( P <0.05). After treatment, the total score of ChiPCOSQ,and the domain score for emotion, hirsutism, weight, infertility, and menstruation were higher than those of the control group( P <0.05), and the total score of SAS and the domain score for affective/subjective anxiety, somatic/autonomic symptoms, and motor restlessness/behavior were lower than those of the control group ( P <0.05). After treatment, the score of phlegm-dampness syndrome decreased in the two groups compared with the baseline ( P <0.05), and the score in the trial group was lower than that in the control group ( P <0.05). The amelioration rate of phlegm-dampness syndrome was 75.76%(25/33) in the trial group, higher than 59.38% (19/32) of the control group ( P <0.05).\nCONCLUSION: Acupoint magnetotherapy improves the oocyte maturation rate, ovarian function, glucose metabolism and quality of life, and ameliorates anxiety symptoms in patients with PCOS of phlegm and dampness.",
+        "journal": "Zhongguo zhen jiu = Chinese acupuncture & moxibustion",
+        "authors": [
+          "Hong Zhao",
+          "Hongwu Ou",
+          "Jinfu Zhang",
+          "Lihua Guo",
+          "Ping Wu",
+          "Qiaorui Yang",
+          "Xin Xin",
+          "Yanli Xiao"
+        ],
+        "publicationTypes": [
+          "English Abstract",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-09-22T00:00:00.000Z",
+        "activityAt": "2026-12-10T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43162205/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 3.75,
+          "recency": 7.5,
+          "total": 85,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "穴位磁疗对痰湿型多囊卵巢综合征患者辅助生殖结局的影响：一项随机对照试验",
+          "researchQuestion": "穴位磁疗对接受IVF-ET的痰湿型多囊卵巢综合征患者的辅助生殖结局、卵巢功能和糖代谢有何影响？",
+          "studyDesign": "随机对照试验。",
+          "populationAndSample": "72例接受体外受精-胚胎移植（IVF-ET）的痰湿型多囊卵巢综合征患者，随机分为试验组36例（脱落3例）和对照组36例（脱落4例）。",
+          "methods": "试验组在控制性卵巢过度刺激（COH）前接受穴位磁疗，取中脘（CV12）、双侧天枢（ST25）、子宫（EX-CA1）、脾俞（BL20）和肾俞（BL23）；每次30分钟，月经结束后每周2或3天，连续2个月经周期。对照组接受假磁疗，操作流程和疗程与试验组相同。比较两组临床妊娠率、扳机日血清雌二醇（E2）、黄体生成素（LH）和孕酮（P）水平，以及促性腺激素使用时长和总量、获卵率、卵母细胞成熟率、正常受精率、卵裂率、可移植胚胎率和高优质胚胎率。治疗前后观察卵巢窦卵泡计数（AFC）、卵巢体积、BMI、腰围（WC）、臀围（HC）、腰臀比（WHR）、口服葡萄糖耐量试验结果（FPG、1hPG、2hPG、血糖AUC），以及ChiPCOSQ、SAS和痰湿证候评分。",
+          "keyResults": "两组临床妊娠率分别为84.85%（28/33）和71.88%（23/32），差异无统计学意义（P>0.05）。治疗后，试验组AFC、卵巢体积、BMI、WC、HC、WHR、FPG、1hPG、2hPG和血糖AUC较基线下降（P<0.05）；对照组AFC、BMI、WC、HC、FPG、1hPG和血糖AUC较基线下降（P<0.05）；试验组AFC、卵巢体积、WC和2hPG低于对照组（P<0.05）。试验组卵母细胞成熟率84.10%（550/654）高于对照组79.76%（536/672，P<0.05）。治疗后，试验组ChiPCOSQ总分及情绪、多毛、体重、不孕和月经领域评分较基线升高（P<0.05）；SAS总分及情感/主观焦虑、躯体/自主症状、运动不安/行为领域评分降低（P<0.05）；对照组SAS总分及情感/主观焦虑、躯体/自主症状领域评分低于治疗前（P<0.05）。治疗后，试验组ChiPCOSQ总分及情绪、多毛、体重、不孕和月经领域评分高于对照组（P<0.05），SAS总分及情感/主观焦虑、躯体/自主症状、运动不安/行为领域评分低于对照组（P<0.05）。治疗后两组痰湿证候评分较基线下降（P<0.05），试验组低于对照组（P<0.05）。试验组痰湿证候改善率75.76%（25/33）高于对照组59.38%（19/32，P<0.05）。",
+          "limitations": "摘要未报告研究局限性。",
+          "clinicalInterpretation": "这项单篇随机对照试验提示，在痰湿型多囊卵巢综合征IVF-ET患者中，穴位磁疗与卵母细胞成熟率、卵巢功能、糖代谢、生活质量和焦虑症状的改善相关；但结论仍需更大样本和进一步验证，不能据此形成指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "72ceafdc5f4add6ca4d4ccfc35e73c384a4b43069566e568fb6863a4adaed534"
+      },
+      {
+        "id": "pmid:43173211",
+        "pmid": "43173211",
+        "doi": "10.1038/s44324-026-00142-0",
+        "title": "The promise of integrative multi-omics and systems biology approaches in defining endometrial cancer risk.",
+        "abstract": "Endometrial cancer incidence continues to rise, but molecular determinants driving this trend remain unknown. Rising rates of obesity plus environmental factors contributing to racial disparities have been implicated as key contributors, and characterizing underlying mechanisms of these trends is an active area of study. Multi-omics approaches offer a powerful route to define intersecting molecular mechanisms through which these factors facilitate EC development and may provide insight into EC risk-reducing interventions.",
+        "journal": "npj metabolic health and disease",
+        "authors": [
+          "Karl M Kowalewski",
+          "Melinda S Yates",
+          "Tigist Y Tamir"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "activityAt": "2026-12-12T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173211/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "整合多组学和系统生物学方法在定义子宫内膜癌风险中的前景",
+          "researchQuestion": "整合多组学和系统生物学方法如何用于定义子宫内膜癌风险，并阐明肥胖及环境因素导致发病率和种族差异的机制？",
+          "studyDesign": "综述。",
+          "populationAndSample": "摘要未报告原始研究人群或样本；本文为综述。",
+          "methods": "摘要未报告系统评价方法；文章讨论多组学方法作为定义子宫内膜癌发生中 intersecting 分子机制的途径。",
+          "keyResults": "摘要报告子宫内膜癌发病率持续上升，但驱动这一趋势的分子决定因素仍未知；肥胖率上升及导致种族差异的环境因素被认为是关键贡献因素，表征这些趋势的潜在机制是活跃研究领域；多组学方法为定义这些因素促进子宫内膜癌发生的交叉分子机制提供了强有力途径，并可能为降低子宫内膜癌风险的干预提供启示。",
+          "limitations": "综述，无原始研究数据；摘要未报告局限性。",
+          "clinicalInterpretation": "该综述提出多组学和系统生物学可作为研究子宫内膜癌风险机制的概念框架，可能有助于理解肥胖和环境因素相关机制；摘要未提供可直接用于临床实践的证据，不构成指南或临床建议。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "6addc935b6a673cf629cb94bd5ceb5852aaec0a484e7d7420f82767d81649c16"
+      },
+      {
+        "id": "pmid:43173390",
+        "pmid": "43173390",
+        "doi": "10.1080/09513590.2026.2773278",
+        "title": "Association of anxiety and depressive symptoms with ovarian reserve in women undergoing their first IVF/ICSI cycle: a cross-sectional study.",
+        "abstract": "OBJECTIVE: To investigate associations between anxiety/depressive symptoms and ovarian reserve, with serum AMH as the primary outcome, in women undergoing first IVF/ICSI.\nMETHODS: This single-center cross-sectional study recruited 152 women. Pretreatment anxiety and depression were evaluated using HADS; ovarian reserve markers included AMH, basal FSH, basal E2 and AFC. Spearman correlation and Boruta screening were performed, and multiple linear regression was fitted with ln(AMH) as the dependent variable.\nRESULTS: Anxiety symptoms (HADS-A ≥ 8) were found in 41.4% of subjects. Anxiety and depression scores were negatively correlated with AMH. After adjustment for age and exercise frequency, both scores were independently negatively associated with ln(AMH). Older age was negatively related to ln(AMH), whereas regular exercise showed a positive association.\nCONCLUSIONS: In women undergoing their first IVF/ICSI treatment, both anxiety and depressive symptoms were independently associated with lower ln(AMH) after adjustment for age and exercise frequency. These findings support attention to psychological well-being before IVF, but the cross-sectional design precludes causal inference, and the small regular-exercise subgroup limits interpretation.",
+        "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
+        "authors": [
+          "JinFei Zhao",
+          "MiMi Dong"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "activityAt": "2026-12-12T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173390/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "首次IVF/ICSI周期女性焦虑和抑郁症状与卵巢储备的关联：一项横断面研究",
+          "researchQuestion": "在首次接受IVF/ICSI的女性中，焦虑和抑郁症状与以血清AMH为主要指标的卵巢储备是否存在关联？",
+          "studyDesign": "单中心横断面研究。",
+          "populationAndSample": "152例接受首次IVF/ICSI的女性。",
+          "methods": "治疗前使用HADS评估焦虑和抑郁；卵巢储备标志物包括AMH、基础FSH、基础E2和AFC。进行Spearman相关分析和Boruta筛选，并以ln(AMH)为因变量拟合多重线性回归。",
+          "keyResults": "焦虑症状（HADS-A≥8）占41.4%。焦虑和抑郁评分与AMH呈负相关。调整年龄和运动频率后，两种评分均与ln(AMH)独立负相关。年龄较大与ln(AMH)负相关，而规律运动显示正相关。",
+          "limitations": "横断面设计无法进行因果推断；规律运动亚组较小限制了解释；摘要未报告其他局限性。",
+          "clinicalInterpretation": "该横断面研究提示，在首次接受IVF/ICSI的女性中，焦虑和抑郁症状在调整年龄和运动频率后与较低ln(AMH)独立相关，支持关注IVF前心理健康；但研究设计不能推断因果，也不能据此形成治疗或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "4f48aed7bea30c78e2ca8315a714d092c0b011b3a45cac196ed86f942e25733d"
+      }
+    ]
+  }
+}
