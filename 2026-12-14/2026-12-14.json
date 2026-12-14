@@ -1,0 +1,266 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-14T04:58:19.022Z",
+    "dataAsOf": "2026-12-14T04:58:19.022Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及纠正阴道菌群失调对高危型HPV感染病程及异常细胞学的影响：系统综述与荟萃分析、子宫内膜异位症中肠道和生殖道微生物群的组成与多样性：16S rRNA测序研究的系统综述、子宫内膜癌基于MRI的阴道穹窿近距离放疗：一项剂量学研究。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43178458",
+        "pmid": "43178458",
+        "doi": "10.3389/frmbi.2026.2010234",
+        "title": "Impact of correcting vaginal dysbiosis on the course of hrHPV infection and abnormal cytologies: a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Persistent high-risk human papillomavirus (hrHPV) infection causes more than 95% of cervical cancers. Cervicovaginal microbiome (CVM) dysbiosis, particularly bacterial vaginosis (BV), has been associated with hrHPV persistence and progression of cervical abnormalities. As restoration of a healthy cervicovaginal environment may improve HPV-related outcomes, interventions targeting the cervicovaginal environment have emerged as a potential therapeutic strategy. This systematic review evaluated the effects of interventions targeting the cervicovaginal environment on HPV clearance, regression of cervical abnormalities, and cervicovaginal microecology in women with HPV infection.\nMETHODS: This PROSPERO-registered systematic review (CRD420251104055), conducted according to PRISMA 2020, searched PubMed, Embase, Web of Science, and the Cochrane Library (2000-2025). Eligible studies included women aged ≥18 years with HPV infection who received interventions aimed at improving the cervicovaginal environment. Primary and secondary outcomes were HPV clearance, regression of cervical abnormalities, and microecological changes. Random-effects Mantel-Haenszel meta-analyses were performed, and risk of bias was assessed using RoB 2 and ROBINS-I.\nRESULTS: Sixteen studies (n=2,490) met the inclusion criteria. Eleven controlled studies (n=1,588) were included in a meta-analysis, which demonstrated significantly improved HPV clearance following intervention (RR 1.39, 95% CI 1.16-1.66; I²=63%). Six controlled studies (n=1,152) were included in a meta-analysis showing significantly increased regression of cervical abnormalities (RR 1.57, 95% CI 1.38-1.78; I²=0%). Subgroup analyses revealed no statistically significant differences according to route of administration, intervention type, probiotic strain, or follow-up duration. Microecological outcomes were characterized by reduced dysbiosis, increased Lactobacillus abundance, and shifts toward microbial profiles associated with vaginal health.\nCONCLUSION: Interventions aimed at improving the cervicovaginal environment were associated with increased HPV clearance and regression of cervical abnormalities, supporting a potential role of the cervicovaginal microbiome in HPV persistence and disease progression. However, evidence is limited by methodological heterogeneity, small sample sizes, and reliance on surrogate outcomes. No studies directly evaluated HSIL, CIN2+, or cervical cancer prevention. Larger randomized trials with standardized microbiome and HPV endpoints are needed.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO/view/CRD420251104055, identifier CRD420251104055.",
+        "journal": "Frontiers in microbiomes",
+        "authors": [
+          "Isa van Lenthe",
+          "Larissa A de Ridder",
+          "Petra L M Zusterzeel",
+          "Ruud L M Bekkers",
+          "Sanne Samuels",
+          "William P J Leenders"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "activityAt": "2026-12-13T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43178458/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "纠正阴道菌群失调对高危型HPV感染病程及异常细胞学的影响：系统综述与荟萃分析",
+          "researchQuestion": "评估针对宫颈阴道环境的干预措施对HPV感染女性HPV清除、宫颈异常消退及宫颈阴道微生态的影响。",
+          "studyDesign": "系统综述与荟萃分析；PROSPERO注册（CRD420251104055），遵循PRISMA 2020。",
+          "populationAndSample": "16项研究（n=2490）符合纳入标准；11项对照研究（n=1588）进入HPV清除荟萃分析；6项对照研究（n=1152）进入宫颈异常消退荟萃分析；纳入≥18岁HPV感染女性。",
+          "methods": "检索PubMed、Embase、Web of Science和Cochrane Library（2000—2025）。纳入接受旨在改善宫颈阴道环境干预的HPV感染女性。主要和次要结局为HPV清除、宫颈异常消退及微生态变化。采用随机效应Mantel-Haenszel荟萃分析，并使用RoB 2和ROBINS-I评估偏倚风险。",
+          "keyResults": "干预后HPV清除显著改善（RR 1.39，95% CI 1.16—1.66；I²=63%）。宫颈异常消退显著增加（RR 1.57，95% CI 1.38—1.78；I²=0%）。亚组分析显示，按给药途径、干预类型、益生菌菌株或随访时长分组均无统计学显著差异。微生态结局表现为菌群失调减少、Lactobacillus丰度增加，以及向与阴道健康相关的微生物谱转变。",
+          "limitations": "证据受方法学异质性、样本量小和依赖替代终点限制；没有研究直接评估HSIL、CIN2+或宫颈癌预防；需要更大规模、采用标准化微生态和HPV终点的随机试验。",
+          "clinicalInterpretation": "改善宫颈阴道环境的干预与HPV清除增加和宫颈异常消退相关，提示宫颈阴道微生态可能在HPV持续感染和疾病进展中具有潜在作用；但现有证据有限，不能据此形成临床指南或因果结论。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "c07c52f832a48f9ebf58ed9bf1e8fb6ca2f9c84faadf924bf86807f52014a04b"
+      },
+      {
+        "id": "pmid:43178424",
+        "pmid": "43178424",
+        "doi": "10.3389/fimmu.2026.2006739",
+        "title": "Composition and diversity of the gut and reproductive tract microbiota in endometriosis: a systematic review of 16S rRNA sequencing studies.",
+        "abstract": "UNLABELLED: Endometriosis is a chronic gynecological disorder affecting approximately 10% of women of reproductive age. Increasing evidence suggests that alterations in the gut and reproductive tract microbiota may contribute to its pathophysiology through immune modulation, epithelial barrier disruption, and estrogen metabolism. This systematic review aimed to evaluate and synthesize current evidence on differences in the composition and diversity of the endometrial tissue, endometrial fluid, cervical, and gut microbiota between women with and without endometriosis. A systematic search of PubMed/MEDLINE, Embase, EBSCO Academic Search Ultimate, and Scopus was conducted for studies published in English between 2000 and 2025, following PRISMA 2020 guidelines and a PROSPERO-registered protocol. Eligible studies were case-control or cross-sectional studies assessing gut or reproductive tract microbiota using 16S rRNA gene sequencing. Of 685 identified records, 24 studies (20 case-control and 4 cross-sectional) met the inclusion criteria and demonstrated overall moderate-to-high methodological quality. Findings across niches were heterogeneous. Several studies reported reduced gut microbial alpha diversity and an increased Firmicutes/Bacteroidetes ratio in endometriosis, alongside depletion of short-chain-fatty-acid-associated taxa, particularly members of Lachnospiraceae/Lachnospira and Ruminococcus . In the cervix and endometrium, Lactobacillus generally remained the dominant genus, but several studies described its relative depletion alongside enrichment of Streptococcus, Atopobium , and Prevotella , whereas evidence for Gardnerella was less consistent across studies. Across all anatomical niches, differences in beta diversity were more consistently reported than changes in alpha diversity or individual bacterial taxa. Methodological heterogeneity, including differences in sequenced hypervariable regions, sample type, and statistical adjustment for confounders, limited direct comparability across studies. Current evidence suggests that endometriosis is associated with niche-specific, though inconsistent, alterations in gut, cervical, and endometrial microbial composition and diversity, most consistently reflected in beta-diversity shifts and altered relative abundance of specific taxa. Substantial methodological heterogeneity across studies limits definitive conclusions and highlights the need for standardized sampling and sequencing protocols in future research.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO/view/CRD420251147092, identifier CRD420251147092.",
+        "journal": "Frontiers in immunology",
+        "authors": [
+          "Darya Smetanina",
+          "Kornelia Zaręba",
+          "Martyna Micek",
+          "Michał Ciebiera",
+          "Natalia Zeber-Lubecka"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "activityAt": "2026-12-13T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43178424/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 11.25,
+          "recency": 10,
+          "total": 96.25,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "子宫内膜异位症中肠道和生殖道微生物群的组成与多样性：16S rRNA测序研究的系统综述",
+          "researchQuestion": "评估并综合现有证据，比较子宫内膜异位症女性与无子宫内膜异位症女性在子宫内膜组织、子宫内膜液、宫颈和肠道微生物群组成与多样性方面的差异。",
+          "studyDesign": "系统综述；遵循PRISMA 2020，PROSPERO注册；纳入病例对照或横断面研究。",
+          "populationAndSample": "从685条记录中纳入24项研究（20项病例对照研究、4项横断面研究），评估肠道或生殖道微生物群，采用16S rRNA基因测序；总体方法学质量为中至高等。",
+          "methods": "检索PubMed/MEDLINE、Embase、EBSCO Academic Search Ultimate和Scopus，纳入2000—2025年发表的英文研究；评估使用16S rRNA基因测序的病例对照或横断面研究，并综合子宫内膜组织、子宫内膜液、宫颈和肠道微生物群证据。",
+          "keyResults": "不同解剖部位的发现存在异质性。若干研究报告子宫内膜异位症中肠道微生物α多样性降低、Firmicutes/Bacteroidetes比值升高，以及与短链脂肪酸相关的类群减少，尤其是Lachnospiraceae/Lachnospira和Ruminococcus成员。在宫颈和子宫内膜中，Lactobacillus通常仍为优势属，但若干研究描述其相对减少并伴Streptococcus、Atopobium和Prevotella富集，而Gardnerella证据较不一致。在所有解剖部位中，β多样性差异较α多样性或单个细菌类群变化更一致地被报告。",
+          "limitations": "方法学异质性包括测序高变区、样本类型和混杂因素统计校正不同，限制研究间直接可比性；研究间不一致性限制确定性结论；未来需标准化采样和测序方案。",
+          "clinicalInterpretation": "当前证据提示子宫内膜异位症与肠道、宫颈和子宫内膜微生物组成及多样性存在部位特异但不一致的改变，最一致的是β多样性变化和特定类群相对丰度改变；这些关联不足以确立因果或临床诊断应用。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "ed10a14ecd9fb8163605183652e87bdd6b8e7e5dea6e9ac2213a4b3a0414a1d1"
+      },
+      {
+        "id": "pmid:43177984",
+        "pmid": "43177984",
+        "doi": "10.3389/pore.2026.1612627",
+        "title": "MR-based vaginal vault brachytherapy in endometrial cancer: a dosimetric study.",
+        "abstract": "PURPOSE: As de-escalation advances in endometrial cancer, more patients receive vaginal vault brachytherapy (VBT) as their sole adjuvant treatment, making patient-specific planning important. We compared geometry-based, non-image-guided planning with MRI-based anatomy-guided planning on non-contrast 0.55-T magnetic resonance imaging (MRI).\nMETHODS: Twenty-seven consecutive patients were treated with high-dose-rate VBT (single-channel applicator; 5 cm active length; 0.5 cm prescription depth); 25 with a reliably delineable vaginal wall were evaluable. Five received 3 × 7 Gy alone and 22 received 3 × 5 Gy plus pelvic external beam radiotherapy (45 Gy/1.8 Gy with chemotherapy in 6, or 46 Gy/2 Gy in 16). Both the delivered geometry-based plan and a retrospectively re-optimized MRI-based plan were evaluated on the same MRI-defined, tissue-only vaginal-wall CTV (applicator lumen excluded). Paired differences are Hodges-Lehmann estimates with 95% CI (Wilcoxon signed-rank test).\nRESULTS: Median tissue-only CTV volume was 17.9 cm 3 . The MRI-based plan substantially improved target coverage over the geometry-based plan: V100 90.1% vs. 83.8% (+7.8%, 95% CI 3.9 to 12.9; p < 0.001) and D90 100.1% vs. 87.1% (+15.5%; p < 0.001), with higher EQD2-D90 (+3.0 Gy; p = 0.016). Geometry-based V100 fell below 90% in 21 of 25 patients. The MRI-based plan was more conformal (COIN +0.09; p < 0.001) and reduced rectal D2cc (-4.8 Gy; p < 0.001); bladder and sigmoid D2cc did not differ. Dog-ear grade correlated with reduced target dose (ρ = -0.44; p = 0.028).\nCONCLUSION: On the tissue-only vaginal-wall CTV, MRI-based anatomy-guided planning improved target coverage and conformality and reduced rectal dose, whereas the geometry-based protocol frequently undercovered the contoured vaginal-wall target, particularly where apical redundancy (dog ears) was present. These dosimetric findings, from a small single-center cohort, suggest a potential advantage of low-field MRI-based planning that requires confirmation in larger studies; the use of cervical cancer-derived OAR benchmarks and the absence of clinical endpoints preclude conclusions regarding clinical benefit.",
+        "journal": "Pathology oncology research : POR",
+        "authors": [
+          "Ádám Heintz",
+          "Edina Lukács",
+          "Georgina Fröhlich",
+          "Júlia Vizkeleti",
+          "Norbert Mészáros",
+          "Zoltán Takácsi-Nagy"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "activityAt": "2026-12-13T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43177984/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "子宫内膜癌基于MRI的阴道穹窿近距离放疗：一项剂量学研究",
+          "researchQuestion": "在接受阴道穹窿近距离放疗的子宫内膜癌患者中，比较基于几何的非图像引导计划与非增强0.55-T MRI上基于解剖的MRI引导计划的剂量学表现。",
+          "studyDesign": "剂量学研究；单中心小样本队列，对已实施几何计划与回顾性重新优化的MRI计划进行配对比较。",
+          "populationAndSample": "27例连续接受高剂量率阴道穹窿近距离放疗的患者（单通道施源器；活性长度5 cm；处方深度0.5 cm）；25例阴道壁可可靠勾画并可评估。5例接受3×7 Gy单独治疗，22例接受3×5 Gy加盆腔外照射放疗（6例联合化疗为45 Gy/1.8 Gy，16例为46 Gy/2 Gy）。",
+          "methods": "在同一MRI定义的组织-only阴道壁CTV（排除施源器腔）上评估已实施的几何计划和回顾性重新优化的MRI引导计划。配对差异采用Hodges-Lehmann估计及95% CI（Wilcoxon符号秩检验）。",
+          "keyResults": "组织-only CTV体积中位数为17.9 cm³。MRI计划较几何计划显著改善靶区覆盖：V100为90.1%对83.8%（+7.8%，95% CI 3.9—12.9；p<0.001），D90为100.1%对87.1%（+15.5%；p<0.001），EQD2-D90更高（+3.0 Gy；p=0.016）。几何计划的V100在25例中有21例低于90%。MRI计划适形性更好（COIN +0.09；p<0.001），并降低直肠D2cc（-4.8 Gy；p<0.001）；膀胱和乙状结肠D2cc无差异。Dog-ear分级与靶区剂量降低相关（ρ=-0.44；p=0.028）。",
+          "limitations": "来自小型单中心队列的剂量学发现，需在更大研究中确认；使用源自宫颈癌的OAR基准；缺乏临床终点，无法得出临床获益结论。",
+          "clinicalInterpretation": "在组织-only阴道壁CTV上，MRI解剖引导计划改善了靶区覆盖和适形性并降低直肠剂量，而几何计划常覆盖不足，尤其存在顶部冗余（dog ears）时；这些剂量学结果提示低场MRI计划可能有潜在优势，但不能推断临床获益。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "05328dc440bda863cbd60cb2b90db8305c4f65e178805d6d632bd8e39c7500cd"
+      },
+      {
+        "id": "pmid:43178055",
+        "pmid": "43178055",
+        "doi": "10.3389/fonc.2026.1960046",
+        "title": "Statistical process control and error curve modelling identify superior pre-treatment verification metrics for nasopharyngeal carcinoma and cervical cancer VMAT: a retrospective study.",
+        "abstract": "BACKGROUND AND PURPOSE: Gamma analysis is widely used for volumetric modulated arc therapy (VMAT) verification, but its clinical relevance and sensitivity to delivery errors remain limited. We integrated statistical process control (SPC) with error curve modelling (ECM) to identify metrics detecting clinically significant errors, derive tolerance limits, and quantify undetected error ranges.\nMATERIALS AND METHODS: This retrospective study included 120 VMAT plans (68 nasopharyngeal carcinoma [NPC], 52 uterine cervical cancer [UCC]). Five mechanical error types were introduced, yielding 1831 datasets. Under three global gamma criteria (3%/2 mm, 2%/2 mm, 1%/1 mm), gamma passing rates (GPRs) and mean gamma index (μGI) were computed in multiple regions. Metrics were screened by Spearman correlation, tolerance limits derived by SPC, undetected ranges quantified by ECM, and discrimination assessed at 3%/2 mm by ROC analysis in an independent patient-level validation set (628 datasets, 55 patients), against a clinical (|DE%PTV| ≥ 3%) and a mechanical (any error) standard.\nRESULTS: GPRswhole, μGIwhole, GPRs90% and μGI90% correlated strongly with PTV dose error (|r| ≥ 0.5). SPC on the development cohort gave 3%/2 mm lower limits for GPRswhole of 0.509 (NPC) and 0.470 (UCC) and upper limits for μGIwhole of 1.016 and 1.087; 97.4-100% of error-free validation plans fell within them. ECM, interpreted only where R² > 0.8, responded to MU and PTV dose errors, whereas random MLC, gantry and most systematic MLC curves were too poorly constrained to yield a detection limit. Against the clinical standard, AUCs were 0.999 (NPC) and 0.874 (UCC) for GPRswhole and 0.997 and 0.841 for μGIwhole, versus 0.605 and 0.810 for GPRs10%; in UCC the 90%-region metrics reached 0.940 and 0.947. At 90% specificity, sensitivities were 0.98-1.00 (NPC) and 0.70-0.83 (UCC) versus 0.37 and 0.58. Under the mechanical standard the advantage was smaller in NPC and absent in UCC.\nCONCLUSIONS: Modulation-based metrics on clinically relevant regions identified clinically relevant dose deviations better than GPRs10%, which remained more sensitive to the mere presence of a perturbation; the two are complementary. These limits and undetected error ranges are site-specific and hypothesis-generating, requiring multi-centre validation before clinical acceptance.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Furong Lv",
+          "Haixia Cui",
+          "Hanyin Zhang",
+          "Qingfeng Jiang",
+          "Wei Huang",
+          "Wenli Lu",
+          "Xin Yi"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "activityAt": "2026-12-13T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43178055/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "统计过程控制与误差曲线建模识别鼻咽癌和宫颈癌VMAT更优的放疗前验证指标：一项回顾性研究",
+          "researchQuestion": "整合统计过程控制（SPC）与误差曲线建模（ECM），识别能检测临床显著误差的指标、推导容差限值并量化未检测误差范围。",
+          "studyDesign": "回顾性研究；使用开发队列和独立患者水平验证集。",
+          "populationAndSample": "120个VMAT计划（68个鼻咽癌[NPC]、52个子宫宫颈癌[UCC]）；引入五种机械误差类型，产生1831个数据集；独立患者水平验证集628个数据集、55例患者。",
+          "methods": "在三种全局γ标准（3%/2 mm、2%/2 mm、1%/1 mm）下，于多个区域计算γ通过率（GPR）和平均γ指数（μGI）。通过Spearman相关筛选指标，SPC推导容差限值，ECM量化未检测范围；在3%/2 mm下用ROC分析评估判别能力，对照临床标准（|DE%PTV|≥3%）和机械标准（任何误差）。",
+          "keyResults": "GPRswhole、μGIwhole、GPRs90%和μGI90%与PTV剂量误差强相关（|r|≥0.5）。开发队列SPC给出的3%/2 mm下限为GPRswhole 0.509（NPC）和0.470（UCC），μGIwhole上限为1.016和1.087；97.4%—100%的无误差验证计划位于限值内。ECM仅在R²>0.8时解读，对MU和PTV剂量误差有响应；随机MLC、机架及多数系统性MLC曲线约束过差，无法得出检测限。对照临床标准，GPRswhole的AUC为0.999（NPC）和0.874（UCC），μGIwhole为0.997和0.841，而GPRs10%为0.605和0.810；在UCC中90%区域指标达到0.940和0.947。在90%特异性下，敏感性为0.98—1.00（NPC）和0.70—0.83（UCC），而GPRs10%为0.37和0.58。对照机械标准，NPC中优势较小，UCC中无优势。",
+          "limitations": "这些限值和未检测误差范围具有部位特异性且为假设生成性，临床接受前需多中心验证。",
+          "clinicalInterpretation": "基于临床相关区域的调制指标较GPRs10%更能识别临床相关剂量偏差，而GPRs10%对扰动是否存在更敏感，二者互补；目前结果尚不足以支持临床常规采用。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "6485ca7149672a6b5e13acb9074b3674363dfa185314dacbe9dc41758154bbdc"
+      },
+      {
+        "id": "pmid:43178475",
+        "pmid": "43178475",
+        "doi": "10.3389/frph.2026.1997200",
+        "title": "Evaluating the diagnostic utility of serum G-CSF, LRG1, AFM, and M-CSF biomarkers in women with uterine leiomyoma.",
+        "abstract": "BACKGROUND: Uterine leiomyomas (fibroids) are common benign tumors affecting women during their reproductive years. This study evaluated serum M-CSF, G-CSF, LRG1, and AFM as potential diagnostic biomarkers for uterine leiomyoma in women to clarify disease pathogenesis and progression.\nMETHODS: A case-control study was conducted at Ibn-e-Sina Hospital, Multan, Pakistan. Serum markers M-CSF, G-CSF, LRG1 and AFM were measured via enzyme-linked immunosorbent assay (ELISA) kits. Imaging methods were used to determine the size of the fibroids. Data was statistically analyzed using Welch's t -test. Correlations among biomarkers and fibroid size among cases ( n = 60) were assessed through matrix scatter plots. Enrichment analysis and protein-protein interactions (PPI) were analyzed using STRING databases.\nRESULTS: A total of 60 cases and 30 control Women were evaluated; 51% of cases and 100% of controls were multiparous. The mean fibroid size among cases was 27 ± 23 mm. G-CSF levels were significantly higher (8.2 ng/mL ± 1.8), whereas serum M-CSF levels (299 ng/mL ± 212) showed a non-significant increase in cases compared to control. Both serum LRG1 and AFM were significantly (<0.0001) higher among cases vs. control with the highest diagnostic performances of above 0.966. Correlation analyses indicated that only serum LRG1 interacted significantly with fibroid size, while the directional trends for G-CSF and M-CSF were non-significant. STRING analysis mapped the associated predicted biological pathways.\nCONCLUSIONS: These results highlight the potential role of serum AFM, LRG1, and G-CSF in women with uterine leiomyomas, whereas M-CSF demonstrated no significant diagnostic utility.",
+        "journal": "Frontiers in reproductive health",
+        "authors": [
+          "Afshan Jawad",
+          "Bakhtawar Farooq",
+          "Madeeha Shahzad Lodhi",
+          "Misbah Ul Ain",
+          "Muhammad Saad Khan Lodhi",
+          "Shahzad Ahmad",
+          "Sumaira Sharif",
+          "Zahid Habib Qureshi"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "activityAt": "2026-12-13T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43178475/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "评估血清G-CSF、LRG1、AFM和M-CSF生物标志物在子宫平滑肌瘤女性中的诊断价值",
+          "researchQuestion": "评估血清M-CSF、G-CSF、LRG1和AFM作为子宫平滑肌瘤潜在诊断生物标志物的价值，并探讨疾病发病和进展。",
+          "studyDesign": "病例对照研究；单中心（巴基斯坦Multan的Ibn-e-Sina医院）。",
+          "populationAndSample": "60例病例和30例对照女性；51%病例和100%对照为多产；病例平均肌瘤大小为27±23 mm。",
+          "methods": "采用ELISA试剂盒测定血清M-CSF、G-CSF、LRG1和AFM；采用影像学方法确定肌瘤大小；使用Welch t检验进行统计分析；通过矩阵散点图评估病例（n=60）中生物标志物与肌瘤大小的相关性；使用STRING数据库进行富集分析和蛋白-蛋白相互作用（PPI）分析。",
+          "keyResults": "G-CSF水平显著更高（8.2 ng/mL±1.8），而血清M-CSF水平（299 ng/mL±212）在病例中较对照呈非显著升高。血清LRG1和AFM在病例中均显著高于对照（<0.0001），最高诊断性能指标>0.966。相关性分析显示仅血清LRG1与肌瘤大小显著相关，G-CSF和M-CSF的方向性趋势不显著。STRING分析映射了相关预测生物学通路。",
+          "limitations": "摘要未报告明确的局限性。",
+          "clinicalInterpretation": "结果提示血清AFM、LRG1和G-CSF在子宫平滑肌瘤女性中可能具有潜在作用，而M-CSF未显示显著诊断价值；作为病例对照研究，摘要未报告临床转化或外部验证信息。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "0d7468ec52fbc8d970f5a17e04d45ec3418af25010777992e20546c57317963f"
+      }
+    ]
+  }
+}
