@@ -1,0 +1,260 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-14T22:17:57.096Z",
+    "dataAsOf": "2026-12-14T22:17:57.096Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及妊娠期糖尿病女性感染的患病率与感染谱：一项系统综述和荟萃分析、减重手术对肥胖女性卵巢储备功能的影响：一项系统综述和荟萃分析、卵巢内PRP与MSC条件培养基用于卵巢储备功能减退的卵巢年轻化：一项头对头I/II期随机试验。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43181703",
+        "pmid": "43181703",
+        "doi": "10.1186/s12879-026-14484-z",
+        "title": "Prevalence and spectrum of infections among women with gestational diabetes mellitus: a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Infections are a potentially preventable cause of maternal morbidity. Yet their frequency among women with gestational diabetes mellitus (GDM) remains unclear because published studies have examined different infection sites, clinical settings, and diagnostic methods. We estimated prevalence by infection category and examined sources of study-level variation.\nMETHODS: We searched five electronic databases from inception to 28 February 2026 for observational studies that reported infections among women with GDM. Proportions were pooled on the logit scale using random-effects models with restricted maximum likelihood estimation and modified Hartung-Knapp confidence intervals. We also assessed prediction intervals, meta-regression results, sensitivity analyses, and certainty of evidence.\nRESULTS: Twenty-five studies involving 7,156 women were included in the review. Pooled prevalence was 16.8% for urinary tract infection (UTI) (95% confidence interval [CI] 7.4%-33.7%; 95% prediction interval 1.4%-74.7%). It was 22.8% for genital tract infection (95% CI 12.6%-37.5%; 95% prediction interval 3.4%-71.5%). The three periodontal studies were summarized narratively. Heterogeneity was substantial (I² = 95.0%-96.7%), and certainty was low for both pooled outcomes. Exploratory meta-regression showed that larger studies reported lower prevalence (coefficient - 0.809; 95% CI - 1.281 to - 0.337; P = 0.001), although residual heterogeneity remained high (I² = 96.3%).\nCONCLUSIONS: This review provides category-specific estimates and an evidence map for infection research in women with GDM. Wide prediction intervals show that the estimates must be applied in the context of the infection category and clinical setting. Standard definitions and multicenter cohorts are needed to obtain more precise estimates for clinical practice.\nCLINICAL TRIAL NUMBER: Not applicable.",
+        "journal": "BMC infectious diseases",
+        "authors": [
+          "Lin Jing Li",
+          "Meng Wen Li",
+          "Wen Hui Jiang",
+          "Xiao Mei Liu"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-09-22T00:00:00.000Z",
+        "activityAt": "2026-12-14T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181703/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "妊娠期糖尿病女性感染的患病率与感染谱：一项系统综述和荟萃分析",
+          "researchQuestion": "估计妊娠期糖尿病（GDM）女性按感染类别划分的感染患病率，并探讨研究间变异的来源。",
+          "studyDesign": "系统综述与荟萃分析，纳入报告GDM女性感染的观察性研究。",
+          "populationAndSample": "共纳入25项研究，涉及7,156名女性。检索5个电子数据库，时间从建库至2026年2月28日。",
+          "methods": "在logit尺度上采用随机效应模型合并比例，使用限制性最大似然估计和改良Hartung-Knapp置信区间；同时评估预测区间、荟萃回归结果、敏感性分析和证据确定性。",
+          "keyResults": "尿路感染（UTI）的合并患病率为16.8%（95%置信区间[CI] 7.4%-33.7%；95%预测区间1.4%-74.7%）。生殖道感染的合并患病率为22.8%（95% CI 12.6%-37.5%；95%预测区间3.4%-71.5%）。3项牙周研究以叙述性方式总结。异质性显著（I² = 95.0%-96.7%），两项合并结局的证据确定性均低。探索性荟萃回归显示，样本量较大的研究报告的患病率较低（系数 -0.809；95% CI -1.281至-0.337；P = 0.001），但残余异质性仍高（I² = 96.3%）。",
+          "limitations": "异质性显著，两项合并结局的证据确定性低，预测区间宽；牙周研究仅作叙述性总结；需要标准化定义和多中心队列以获得更精确的估计。",
+          "clinicalInterpretation": "本综述提供了GDM女性按感染类别划分的估计值和感染研究证据图谱。宽预测区间表明，这些估计值必须结合感染类别和临床场景应用；不能据此将观察性估计解读为因果关系或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "5bff0d9d29933310375d4cc76ee0b2b22eea5b2e31e34fd2a92ed11a6e6a7aa1"
+      },
+      {
+        "id": "pmid:43181845",
+        "pmid": "43181845",
+        "doi": "10.1186/s12905-026-04917-x",
+        "title": "The effect of bariatric surgery on ovarian reserve function in obese women: a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Bariatric surgery is essential for managing morbid obesity and improving fertility, however its effect on ovarian reserve remains inconclusive.\nMETHOD: The meta-analysis was conducted in accordance with PRISMA 2020 and MOOSE guidelines. We searched Web of Science, PubMed, and Embase for eligible studies. The outcome was the postoperative change in serum anti-Müllerian hormone (AMH) levels from baseline. The pooled results were expressed as the mean difference (MD) with a 95% confidence interval (95% CI). Influential publications were determined by performing sensitivity analysis. In addition, the potential sources of heterogeneity were examined by using subgroup analysis and meta-regression. Publication bias was assessed using funnel plots, and Begg's and Egger's tests.\nRESULTS: The 12 included cohort studies were published between 2008 and 2025, and included a total of 630 patients. The mean BMI of the obese women ranged from 40 to 50 kg/m². We found that bariatric surgery was associated with a significant decrease in serum AMH levels among obese women (ΔAMH = -0.38, 95% CI = -0.72 to -0.05, P = 0.025). Substantial heterogeneity was observed across the included studies (I 2 = 88.4%, P < 0.001). Subgroup analysis and meta-regression both revealed that the postoperative follow-up time was a potential source of heterogeneity. No influential publications or significant publication bias was detected across the studies.\nCONCLUSION: Bariatric surgery is associated with a significant decrease in AMH levels in women with morbid obesity. However, further prospective longitudinal studies, including large-scale randomised controlled trials, are warranted to validate these findings.\nPROSPERO REGISTRATION: CRD420261418539 (data: 2026-06-10).",
+        "journal": "BMC women's health",
+        "authors": [
+          "Hongfei Chen",
+          "Jiangtao Fan",
+          "Junru Tong",
+          "Junyou Su",
+          "Li Deng",
+          "Lingling Huang",
+          "Xiting Yan"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-09-23T00:00:00.000Z",
+        "activityAt": "2026-12-14T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181845/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "减重手术对肥胖女性卵巢储备功能的影响：一项系统综述和荟萃分析",
+          "researchQuestion": "评估减重手术对肥胖女性卵巢储备功能的影响，具体为术后血清抗苗勒管激素（AMH）水平较基线的变化。",
+          "studyDesign": "系统综述与荟萃分析，按照PRISMA 2020和MOOSE指南开展，纳入队列研究。",
+          "populationAndSample": "共纳入12项队列研究，发表于2008年至2025年，合计630例患者；肥胖女性平均BMI范围为40至50 kg/m²。",
+          "methods": "检索Web of Science、PubMed和Embase；结局为术后血清AMH水平较基线的变化，合并结果以均值差（MD）及95%置信区间（95% CI）表示；通过敏感性分析确定有影响力的发表，采用亚组分析和荟萃回归探讨异质性来源，并使用漏斗图、Begg检验和Egger检验评估发表偏倚。",
+          "keyResults": "减重手术与肥胖女性血清AMH水平显著下降相关（ΔAMH = -0.38，95% CI = -0.72至-0.05，P = 0.025）。纳入研究间存在显著异质性（I² = 88.4%，P < 0.001）。亚组分析和荟萃回归均显示术后随访时间是潜在异质性来源。未发现有影响力的发表或显著发表偏倚。",
+          "limitations": "纳入研究间存在显著异质性；结论基于队列研究；需要进一步的前瞻性纵向研究，包括大规模随机对照试验来验证这些发现。",
+          "clinicalInterpretation": "减重手术与重度肥胖女性AMH水平显著下降相关，但这是观察性关联，不能改写为因果关系；其对卵巢储备的效应仍需前瞻性纵向研究和大规模随机对照试验验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "d4d07ebf14b2f48c9e3832a49a46feda9ebf1cbb83bdb3bb5b19eee11b31b5a9"
+      },
+      {
+        "id": "pmid:43181629",
+        "pmid": "43181629",
+        "doi": "10.1007/s12015-026-11268-5",
+        "title": "Ovarian Rejuvenation with Intraovarian PRP and MSC-Conditioned Medium in Diminished Ovarian Reserve: A Head-to-Head Phase I/II Randomized Trial.",
+        "abstract": "Diminished ovarian reserve (DOR) represents a therapeutic challenge in reproductive medicine. This Phase I/II randomized controlled trial evaluated the efficacy of intraovarian platelet-rich plasma (PRP), umbilical cord-derived mesenchymal stem cell-conditioned medium (UC-MSC- CM), and their combination in 44 DOR women. Participants were randomized into PRP, CM, PRP + CM, and control groups, with injections under transvaginal ultrasound guidance. Anti-Müllerian Hormone (AMH), Antral Follicle Count (AFC), Follicle-Stimulating Hormone (FSH), and Estradiol (E2) were assessed at baseline, weeks 2, 6, and 14, and reproductive outcomes were monitored for one year. AMH and AFC increased significantly in intervention groups (p ≤ 0.020 and p ≤ 0.001), FSH decreased in PRP (p = 0.008) and E2 increased in CM and PRP + CM (p ≤ 0.042). Oocyte count improved in PRP (p = 0.053), and embryo numbers and quality improved in intervention groups. Spontaneous pregnancies (n = 2 per group) and live births (total n = 5) occurred only in intervention groups, with higher but non-significant pregnancy rates. Miscarriages were confined to CM (p = 0.035), representing a potential safety signal despite the absence of procedure-related adverse events. No improvement was observed in controls.These preliminary findings suggest that PRP, CM, and PRP + CM may improve ovarian reserve and reproductive potential; however, the limited sample size (n = 11 per group) and absence of a sham control render reproductive outcomes exploratory and hypothesis-generating, and the study was underpowered to detect differences; larger, sham-controlled trials with adequate power are warranted before efficacy or synergy can be claimed.The trial registration number(TRN): IRCT20231230060569N2, Registration date: 30 December 2024.",
+        "journal": "Stem cell reviews and reports",
+        "authors": [
+          "Abolfazl Hosseinnataj",
+          "Alireza Farsinejad",
+          "Manizheh Habibpour",
+          "Marzieh Zamaniyan",
+          "Mohammad Reza Mahdavi",
+          "Roohollah Mirzaee Khalilabadi",
+          "Seyed Ehsan Enderami"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "activityAt": "2026-12-14T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181629/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "卵巢内PRP与MSC条件培养基用于卵巢储备功能减退的卵巢年轻化：一项头对头I/II期随机试验",
+          "researchQuestion": "评估卵巢内自体血小板富集血浆（PRP）、脐带来源间充质干细胞条件培养基（UC-MSC-CM）及其联合治疗对卵巢储备功能减退（DOR）女性的疗效。",
+          "studyDesign": "I/II期随机对照试验。",
+          "populationAndSample": "44例DOR女性，随机分为PRP组、CM组、PRP + CM组和对照组，每组n = 11。",
+          "methods": "在经阴道超声引导下进行卵巢内注射；在基线、第2周、第6周和第14周评估抗苗勒管激素（AMH）、窦卵泡计数（AFC）、卵泡刺激素（FSH）和雌二醇（E2），并监测生殖结局1年。",
+          "keyResults": "干预组AMH和AFC显著增加（p ≤ 0.020和p ≤ 0.001）；PRP组FSH下降（p = 0.008），CM组和PRP + CM组E2升高（p ≤ 0.042）。PRP组卵母细胞计数改善（p = 0.053），干预组胚胎数量和质量改善。自发性妊娠（每组n = 2）和活产（总计n = 5）仅发生于干预组，妊娠率较高但无统计学显著性。流产仅见于CM组（p = 0.035），尽管无操作相关不良事件，这代表潜在安全性信号。对照组未见改善。",
+          "limitations": "样本量有限（每组n = 11），缺乏假手术对照，研究把握度不足，生殖结局具有探索性和假设生成性质；在声称疗效或协同作用前，需要更大规模、假手术对照且把握度充分的研究。",
+          "clinicalInterpretation": "这些初步发现提示PRP、CM及PRP + CM可能改善卵巢储备和生殖潜力；但受样本量小、缺乏假手术对照和把握度不足限制，生殖结局应视为探索性和假设生成性，尚不能声称疗效或协同作用。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "82e40ef2d8d28da14f6d8293ac04d4b344806c62dd3cf34c018f8cf568affbfb"
+      },
+      {
+        "id": "pmid:43181754",
+        "pmid": "43181754",
+        "doi": "10.1186/s12905-026-04913-1",
+        "title": "Uptake of cervical cancer screening and associated factors among women of childbearing age - evidence from a cross-sectional survey in northern Ghana.",
+        "abstract": "BACKGROUND: Cervical cancer is a public health concern globally and particularly in sub-Saharan Africa. Early detection is critical for a successful treatment.\nOBJECTIVE: This study assessed the uptake of cervical cancer screening and its associated factors among women in a deprived district of northern Ghana.\nMETHODOLOGY: The study used a facility-based cross-sectional design, where we randomly sampled women aged 18 to 49 years from proportionately allocated sample sizes across five health facilities after clustering. Our study used structured tools designed using Google forms and collected data over two months in 2023. We analyzed the data using the Statistical Package for Social Sciences version 20, summarized the descriptive statistics into percentages, and analyzed the factors of association between cervical cancer screening uptake and selected independent variables using logistic regression model (p < 0.05).\nRESULTS: There was a 97.9% (n = 291) response rate. Of the total respondents, 178(61.5%) were married, 171(58.7%) were employed, while 233(80.1%) had tertiary education. The results showed that 17% of the study participants had undergone at least one cervical cancer screening. Aged 25-34; aOR: 1.24 (95% CI:1.06,3.35), p = 0.006 and 35-44; aOR: 1.81 (95% CI: 1.28, 4.32), p = 0.003 were more likely to undergo cervical cancer screening as compared to those aged 15-24. Unemployed women were 0.08 times likely to undergo cervical cancer screening; aOR: 0.08 (95% CI: 0.02, 0.42), p = 0.003. Additionally, knowing the location of screening centres increased the odds of screening uptake by 7.17 times; aOR: 7.17 (95% CI: 2.03, 9.33), p = 0.002.\nCONCLUSION: Cervical cancer screening uptake was low in the study setting. Age, employment, and treatment centre knowledge were associated with the odds of cervical cancer screening uptake.",
+        "journal": "BMC women's health",
+        "authors": [
+          "John Azaare",
+          "Kasim Abdulai",
+          "Mariam Kubanue Danah",
+          "Mark Bigool",
+          "Martin A Sumbo"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-21T00:00:00.000Z",
+        "activityAt": "2026-12-14T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181754/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "育龄女性宫颈癌筛查 uptake 及相关因素——来自加纳北部一项横断面调查的证据",
+          "researchQuestion": "评估加纳北部一个贫困地区女性宫颈癌筛查的 uptake 及其相关因素。",
+          "studyDesign": "基于医疗机构的横断面调查；在整群后按比例分配样本量，从5所医疗机构随机抽取18至49岁女性；使用基于Google表单设计的结构化工具，于2023年收集数据两个月；使用SPSS version 20分析，采用百分比总结描述性统计，并使用logistic回归分析筛查 uptake 与选定自变量之间的关联（p < 0.05）。",
+          "populationAndSample": "应答率为97.9%（n = 291）。总应答者中，178人（61.5%）已婚，171人（58.7%）就业，233人（80.1%）接受过高等教育。",
+          "methods": "基于医疗机构的横断面设计；整群后按比例分配样本量，从5所医疗机构随机抽取18至49岁女性；使用结构化Google表单工具，2023年收集数据两个月；采用SPSS version 20进行描述性统计和logistic回归分析（p < 0.05）。",
+          "keyResults": "17%的研究参与者至少接受过一次宫颈癌筛查。与15-24岁相比，25-34岁（aOR: 1.24；95% CI: 1.06,3.35；p = 0.006）和35-44岁（aOR: 1.81；95% CI: 1.28,4.32；p = 0.003）更可能接受宫颈癌筛查。失业女性接受宫颈癌筛查的似然为0.08倍（aOR: 0.08；95% CI: 0.02,0.42；p = 0.003）。知道筛查中心位置使筛查 uptake 的比值增加7.17倍（aOR: 7.17；95% CI: 2.03,9.33；p = 0.002）。",
+          "limitations": "摘要未报告明确的局限性；该研究为基于医疗机构的横断面设计。",
+          "clinicalInterpretation": "该研究场景中宫颈癌筛查 uptake 较低；年龄、就业状况和治疗中心位置知识与此筛查 uptake 的比值相关。作为横断面研究，这些关联不能解读为因果关系，也不能改写为临床指令或指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "1098df85712fe852e498a6c3a66d66dca01e95220de5bb0dfd961a5c187bd33a"
+      },
+      {
+        "id": "pmid:43181762",
+        "pmid": "43181762",
+        "doi": "10.1186/s12905-026-04891-4",
+        "title": "Giant uterine fibroid with pseudoaneurysm and intrauterine rupture: a rare life-threatening emergency.",
+        "abstract": "BACKGROUND: Uterine fibroids are common benign tumors, yet their potential for life-threatening vascular complications is exceedingly rare. This report details an exceptional case of hemorrhagic shock caused by a ruptured pseudoaneurysm arising from the stalk of a giant pedunculated uterine fibroid.\nCASE PRESENTATION: A 45-year-old premenopausal woman presented with painless vaginal bleeding culminating in hemorrhagic shock (hemoglobin 57 g/L). Pelvic imaging revealed a 25 cm pedunculated fibroid originating from the lower uterine segment. Computed tomography angiography (CTA) identified a critical finding: a 2.0 × 1.5 cm pseudoaneurysm at the stalk base, supplied by aberrant hypertrophied uterine arteries and showing evidence of rupture. Emergency hysterectomy confirmed a bleeding pseudoaneurysm at the fibroid's peduncle. Histopathology confirmed a benign, degenerated leiomyoma and a pseudoaneurysmal cavity devoid of endothelial lining, consistent with a pseudoaneurysm.\nCONCLUSION: This case illustrates that large pedunculated uterine fibroids, while typically benign, can rarely develop stalk-based pseudoaneurysms leading to catastrophic hemorrhage. In patients presenting with a pedunculated pelvic mass and acute symptoms, prompt CTA evaluation for vascular anomalies is crucial. Early recognition and immediate surgical or interventional radiological management are vital to prevent life-threatening outcomes.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Guirong Qin",
+          "Juntao Feng",
+          "Xiaomei Qin"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-23T00:00:00.000Z",
+        "activityAt": "2026-12-14T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181762/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "巨大子宫肌瘤伴假性动脉瘤及宫内破裂：一种罕见危及生命的急症",
+          "researchQuestion": "报告一例巨大带蒂子宫肌瘤茎部假性动脉瘤破裂导致失血性休克的罕见病例。",
+          "studyDesign": "病例报告。",
+          "populationAndSample": "一名45岁绝经前女性，表现为无痛性阴道出血并进展为失血性休克（血红蛋白57 g/L）。",
+          "methods": "盆腔影像学检查、计算机断层扫描血管造影（CTA）、急诊子宫切除术及组织病理学检查。",
+          "keyResults": "盆腔影像显示一个起源于子宫下段的25 cm带蒂肌瘤。CTA发现关键征象：茎部基底部有一个2.0 × 1.5 cm假性动脉瘤，由异常增粗的子宫动脉供血，并显示破裂证据。急诊子宫切除术证实肌瘤蒂部有出血性假性动脉瘤。组织病理学证实为良性、退变性平滑肌瘤，并见无内皮衬里的假性动脉瘤腔，符合假性动脉瘤。",
+          "limitations": "单病例报告；摘要未报告其他局限性。",
+          "clinicalInterpretation": "该病例提示，大型带蒂子宫肌瘤虽然通常为良性，但罕见情况下可发生茎部假性动脉瘤并导致灾难性出血。对于表现为带蒂盆腔肿块且伴有急性症状的患者，应及时通过CTA评估血管异常；早期识别并及时进行手术或介入放射学处理对于预防危及生命的结局至关重要。该结论来自单病例报告，不能改写为指南或普遍临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "9c31e22477a8a6a1b6910c3b8cc59608687e00dbbdb25705f6373c8e87004fde"
+      }
+    ]
+  }
+}
