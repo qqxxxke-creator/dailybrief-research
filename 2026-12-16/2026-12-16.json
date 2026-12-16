@@ -1,0 +1,286 @@
+{
+  "hero_headline": "脐带挤血对需复苏新生儿未见死亡或脑损伤明确获益",
+  "daily_overview": "今日可用的妇产科专业更新有限，仅有一条国际研究动态：对出生后需立即复苏的新生儿，脐带挤血在降低死亡或脑损伤方面未见明确获益，提示产房脐带管理决策仍需更多证据。指南与共识、手术前沿方面暂无合格新增内容。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [
+    {
+      "title": "Umbilical cord milking shows no clear benefit against death or brain injury in newborns needing resuscitation",
+      "url": "https://medicalxpress.com/news/2026-12-umbilical-cord-benefit-death-brain.html",
+      "source": "Medical Xpress Obstetrics & Gynecology",
+      "summary": "媒体报道一项研究提示：对出生后需立即复苏的新生儿，脐带挤血在降低死亡或脑损伤方面未见明确获益，医生需在即刻断脐与挤血之间快速抉择。原文未提供试验设计、样本量与效应量，结论外推应谨慎。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "需复苏新生儿的脐带管理证据仍不确定，临床决策宜结合现有指南与团队经验。",
+  "keywords": [
+    "脐带挤血",
+    "新生儿复苏",
+    "延迟断脐",
+    "产房管理",
+    "新生儿脑损伤",
+    "母胎医学"
+  ],
+  "research": {
+    "generatedAt": "2026-12-16T01:31:06.917Z",
+    "dataAsOf": "2026-12-16T01:31:06.917Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及识别无家可归者癌症筛查障碍：一项系统综述、基因代理的抗高血压药物靶点抑制、子痫前期与出生体重：一项两样本孟德尔随机化研究、免疫检查点抑制剂在宫颈癌中的应用：当前证据、不断演变的治疗范式与序贯策略。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43188096",
+        "pmid": "43188096",
+        "doi": "10.1186/s12889-026-29590-5",
+        "title": "Identifying barriers to cancer screening among people experiencing homelessness: a systematic review.",
+        "abstract": "BACKGROUND: People experiencing homelessness (PEH) face significant health disparities including higher morbidity from chronic diseases such as cancer. Despite the availability of screening programs for breast, colorectal, lung, and cervical cancers, screening availability and participation among PEH remains low. The impact of cancer screening is profound, with the ability of early detection to improve treatment prognoses, reducing the burden of cancer-related complications. Our review aims to assess current screening rates for PEH globally and identify barriers impacting their uptake.\nMETHODS: A literature search was conducted using Medline, Embase, and Scopus databases to search terms related to homelessness and cancer screening. Records were managed in Covidence and screened independently by two reviewers at both the title/abstract and full text stages. Inclusion criteria was as follows: studies must focus on PEH at the time of data collection or clinical encounter and discuss at least one of the cancer screening programs of interest (lung, colorectal, cervical, or breast). Each eligible study was independently extracted by two reviewers using a standardized data extraction template. Risk of bias was assessed using the appropriate Joanna Briggs Institute critical appraisal tool. Due to heterogeneity in study designs and outcomes, findings were summarized using a narrative synthesis.\nRESULTS: Our findings, across 36 papers, indicated cancer screening rates for PEH were typically below 60%, other than three outliers which reported higher rates of cervical cancer screening uptake. We identified multiple intersecting barriers that impacted screening utilization. Patient level barriers included: competing priorities, fear/anxiety about diagnosis, and transportation. Provider level barriers encompassed: communication gaps and poor patient-provider relationships. Finally, system level barriers were identified which related to health literacy, access to services, and healthcare system navigation.\nCONCLUSION: Cancer screening disparities among PEH are shaped by interacting patient, provider, and system level barriers. These findings suggest that improving screening uptake requires more than making screening available; interventions must also address the practical, relational and structural barriers that prevent PEH from accessing preventative care.",
+        "journal": "BMC public health",
+        "authors": [
+          "Abe Oudshoorn",
+          "Alyssa Fryer",
+          "Katie Allen",
+          "Maia Gill"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-09-25T00:00:00.000Z",
+        "activityAt": "2026-12-15T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43188096/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "识别无家可归者癌症筛查障碍：一项系统综述",
+          "researchQuestion": "评估全球无家可归者（PEH）当前的癌症筛查率，并识别影响其筛查利用的障碍。",
+          "studyDesign": "系统综述，采用叙事综合。",
+          "populationAndSample": "纳入研究需聚焦数据收集或临床就诊时的无家可归者，并讨论至少一种关注的癌症筛查项目（肺癌、结直肠癌、宫颈癌或乳腺癌）；最终纳入36篇论文。",
+          "methods": "检索Medline、Embase和Scopus中与无家可归和癌症筛查相关的文献；使用Covidence管理记录，由两名审稿人在标题/摘要和全文阶段独立筛选；每项符合条件的研究由两名审稿人使用标准化数据提取模板独立提取；使用相应的Joanna Briggs Institute批判性评价工具评估偏倚风险；因研究设计和结局异质性，采用叙事综合总结结果。",
+          "keyResults": "36篇论文显示，无家可归者的癌症筛查率通常低于60%，但有三项例外报告了较高的宫颈癌筛查率。识别出多重交叉障碍：患者层面包括优先事项竞争、对诊断的恐惧/焦虑和交通；医疗服务提供者层面包括沟通差距和不良医患关系；系统层面包括健康素养、服务可及性和医疗系统导航。",
+          "limitations": "摘要未报告明确的局限性；提及因研究设计和结局存在异质性而采用叙事综合。",
+          "clinicalInterpretation": "结果提示无家可归者的癌症筛查差异由患者、提供者和系统层面相互作用障碍共同塑造。改善筛查利用不仅需要提供筛查服务，还需处理阻碍其获得预防性照护的实际、关系和结构性障碍。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "575091621d86a21a37411dd1486d2517107ef7a5bf57a815ea86366df7ee9b33"
+      },
+      {
+        "id": "pmid:43190411",
+        "pmid": "43190411",
+        "doi": "10.1111/1471-0528.70399",
+        "title": "Genetically Proxied Inhibition of Antihypertensive Drug Targets, Preeclampsia and Birth Weight: A Two-Sample Mendelian Randomization Study.",
+        "abstract": "OBJECTIVE: To assess whether naturally occurring genetic variation in the genes encoding the targets of beta blockers (BB) and calcium-channel blockers (CCB), which mimics the effect of these drugs, influences preeclampsia (PE) risk and fetal outcomes.\nDESIGN: Two-sample drug-target Mendelian randomization (MR) study.\nSETTING: Genome-wide association study (GWAS) datasets of predominantly European ancestry.\nPOPULATION OR SAMPLE: International, multi-centre PE (16 349 cases; 595 135 controls), and birth weight (n≈298 142) cohorts.\nMETHODS: Genetic instruments were constructed from genome-wide significant, uncorrelated variants within predefined drug target windows for systolic blood pressure (SBP), alongside a genome-wide SBP instrument. Effects were estimated per 5 mmHg lower SBP. Multiple testing was controlled using the Benjamini-Hochberg method.\nMAIN OUTCOME MEASURES: Risk of PE, maternal and fetal genetic components of birth weight, and gestational age (GA).\nRESULTS: Genetically proxied SBP lowering was associated with reduced PE risk and modest increases in birth weight and GA. BB target inhibition (ADRB1) showed no clear reduction in PE risk (OR 0.62 [0.25 to 1.51]) but was associated with lower birth weight, primarily via fetal genetic effects (β -0.30 [-0.43 to -0.18]). CCB target inhibition was associated with lower PE risk (OR 0.77 [0.69 to 0.86]) without evidence of difference in birth weight (β -0.01 [-0.04 to 0.01]). Sensitivity analyses were consistent.\nCONCLUSIONS: Genetic evidence suggests that lowering SBP via BB pathways might reduce birth weight with no clear preeclampsia benefit, whereas via CCB might reduce preeclampsia risk with no detrimental birth weight effects. These hypothesis-generating findings should be taken forward to randomized trials.",
+        "journal": "BJOG : an international journal of obstetrics and gynaecology",
+        "authors": [
+          "Alec P Morley",
+          "Antonio de Marvao",
+          "Buu Truong",
+          "Catherine Williamson",
+          "Eleanor M F Richards",
+          "James S Ware",
+          "Julia Zöllner",
+          "Kypros Nicolaides",
+          "Maddalena Ardissino",
+          "Maddalena Ardissino, \nAlec P. Morley, \nEleanor M. F. Richards, \nJulia Zöllner, \nBuu Truong, \nCatherine Williamson, \nMichael C. Honigberg, \nJames S. Ware, \nKypros Nicolaides, \nAntonio de Marvao",
+          "Michael C Honigberg"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-15T10:21:52.000Z",
+        "activityAt": "2026-12-15T10:21:52.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190411/",
+        "sourceKinds": [
+          "journal-rss",
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "基因代理的抗高血压药物靶点抑制、子痫前期与出生体重：一项两样本孟德尔随机化研究",
+          "researchQuestion": "评估编码β受体阻滞剂（BB）和钙通道阻滞剂（CCB）靶点的基因中自然发生的遗传变异（模拟这些药物效应）是否影响子痫前期（PE）风险和胎儿结局。",
+          "studyDesign": "两样本药物靶点孟德尔随机化（MR）研究。",
+          "populationAndSample": "主要来自欧洲血统的全基因组关联研究（GWAS）数据集；国际多中心PE队列（16,349例病例；595,135例对照）和出生体重队列（n≈298,142）。",
+          "methods": "在预先设定的收缩压（SBP）药物靶点窗口内，基于全基因组显著且不相关的变异构建遗传工具变量，并同时使用全基因组SBP工具变量；效应按SBP降低5 mmHg估计；使用Benjamini-Hochberg方法控制多重检验。主要结局为PE风险、出生体重的母源和胎儿遗传成分以及胎龄（GA）。",
+          "keyResults": "基因代理的SBP降低与PE风险降低以及出生体重和GA轻度增加相关。BB靶点抑制（ADRB1）未显示明确的PE风险降低（OR 0.62 [0.25至1.51]），但与较低出生体重相关，主要经由胎儿遗传效应（β -0.30 [-0.43至-0.18]）。CCB靶点抑制与较低PE风险相关（OR 0.77 [0.69至0.86]），无出生体重差异的证据（β -0.01 [-0.04至0.01]）。敏感性分析结果一致。",
+          "limitations": "摘要未报告明确局限性；作者称这些发现为假设生成性，应进一步开展随机试验。",
+          "clinicalInterpretation": "遗传证据提示，通过BB通路降低SBP可能降低出生体重，但无明确PE获益；通过CCB通路可能降低PE风险，且未显示对出生体重的不利影响。这些发现属于假设生成性证据，不能直接作为临床用药指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "381d58c83fbe8ea9ee3b5b8fab751b7df2985ca1e9472bc877974df045158814"
+      },
+      {
+        "id": "pmid:43187968",
+        "pmid": "43187968",
+        "doi": "10.1080/14656566.2026.2778818",
+        "title": "Immune checkpoint inhibitors in cervical cancer: current evidence, evolving treatment paradigms and sequencing strategies.",
+        "abstract": "INTRODUCTION: Immune checkpoint inhibitors (ICIs) have transformed the treatment of cervical cancer (CC), progressing from later-line therapy for recurrent or metastatic disease to first-line systemic treatment and curative-intent chemoradiotherapy. Their use across multiple disease settings has created new challenges regarding subsequent treatment selection and sequencing.\nAREAS COVERED: This narrative review synthesizes clinical evidence for ICIs across the CC treatment continuum, including neoadjuvant therapy, definitive chemoradiotherapy and systemic treatment of persistent, recurrent, or metastatic disease. Phase II-III and selected phase I trials were identified through searches of ClinicalTrials.gov and the European Union Clinical Trials Register between 1 July 2026 and 31 July 2026, and interpreted in the light of contemporary international guidelines. Emerging checkpoint targets and combination strategies are also discussed.\nEXPERT OPINION: Earlier integration of ICIs is changing the principal sequencing question from when to introduce immunotherapy to how prior ICI exposure should influence subsequent treatment. Evidence for ICI rechallenge, switching, or dual-checkpoint blockade after previous ICI therapy remains limited. Future trials should specifically address post-ICI disease, incorporate prior ICI exposure into study design, and develop biomarkers capable of guiding ICI reuse versus transition to alternative therapeutic classes.",
+        "journal": "Expert opinion on pharmacotherapy",
+        "authors": [
+          "Karolina Górniak",
+          "Mirosława Püsküllüoğlu",
+          "Paweł Blecharz",
+          "Radosław Łupkowski",
+          "Renata Pacholczak-Madej"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "activityAt": "2026-12-15T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43187968/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "免疫检查点抑制剂在宫颈癌中的应用：当前证据、不断演变的治疗范式与序贯策略",
+          "researchQuestion": "综合免疫检查点抑制剂（ICIs）在宫颈癌（CC）治疗全过程中的临床证据，并讨论不断变化的治疗排序和后续治疗选择挑战。",
+          "studyDesign": "叙述性综述。",
+          "populationAndSample": "摘要未报告具体样本；覆盖宫颈癌的新辅助治疗、根治性放化疗以及持续性、复发性或转移性疾病的系统治疗。",
+          "methods": "通过检索ClinicalTrials.gov和欧盟临床试验注册库（2026年7月1日至2026年7月31日）识别II-III期和部分I期试验，并结合当代国际指南进行解读；同时讨论新兴检查点靶点和联合策略。",
+          "keyResults": "ICIs已改变宫颈癌治疗，从复发或转移性疾病的后期治疗推进至一线系统治疗和根治性放化疗。ICIs在多种疾病阶段的应用带来了后续治疗选择和序贯安排的新挑战；既往ICI治疗后再次挑战、转换或双检查点阻断的证据仍有限。未来试验应专门关注ICI后疾病、将既往ICI暴露纳入研究设计，并开发可指导ICI再用或转换至其他治疗类别的生物标志物。",
+          "limitations": "为叙述性综述；摘要明确指出既往ICI治疗后再次挑战、转换或双检查点阻断的证据仍有限。",
+          "clinicalInterpretation": "随着ICIs更早整合，核心序贯问题正从何时引入免疫治疗转向既往ICI暴露应如何影响后续治疗。该综述提示需进一步研究ICI后疾病和生物标志物指导的治疗选择，但摘要未提供可直接转化为临床指令的结论。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "078bea81917a93381f7279b8d5ece3284e6ec951c642e2e9ab7dcdd642e0b828"
+      },
+      {
+        "id": "pmid:43188045",
+        "pmid": "43188045",
+        "doi": "10.1186/s12884-026-09995-1",
+        "title": "Construction of a predictive model for gestational diabetes based on routine clinical indicators in early pregnancy: a three-hospital retrospective development study in Urumqi, China.",
+        "abstract": "BACKGROUND: Gestational diabetes mellitus (GDM) is a common metabolic disorder during pregnancy and is associated with adverse maternal and neonatal outcomes. Early identification of high-risk individuals is crucial for timely intervention.\nMETHODS: This retrospective study was conducted in three hospitals located in the same area of China (Urumqi, Xinjiang), covering 1,391 pregnant women from these three hospitals during the period from January 2024 to June 2025. Data were collected at the first prenatal visit (gestational age <14 weeks). Nine machine learning algorithms were developed and compared. The performance of the models was evaluated through multiple indicators, including the area under the receiver operating characteristic curve (AUC) and the F 1 -score, etc. Calibration curves were plotted to evaluate the consistency between predicted probabilities and observed outcomes, and decision curve analysis (DCA) was performed to assess the clinical net benefit of each model. Model interpretability was achieved using Shapley Additive exPlanations (SHAP), and an online prediction tool was constructed using the R Shiny framework.\nRESULTS: Among the nine models, the adaptive boosting (AdaBoost) performed well, with an AUC of 0.744 (95% percentile interval: 0.703-0.762), a sensitivity of 0.790, and an F 1 -score of 0.511. Calibration curves and decision curve analysis indicated acceptable calibration and favorable clinical net benefit. The SHAP analysis indicate that pre-pregnancy body mass index (BMI), fasting plasma glucose (FPG), creatinine (Cr), white blood cell count (WBC), and the triglyceride-glucose (TyG) index were important predictors. To facilitate clinical application, an online interactive prediction tool was developed ( https://earlygdm.shinyapps.io/workrun28/ ).\nCONCLUSIONS: The AdaBoost model demonstrated moderate discriminative ability (AUC 0.744) for early GDM risk stratification, with acceptable calibration and clinical net benefit. The results indicate that this model may have potential value as an auxiliary tool for risk screening. The online prediction tool based on this model is helpful for individualized risk assessment, but external validation is required before any clinical application.",
+        "journal": "BMC pregnancy and childbirth",
+        "authors": [
+          "Cheng Li",
+          "Congcong Han",
+          "Feifei Li",
+          "Lei Wang",
+          "Liping Zhang",
+          "Qin Xu",
+          "Yuxia Zhang",
+          "Ziyu Wang"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-25T00:00:00.000Z",
+        "activityAt": "2026-12-15T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43188045/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "基于早孕期常规临床指标构建妊娠期糖尿病预测模型：中国乌鲁木齐三院回顾性开发研究",
+          "researchQuestion": "基于早孕期常规临床指标构建并评估妊娠期糖尿病（GDM）预测模型。",
+          "studyDesign": "三中心回顾性模型开发研究。",
+          "populationAndSample": "中国新疆乌鲁木齐同一地区的三家医院，2024年1月至2025年6月期间共1,391名孕妇；数据于首次产前检查时收集（孕龄<14周）。",
+          "methods": "开发并比较九种机器学习算法；使用受试者工作特征曲线下面积（AUC）、F1分数等多项指标评价模型性能；绘制校准曲线评估预测概率与观察结局的一致性；进行决策曲线分析（DCA）评估各模型的临床净获益；使用Shapley Additive exPlanations（SHAP）解释模型，并使用R Shiny框架构建在线预测工具。",
+          "keyResults": "九种模型中，自适应提升（AdaBoost）表现良好，AUC为0.744（95%百分位区间：0.703-0.762），敏感度为0.790，F1分数为0.511。校准曲线和决策曲线分析提示校准可接受且具有有利的临床净获益。SHAP分析显示孕前体重指数（BMI）、空腹血糖（FPG）、肌酐（Cr）、白细胞计数（WBC）和甘油三酯-葡萄糖（TyG）指数是重要预测因子。已开发在线交互式预测工具：https://earlygdm.shinyapps.io/workrun28/。",
+          "limitations": "摘要指出该模型需在临床应用前进行外部验证；研究为回顾性、三家医院且位于同一地区。",
+          "clinicalInterpretation": "AdaBoost模型对早期GDM风险分层表现出中等区分能力（AUC 0.744），校准可接受且具有临床净获益，可能作为风险筛查的辅助工具，并有助于个体化风险评估；但摘要强调临床应用前仍需外部验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "56d3f2dfd499d319f45add07b22d2e2d894c6937883851b8fde0cf1a84aaa3b4"
+      },
+      {
+        "id": "pmid:43188135",
+        "pmid": "43188135",
+        "doi": "10.1186/s12906-026-05589-8",
+        "title": "Targeting IL-10-mediated JAK-STAT signaling in cervical cancer: integrative network pharmacology, molecular docking, and experimental validation of Zerumbone.",
+        "abstract": "This study investigated the potential interaction between zerumbone (ZER) and interleukin-10 (IL-10) using molecular docking and molecular dynamics (MD) simulations. Computational analyses suggested a stable association of ZER with a functionally relevant region of IL-10. Gene Ontology (GO) and pathway enrichment analyses using STRING and KEGG identified IL-10's primary involvement in the JAK-STAT signaling pathway, which regulates immune system homeostasis, inflammation, and cellular life. Zerumbone treatment was associated with reduced IL-10 levels and modulation of downstream signaling-associated markers, including Cyclin D1 and Bcl-xL. Cell-based assays have also corroborated dose-dependent modulation of IL-10 release in HeLa cells. There was a decrease in IL-10 concentration from 70.81 pg/mL at 1 µM to 6.32 pg/mL at 40 µM of ZER. The observed suppression of IL-10 and its target genes suggests that ZER modulates the apoptotic and proliferative signaling pathways, resulting in strong anticancer activity via the IL-10 pathway.",
+        "journal": "BMC complementary medicine and therapies",
+        "authors": [
+          "Chingakham Brajakishor Singh",
+          "Khumukcham Nongalleima",
+          "Ningombam Swapana",
+          "Ningthoujam Indrajit Singh",
+          "Salam Pradeep Singh",
+          "Thangjam Davis Singh",
+          "Thiyam Ramsing Singh",
+          "Wahengbam Kabita Chanu"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-24T00:00:00.000Z",
+        "activityAt": "2026-12-15T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43188135/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "靶向宫颈癌中IL-10介导的JAK-STAT信号：Zerumbone的网络药理学、分子对接与实验验证整合研究",
+          "researchQuestion": "探讨Zerumbone（ZER）与白细胞介素-10（IL-10）的潜在相互作用及其对IL-10相关信号和宫颈癌细胞的影响。",
+          "studyDesign": "整合性临床前研究，包括网络药理学、分子对接、分子动力学（MD）模拟、通路富集分析和HeLa细胞实验验证。",
+          "populationAndSample": "非临床人群；计算分析及HeLa细胞实验。摘要未报告具体细胞实验样本量。",
+          "methods": "使用分子对接和MD模拟分析ZER与IL-10的潜在相互作用；使用STRING和KEGG进行基因本体（GO）和通路富集分析；在HeLa细胞中检测ZER处理对IL-10释放及下游信号相关标志物Cyclin D1和Bcl-xL的调节。",
+          "keyResults": "计算分析提示ZER与IL-10功能相关区域存在稳定结合。GO和通路富集分析显示IL-10主要参与JAK-STAT信号通路，该通路调节免疫系统稳态、炎症和细胞生命活动。ZER处理与IL-10水平降低及下游信号相关标志物Cyclin D1和Bcl-xL的调节相关；HeLa细胞实验支持ZER对IL-10释放的剂量依赖性调节，IL-10浓度从1 µM ZER时的70.81 pg/mL下降至40 µM时的6.32 pg/mL。摘要称观察到的IL-10及其靶基因抑制提示ZER调节凋亡和增殖信号通路，并经由IL-10通路产生较强抗癌活性。",
+          "limitations": "摘要未报告明确局限性；证据来自计算分析和HeLa细胞实验，摘要未报告临床或体内验证。",
+          "clinicalInterpretation": "该临床前研究提示ZER可能与IL-10/JAK-STAT相关信号相互作用，并在HeLa细胞中与IL-10释放降低及凋亡/增殖相关标志物调节相关。上述发现不能直接推及宫颈癌患者的临床疗效，仍需进一步验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "f5be7b7a8613b9eab721609f58826c3007247b5a4f7ee0e633bc6dd155fde648"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "articles": [
+    {
+      "sourceId": "medical-xpress-obgyn",
+      "title": "Umbilical cord milking shows no clear benefit against death or brain injury in newborns needing resuscitation",
+      "url": "https://medicalxpress.com/news/2026-12-umbilical-cord-benefit-death-brain.html",
+      "excerpt": "When a baby is born in need of immediate resuscitation, doctors face a split-second decision: Do they cut the umbilical cord immediately, or \"milk\" the cord to transfer additional blood from the mother's placenta to the baby before beginning resuscitation? This simple procedure may increase the baby",
+      "publishedAt": "2026-12-10T20:00:09.000Z",
+      "category": "politics",
+      "source": "Medical Xpress Obstetrics & Gynecology",
+      "summary": "内容讨论新生儿出生后需立即复苏时，是立即断脐还是进行脐带挤血；现有结果显示，脐带挤血在降低死亡或脑损伤方面未见明确获益。",
+      "reviewStatus": "accepted",
+      "lowPriority": false
+    }
+  ]
+}
