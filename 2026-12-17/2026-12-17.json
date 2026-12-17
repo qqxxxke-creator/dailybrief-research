@@ -1,0 +1,288 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-17T00:52:42.620Z",
+    "dataAsOf": "2026-12-17T00:52:42.620Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及布洛芬与产后血压：重新审视妊娠期高血压疾病中的安全性——系统评价与荟萃分析、育龄期乳腺癌女性在整个癌症轨迹中的生育相关担忧：时间模式与关系情境的定性元综合、开发针对子宫内膜异位症相关性痛苦的移动应用“Odeya”：多阶段形成性定性研究。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43193920",
+        "pmid": "43193920",
+        "doi": "10.1186/s12884-026-10132-1",
+        "title": "Ibuprofen and postpartum blood pressure: revisiting safety in hypertensive disorders of pregnancy - a systematic review and meta-analysis.",
+        "abstract": "INTRODUCTION: Hypertensive disorders of pregnancy (HDP) are major contributors to maternal morbidity and mortality. Ibuprofen, widely used for postpartum analgesia, remains controversial in HDP because of potential hypertensive effects, with evidence of \"very low\" certainty supporting its safe use in HDP.\nMETHODS: We conducted a systematic review and meta-analysis in accordance with PRISMA 2020 guidelines (PROSPERO: CRD420251028963). We included clinical trials and observational studies assessing ibuprofen in postpartum women with HDP that reported systolic blood pressure (SBP), diastolic blood pressure (DBP), or mean arterial pressure (MAP). Database searches were conducted from inception to August 2026. Random-effects models were used, and heterogeneity was assessed using I² statistics. The certainty of evidence was graded using GRADE.\nRESULTS: Nine studies (N = 916) met the inclusion criteria. Of these, five randomized controlled trials (n = 421) were quantitatively synthesized in the meta-analysis. The remaining four studies: two RCTs and two observational studies are reported narratively (n = 495). Compared with controls (mainly acetaminophen), ibuprofen showed no significant effect on SBP (MD 1.99 mmHg, 95% CI -3.28 to 7.27; I² = 15.3%). Similarly, no significant effect was observed for DBP (MD 17.15 mmHg, 95% CI -12.24 to 46.54; I² = 98.6%). After sensitivity analysis excluding Mauwloudi et al., [1], heterogeneity resolved to I² = 0% and the estimate narrowed to 2.14 mmHg (95% CI -2.13 to 6.41). Descriptive single-arm analyses showed a pooled post-intervention MAP of 95.63 mmHg (95% CI 93.13 to 98.13; I² = 74.2%). Evidence regarding uncommon maternal adverse events, renal outcomes, gastrointestinal complications, and neonatal safety remained limited. The certainty of evidence was moderate for the SBP comparative estimate, but low for the DBP comparative estimate; a post-hoc sensitivity analysis excluding an internally inconsistent trial yielded a moderate-certainty estimate. All single-arm descriptive estimates (SBP, DBP, MAP) were graded very low certainty.\nCONCLUSION: Current evidence does not show a clear increase in the risk of postpartum hypertension associated with ibuprofen use in women with HDP; however, these findings represent the best available estimate and should be interpreted with caution given existing limitations and uncertainty.",
+        "journal": "BMC pregnancy and childbirth",
+        "authors": [
+          "Adham Ahmed Taher",
+          "Ahmed Khaled Helal",
+          "Ahmed Yehia Hanafy",
+          "Ahmed Yossry Abdelhakim",
+          "Athanasios Osama Fawzy",
+          "Ibrahem Youssef Gaber",
+          "Omnia Azmy Nabeh",
+          "Taha Nabil Hmizi"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "activityAt": "2026-12-16T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193920/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "布洛芬与产后血压：重新审视妊娠期高血压疾病中的安全性——系统评价与荟萃分析",
+          "researchQuestion": "在妊娠期高血压疾病（HDP）产后女性中，布洛芬对收缩压（SBP）、舒张压（DBP）或平均动脉压（MAP）有何影响，其安全性证据如何？",
+          "studyDesign": "系统评价与荟萃分析，遵循PRISMA 2020指南，PROSPERO注册号CRD420251028963。",
+          "populationAndSample": "纳入评估HDP产后女性使用布洛芬并报告SBP、DBP或MAP的临床试验和观察性研究。共纳入9项研究（N=916）；其中5项随机对照试验（n=421）进入定量荟萃分析，其余4项研究（2项RCT和2项观察性研究，n=495）进行叙述性报告。",
+          "methods": "检索数据库从建库至2026年8月。采用随机效应模型，使用I²统计量评估异质性，并使用GRADE对证据确定性分级。",
+          "keyResults": "与对照（主要为对乙酰氨基酚）相比，布洛芬对SBP无显著影响（MD 1.99 mmHg，95% CI -3.28至7.27；I²=15.3%）；对DBP亦无显著影响（MD 17.15 mmHg，95% CI -12.24至46.54；I²=98.6%）。排除Mauwloudi等的研究后，敏感性分析显示异质性降至I²=0%，估计值收窄至2.14 mmHg（95% CI -2.13至6.41）。描述性单臂分析显示干预后汇总MAP为95.63 mmHg（95% CI 93.13至98.13；I²=74.2%）。关于不常见母体不良事件、肾脏结局、胃肠道并发症和新生儿安全性的证据仍有限。SBP比较估计的证据确定性为中等，DBP比较估计为低；排除一项内部不一致试验的事后敏感性分析产生了一个中等确定性估计。所有单臂描述性估计（SBP、DBP、MAP）均为极低确定性。",
+          "limitations": "DBP分析异质性很高（I²=98.6%）；不常见母体不良事件、肾脏结局、胃肠道并发症和新生儿安全性的证据有限；DBP比较估计和单臂描述性估计的确定性低至极低；作者强调现有局限性和不确定性，需谨慎解读。其他局限性摘要未报告。",
+          "clinicalInterpretation": "该分析未显示HDP女性产后使用布洛芬与产后高血压风险明确增加相关，但作者强调这只是现有最佳估计，鉴于局限性和不确定性应谨慎解读；不能据此改写为临床指南或指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "b8ff55ea25ff40e3c38f22297e44c004ac836a72c5d2179a97a8275e2ce3e89e"
+      },
+      {
+        "id": "pmid:43195427",
+        "pmid": "43195427",
+        "doi": "10.3389/fpubh.2026.1943719",
+        "title": "Reproductive concerns across the cancer trajectory in reproductive-age women with breast cancer: a qualitative meta-synthesis of temporal patterns and relational contexts.",
+        "abstract": "BACKGROUND: Women diagnosed with breast cancer during their reproductive years may experience concerns about fertility, future parenthood, and treatment-related reproductive risks. These concerns are shaped by clinical circumstances, reproductive priorities, intimate relationships, family expectations, and healthcare interactions. However, qualitative evidence remains fragmented across phases of cancer care, and direct evidence from partners is limited.\nOBJECTIVE: To synthesize qualitative evidence on reproductive concerns among reproductive-age women with breast cancer, examine these concerns across phases of cancer care, explore relational contexts including partner roles, and develop a provisional trajectory-based framework.\nMETHODS: A qualitative meta-synthesis was conducted using studies retrieved from PubMed, Cochrane Library, Web of Science, CINAHL, PsycINFO, Embase, CNKI, Wanfang, VIP, and CBM from inception to November 2025. Primary qualitative studies and extractable qualitative components of mixed-methods studies involving reproductive-age women with breast cancer were eligible; studies including partners or spouses were also considered. Methodological quality was assessed using the Joanna Briggs Institute Critical Appraisal Checklist for Qualitative Research. Data were synthesized using thematic synthesis with inductive coding and interpretive analysis of temporal and relational patterns. Reporting followed ENTREQ, and the protocol was registered with PROSPERO (CRD420251239568).\nRESULTS: Twenty-three studies were included. Three phase-organized analytical themes were identified: diagnosis and pre-treatment, characterized by competing treatment and fertility-preservation pressures (\"Dual Clock Dilemma\"); active treatment, marked by disruptions to bodily, reproductive, and relational identity (\"Suspended Self\"); and survivorship transition, characterized by persistent reproductive uncertainty, unmet support needs, and existential distress (\"Aftermath Void\"). Relational contexts emerged as a cross-cutting theme: women described partner support alongside reproductive uncertainty, communication difficulties, and relational strain. This theme was derived predominantly from women's accounts, as only three studies directly recruited partners or couples.\nCONCLUSION: Reproductive concerns differ across phases of cancer care. The proposed Reproductive Concerns Trajectory Model (RCTM) is a provisional, cross-study, stage-organized framework rather than evidence of within-woman longitudinal change. The findings support phase-sensitive and continuous reproductive support. Further dyadic research is needed to examine these relational patterns from partners' perspectives.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO, Identifier CRD420251239568.",
+        "journal": "Frontiers in public health",
+        "authors": [
+          "Fei Lu",
+          "Jinglan Zhang",
+          "Qi Mu",
+          "Yi Chen",
+          "Yu Liu"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "activityAt": "2026-12-16T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43195427/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "育龄期乳腺癌女性在整个癌症轨迹中的生育相关担忧：时间模式与关系情境的定性元综合",
+          "researchQuestion": "综合育龄期乳腺癌女性生育相关担忧的定性证据，考察这些担忧在癌症照护各阶段的变化，探索包括伴侣角色在内的关系情境，并构建初步的轨迹框架。",
+          "studyDesign": "定性元综合（qualitative meta-synthesis），遵循ENTREQ报告规范，PROSPERO注册号CRD420251239568。",
+          "populationAndSample": "纳入涉及育龄期乳腺癌女性的原始定性研究及混合方法研究中可提取的定性部分，也考虑包含伴侣或配偶的研究。最终纳入23项研究；仅3项研究直接招募伴侣或夫妻。",
+          "methods": "检索PubMed、Cochrane Library、Web of Science、CINAHL、PsycINFO、Embase、CNKI、Wanfang、VIP和CBM从建库至2025年11月。使用Joanna Briggs Institute定性研究关键评价清单评估方法学质量；采用主题综合、归纳编码及对时间与关系模式解释性分析进行资料综合。",
+          "keyResults": "识别出3个按阶段组织的分析主题：诊断与治疗前阶段，以治疗与生育保存压力竞争为特征（“双时钟困境”）；积极治疗阶段，以身体、生育和关系身份受扰动为特征（“悬置的自我”）；生存期过渡阶段，以持续的生育不确定性、未满足的支持需求和存在性痛苦为特征（“余波空白”）。关系情境作为横跨各阶段的主题出现：女性描述伴侣支持的同时也描述生育不确定性、沟通困难和关系紧张。该主题主要来自女性叙述，仅3项研究直接招募伴侣或夫妻。",
+          "limitations": "定性证据在癌症照护各阶段仍较分散，直接来自伴侣的证据有限；仅3项研究直接招募伴侣或夫妻。提出的生殖担忧轨迹模型（RCTM）是初步的、跨研究、按阶段组织的框架，并非女性个体内纵向变化的证据。",
+          "clinicalInterpretation": "研究结论提示生育相关担忧随癌症照护阶段而异，并支持阶段敏感且持续的生殖支持；该框架为初步跨研究框架，需进一步开展双人/伴侣视角研究，不能视为临床指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "ec0291b047bb047d6107915246e3ebe6ff03aee34125251443b1711c00be913b"
+      },
+      {
+        "id": "pmid:43192067",
+        "pmid": "43192067",
+        "doi": "10.2196/107055",
+        "title": "Developing an Endometriosis-Specific Mobile App \"Odeya\" for Sexual Distress: Multiphase Formative Qualitative Study.",
+        "abstract": "BACKGROUND: Sexual dysfunctions and sexual distress are common among individuals with gynecological conditions such as endometriosis, vulvodynia, lichen sclerosus, and breast cancer, yet sexuality-related concerns remain insufficiently addressed in routine care. Digital health interventions (DHIs) offer a promising avenue to address these unmet needs, but few are tailored to sexual dysfunctions and associated sexual distress in this population or developed with explicit attention to implementation-feasible delivery in clinical settings. This study used cross-condition formative input from individuals with endometriosis or related gynecological conditions to inform the development of an endometriosis-specific mobile app addressing sexual distress.\nOBJECTIVE: This study aimed to identify sexuality-related care needs and priorities for digital support among individuals with endometriosis or related gynecological conditions and to use these findings to inform the development and formative refinement of an endometriosis-specific mobile app prototype for sexual distress.\nMETHODS: In phase 1, free-list interviews with 20 patients with endometriosis or related gynecological conditions elicited sexuality-related care needs and digitally addressable requirements. These findings, together with established sex therapy principles, were synthesized by the research team to develop an endometriosis-specific prototype. In phase 2, 13 patient key informants and 3 health care professionals (HCPs) provided think-aloud feedback on selected prototype modules. In phase 3, patient and HCP focus groups explored needs, provided feedback to inform refinement of selected prototype components, and discussed perceived conditions for implementation. Diagnosis status was self-reported; 43 of 45 patient participants reported a confirmed diagnosis, and 2 reported a suspected diagnosis. Sexual distress and sexual function domains were characterized among patient participants using questions adapted from the Screening für sexuelle Probleme bei Frauen (Screening for Sexual Problems in Women) in phases 1, 3a, and 3b; no standardized sexual-distress measure was administered in phase 2, which focused on usability testing.\nRESULTS: Participants identified unmet needs for reliable information, validation, sensitive communication, and specialized support. Feedback on reviewed components highlighted the perceived value of biopsychosocial explanations, practical strategies, empathic presentation, and multimodal content. Refinement priorities included reducing content density and jargon, increasing personalization and flexible pathways, using sensitive wording, offering choice when approaching challenging content, and linking users to professional support. Responses to personas were mixed, reflecting both perceived relatability and concerns about implied expectations. Affordability, visibility, credibility, and care-pathway integration were identified as considerations for future implementation.\nCONCLUSIONS: The cross-condition needs assessment and patient and HCP feedback on selected prototype components informed the development and refinement of an endometriosis-specific app for sexual distress. The study provides a traceable link between sexuality-related care needs, prototype changes, and further development priorities. These findings offer a participant-informed foundation for prospective evaluation of the complete intervention and condition-specific adaptation beyond endometriosis.",
+        "journal": "JMIR formative research",
+        "authors": [
+          "Antonia Valerie von der Reidt",
+          "Eden Kosman",
+          "Elena Mühle",
+          "Klaus Michael Beier",
+          "Laura Hatzler",
+          "Lilian Ruth Franck",
+          "Merle Vater",
+          "Selina Marie Kronthaler",
+          "Therese Pross"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "activityAt": "2026-12-16T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43192067/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "开发针对子宫内膜异位症相关性痛苦的移动应用“Odeya”：多阶段形成性定性研究",
+          "researchQuestion": "识别子宫内膜异位症或相关妇科疾病个体的性相关照护需求和数字支持优先事项，并据此开发及形成性优化针对子宫内膜异位症相关性痛苦的移动应用原型。",
+          "studyDesign": "多阶段形成性定性研究。",
+          "populationAndSample": "阶段1：20名子宫内膜异位症或相关妇科疾病患者接受自由列举访谈。阶段2：13名患者关键信息提供者和3名医疗专业人员（HCPs）提供出声思维反馈。阶段3：患者和HCP焦点小组（人数摘要未报告）。跨阶段共有45名患者参与者，其中43名报告确诊、2名报告疑似诊断；诊断状态为自我报告。",
+          "methods": "阶段1通过自由列举访谈获取性相关照护需求和数字可解决需求，并结合既定性治疗原则由研究团队综合形成子宫内膜异位症特异性原型。阶段2对选定原型模块进行出声思维反馈。阶段3通过患者和HCP焦点小组探索需求、反馈以优化选定原型组件，并讨论实施条件。阶段1、3a和3b使用改编自“Screening für sexuelle Probleme bei Frauen（女性性问题筛查）”的问题描述性痛苦和性功能域；阶段2未实施标准化性痛苦测量，重点为可用性测试。",
+          "keyResults": "参与者识别出对可靠信息、确认、敏感沟通和专业化支持的未满足需求。对已审阅组件的反馈强调生物心理社会解释、实用策略、共情式呈现和多模态内容的感知价值。优化优先事项包括降低内容密度和术语难度、增加个性化和灵活路径、使用敏感措辞、在接触困难内容时提供选择，以及连接用户至专业支持。对人物角色的反应不一，既体现感知到的可关联性，也体现对隐含期望的担忧。可负担性、可见性、可信度和照护路径整合被识别为未来实施的考虑因素。",
+          "limitations": "阶段2未实施标准化性痛苦测量；诊断状态为自我报告；研究仅对选定原型组件获得反馈，摘要指出尚需对完整干预进行前瞻性评估。其他局限性摘要未报告。",
+          "clinicalInterpretation": "该研究将性相关照护需求、原型修改和后续开发优先事项建立了可追溯联系，为完整干预的前瞻性评估及子宫内膜异位症以外的疾病特异性适配提供了参与者知情的基础；该研究未评估应用疗效，不能视为临床推荐。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "1c86db2aee34ca41a3cb3bca454166a00e1ff035167865973104fecd9ce36019"
+      },
+      {
+        "id": "pmid:43193529",
+        "pmid": "43193529",
+        "doi": "10.1038/s41698-026-01683-9",
+        "title": "Proteogenomic profiling defines progression-associated biology in high-risk endometrial cancer.",
+        "abstract": "Patients with high-risk endometrial carcinoma (HR-EC) experience substantial mortality despite multimodality therapy, molecular classification and contemporary care. We determined whether proteomic tumor programs capture lethal risk beyond established clinical and genomic classifiers and may inform translational investigations. We performed integrated clinical, genomic, and quantitative proteomic profiling of archival FFPE primary tumors from 274 patients with stage I-III HR-EC treated with curative intent and long-term follow-up. Molecular subtyping, clinical-genomic risk modeling, and proteomic analyses evaluated relationships with endometrial cancer (EC)-specific death and progression. A proteomic risk score for progression was developed and validated in 73 independent HR-EC patients. Among patients with non-POLE tumors, TCGA molecular subtype and TP53 mutation status did not significantly stratify progression or EC-specific mortality. Clinical-genomic classification and regression tree analysis identified distinct risk groups with divergent outcomes. Quantitative proteomic profiling identified reproducible tumor programs independently associated with lethal outcomes after adjustment for clinicopathologic and molecular subtypes. Semi-supervised protein clusters classified high vs. low risk of progression in either serous or grade 3 endometrioid carcinoma. A proteomic risk score stratified progression risk across training, testing, and independent cohorts and recapitulated adverse proteomic biology. Proteomic integration improved prognostic risk stratification and warrants further validation and translational investigation in HR-EC.",
+        "journal": "NPJ precision oncology",
+        "authors": [
+          "Brian L Hood",
+          "Christopher M Tarney",
+          "Chunqiao Tian",
+          "Daniel Schultz",
+          "Dave Mitchell",
+          "Douglas B Craig",
+          "G Larry Maxwell",
+          "Glenn Gist",
+          "Greg Dyson",
+          "Julie Boerner",
+          "Julie J Ruterbusch",
+          "Julie Oliver",
+          "Kathleen M Darcy",
+          "Katlin Wilson",
+          "Kelly A Conrads",
+          "Michele L Cote",
+          "Mohamed Elshaikh",
+          "Nicholas W Bateman",
+          "Rouba Ali-Fehmi",
+          "Sakiyah TaQee",
+          "Sasha Makohon-Moore",
+          "Tamara Abulez",
+          "Thomas P Conrads",
+          "Tracy Litzi"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-05T00:00:00.000Z",
+        "activityAt": "2026-12-16T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193529/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "蛋白质基因组学分析界定高危子宫内膜癌中与进展相关的生物学特征",
+          "researchQuestion": "蛋白质组肿瘤程序是否能捕捉现有临床和基因组分类器之外的致死风险，并为转化研究提供信息？",
+          "studyDesign": "整合临床、基因组和定量蛋白质组学分析，并开发及验证蛋白质组风险评分。",
+          "populationAndSample": "274例接受根治性治疗且长期随访的I-III期高危子宫内膜癌（HR-EC）患者归档FFPE原发肿瘤；另在73例独立HR-EC患者中验证。",
+          "methods": "对归档FFPE原发肿瘤进行整合临床、基因组和定量蛋白质组学分析；开展分子分型、临床-基因组风险建模和蛋白质组分析，评估其与子宫内膜癌特异性死亡和进展的关系；开发并验证进展相关的蛋白质组风险评分。",
+          "keyResults": "在非POLE肿瘤患者中，TCGA分子亚型和TP53突变状态未显著分层进展或子宫内膜癌特异性死亡。临床-基因组分类与回归树分析识别出具有不同结局的风险组。定量蛋白质组学分析识别出可重复的肿瘤程序，在校正临床病理和分子亚型后仍与致死结局独立相关。半监督蛋白聚类可在浆液性或3级子宫内膜样癌中区分进展高风险与低风险。蛋白质组风险评分在训练、测试和独立队列中分层进展风险，并重现不良蛋白质组生物学特征。",
+          "limitations": "作者指出该结果需要进一步验证和转化研究；其他局限性摘要未报告。",
+          "clinicalInterpretation": "研究提示蛋白质组整合可改善预后风险分层，但作者明确其仍需进一步验证和转化研究，不能据此直接形成临床决策或指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "72663e46780c30020e50587ea16be1a9b6acf34bb4a85a47adcff22f6229acac"
+      },
+      {
+        "id": "pmid:43193666",
+        "pmid": "43193666",
+        "doi": "10.1007/s00428-026-04770-1",
+        "title": "Clinicopathological and molecular characteristics of fumarate hydratase-deficient uterine leiomyomas: A study of 188 cases.",
+        "abstract": "Uterine fumarate hydratase (FH)-deficient smooth muscle tumors are a distinct subset of mesenchymal neoplasms characterized by remarkable morphologic diversity. Although inactivating mutations of the FH gene are the hallmark of these tumors, the presence of co-occurring molecular drivers beyond FH deficiency remains less defined. We aimed to comprehensively characterize the morphologic spectrum and confirm FH mutational status, while specifically investigating additional molecular features. We performed a detailed analysis of the clinical characteristics, morphology, and immunohistochemistry in 188 cases of FH-deficient uterine smooth muscle tumors, of which 70 cases underwent targeted next-generation sequencing (NGS). Histopathological evaluation revealed that tumors were frequently multiple and grossly indistinguishable from conventional leiomyomas. Microscopically, the majority of cases exhibited a constellation of characteristic features, including staghorn-shaped blood vessels, increased cellular density, eosinophilic cytoplasmic inclusions, prominent eosinophilic macronucleoli with perinucleolar halos, and scattered bizarre tumor cells. Focal edema was common, while mitotic activity was generally low and coagulative necrosis or infiltrative growth was absent. A combination of at least three of these features was present in over 90% of cases. Immunohistochemically, loss of FH expression and positive 2SC staining were observed in the majority of cases. Clinical data revealed that younger age, family history of uterine leiomyomas, and recurrent disease were significant indicators suggestive of hereditary predisposition. Germline FH mutations were detected in 27.1% (19/70) of sequenced cases, with 12 cases harboring class ≥ 4 variants and 7 cases carrying variants of uncertain significance (VUS). Patients with germline FH mutations were predominantly diagnosed between 26 and 30 years of age, with none over 40. Notably, in the FH-non-germline (FH-NG) group, we identified concurrent germline mutations in POLD1, MAP3K1, ERCC4, BLM, PDGFRB, and PKHD1. Several morphological features, including staghorn-shaped blood vessels and increased cellular density, were at least as common as prominent eosinophilic macronucleoli with perinucleolar halos, and none of these features alone reliably distinguishes FH-deficient leiomyomas. Histomorphology and immunohistochemistry cannot distinguish patients with germline FH mutations from those without. Patients with germline FH mutations were younger and had a higher percentage of family history and recurrence risk than those without. Molecular testing is essential to identify this subgroup due to their elevated recurrence risk, association with HLRCC syndrome in a subset of patients, and potential fertility needs. Furthermore, the co-occurring mutations identified in FH-mutant tumors are most likely passenger events without biological significance in FH-deficient uterine leiomyomas. Importantly, a negative FH genetic test does not exclude recurrence risk, and FH-NG patients-especially those with young age at onset or concerning morphological features-should undergo rigorous imaging surveillance. These findings expand our understanding of the clinical and genomic landscape of FH-deficient uterine tumors and reinforce the essential role of genetic counseling and germline testing in patient management.",
+        "journal": "Virchows Archiv : an international journal of pathology",
+        "authors": [
+          "Boya Zhai",
+          "Cheng Xu",
+          "Cong Wang",
+          "Guoqiang Ping",
+          "Guoxin Song",
+          "Yi Xu",
+          "Ying Ding",
+          "Zhendong Huang"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "activityAt": "2026-12-16T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193666/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "延胡索酸水合酶缺陷型子宫平滑肌瘤的临床病理与分子特征：188例研究",
+          "researchQuestion": "全面描述延胡索酸水合酶（FH）缺陷型子宫平滑肌肿瘤的形态学谱系并确认FH突变状态，同时特别探究额外的分子特征。",
+          "studyDesign": "临床病理与分子特征病例系列研究。",
+          "populationAndSample": "188例FH缺陷型子宫平滑肌肿瘤；其中70例接受靶向下一代测序（NGS）。",
+          "methods": "分析患者临床特征、形态学和免疫组织化学；对70例进行靶向NGS，确认FH突变状态并探究其他分子特征。",
+          "keyResults": "肿瘤常为多发，肉眼上与常规平滑肌瘤难以区分。镜下多数病例表现出一组特征性特征，包括鹿角状血管、细胞密度增加、嗜酸性胞质包涵体、伴核周晕的显著嗜酸性大核仁及散在奇异肿瘤细胞；局灶性水肿常见，核分裂活性通常较低，且无凝固性坏死或浸润性生长。至少3项上述特征组合见于超过90%的病例。免疫组化显示多数病例FH表达缺失和2SC染色阳性。临床数据表明，较年轻年龄、子宫肌瘤家族史和复发疾病是提示遗传易感性的显著指标。测序病例中27.1%（19/70）检出胚系FH突变，其中12例携带≥4类变异，7例携带意义未明变异（VUS）。胚系FH突变患者主要在26至30岁诊断，无40岁以上者。在FH非胚系（FH-NG）组中，发现POLD1、MAP3K1、ERCC4、BLM、PDGFRB和PKHD1的并发胚系突变。鹿角状血管和细胞密度增加等形态学特征至少与伴核周晕的显著嗜酸性大核仁一样常见，且这些特征中没有任何单一特征能可靠区分FH缺陷型平滑肌瘤。组织形态学和免疫组化不能区分有或无胚系FH突变的患者。胚系FH突变患者较年轻，家族史和复发风险比例高于无胚系突变者。作者指出分子检测对识别该亚组至关重要，因其复发风险升高、部分患者与HLRCC综合征相关，并可能涉及生育需求。FH突变肿瘤中识别的并发突变很可能是无生物学意义的过客事件。FH基因检测阴性并不能排除复发风险，FH-NG患者尤其是年轻起病或具有令人担忧形态学特征者应接受严格影像学监测。",
+          "limitations": "摘要未报告独立局限性段落；仅70/188例接受测序；组织形态学和免疫组化无法区分胚系FH突变患者与非胚系患者；没有任何单一形态学特征能可靠区分FH缺陷型平滑肌瘤；FH基因检测阴性不能排除复发风险。",
+          "clinicalInterpretation": "作者认为分子检测对识别复发风险较高、部分与HLRCC综合征相关且可能涉及生育需求的亚组至关重要；FH基因检测阴性不能排除复发风险，FH-NG且年轻起病或形态学特征令人担忧者应接受严格影像学监测，并强调遗传咨询和胚系检测在患者管理中的重要作用。上述为作者结论，不能改写为指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "655907c266ba359d083d7119cee78d3992b2082ba6637b8b3a1ca46407e86a88"
+      }
+    ]
+  }
+}
