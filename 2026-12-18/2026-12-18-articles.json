@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-18",
+  "articles": [
+    {
+      "sourceId": "medical-xpress-obgyn",
+      "title": "Anxiety and depression during pregnancy: The potential risks of leaving them untreated for mother and child",
+      "url": "https://medicalxpress.com/news/2026-12-anxiety-depression-pregnancy-potential-untreated.html",
+      "excerpt": "Anxiety and depression affect approximately 1 in 5 women during the perinatal period, which encompasses pregnancy and the first year following childbirth. These conditions are often inadequately treated, partly because of lingering uncertainties among both women and their physicians about the effect",
+      "publishedAt": "2026-12-17T01:20:03.000Z",
+      "category": "politics",
+      "source": "Medical Xpress Obstetrics & Gynecology",
+      "summary": "围产期（妊娠期及产后一年）约五分之一的女性受焦虑和抑郁影响，且常未得到充分治疗，部分原因是女性及医生对其影响仍存在不确定性；文章讨论未治疗对母婴的潜在风险。",
+      "reviewStatus": "accepted",
+      "lowPriority": false
+    },
+    {
+      "sourceId": "medical-xpress-obgyn",
+      "title": "Beating treatment-resistant ovarian cancer with targeted chemotherapy",
+      "url": "https://medicalxpress.com/news/2026-12-treatment-resistant-ovarian-cancer-chemotherapy.html",
+      "excerpt": "Ovarian cancer is the deadliest gynecologic cancer in the United States, causing more than 12,000 deaths each year. Due to a lack of effective screening tools and the late emergence of symptoms, most ovarian cancers aren't diagnosed until stage III or IV. Once diagnosed, patients usually respond wel",
+      "publishedAt": "2026-12-16T15:20:08.000Z",
+      "category": "politics",
+      "source": "Medical Xpress Obstetrics & Gynecology",
+      "summary": "卵巢癌是美国致死率最高的妇科恶性肿瘤，每年导致超过1.2万人死亡；由于缺乏有效筛查工具且症状出现较晚，多数患者确诊时已处于III或IV期。文章讨论难治性卵巢癌的靶向化疗。",
+      "reviewStatus": "accepted",
+      "lowPriority": false
+    }
+  ]
+}

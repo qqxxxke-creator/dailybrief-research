@@ -1,0 +1,291 @@
+{
+  "hero_headline": "围产期焦虑抑郁约每5名女性中1人受累且治疗常不充分，同时耐药卵巢癌靶向化疗出现新进展",
+  "daily_overview": "今日候选内容以国际妇产科动态为主：一是围产期（妊娠期至产后第一年）约五分之一女性受焦虑与抑郁影响，且治疗普遍不充分，原文提示未治疗对母亲和子代存在潜在风险；二是卵巢癌作为美国致死人数最多的妇科恶性肿瘤，年死亡逾1.2万人，原文介绍了针对治疗耐药卵巢癌的靶向化疗策略。今日未检出来自权威机构的指南共识更新，也未检出可归入手术前沿的临床技术报道，相应栏目留空。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [
+    {
+      "title": "Anxiety and depression during pregnancy: The potential risks of leaving them untreated for mother and child",
+      "url": "https://medicalxpress.com/news/2026-12-anxiety-depression-pregnancy-potential-untreated.html",
+      "source": "Medical Xpress Obstetrics & Gynecology",
+      "summary": "报道指出，围产期（妊娠期及产后第一年）约五分之一女性受焦虑和抑郁影响，而这类问题常未得到充分治疗；文章聚焦未治疗状态下母亲与子代面临的潜在风险。这提示围产期心理筛查与干预仍存在缺口，属于国际妇产科动态。原文未给出具体筛查方案或新的指南推荐。",
+      "importance": 7
+    },
+    {
+      "title": "Beating treatment-resistant ovarian cancer with targeted chemotherapy",
+      "url": "https://medicalxpress.com/news/2026-12-treatment-resistant-ovarian-cancer-chemotherapy.html",
+      "source": "Medical Xpress Obstetrics & Gynecology",
+      "summary": "报道背景为卵巢癌美国每年导致逾1.2万人死亡，因缺乏有效筛查手段且症状出现晚，多数患者确诊时已偏晚；本文介绍针对耐药卵巢癌的靶向化疗新策略。属妇科肿瘤治疗方向的早期研究动态，对耐药人群的治疗选择具有潜在意义，但输入信息未说明研究阶段与临床验证程度。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "今日仅两条合格国际动态，指南与手术栏目暂空；围产期心理干预缺口与卵巢癌耐药治疗值得跟踪。",
+  "keywords": [
+    "围产期抑郁",
+    "围产期焦虑",
+    "母胎医学",
+    "卵巢癌",
+    "妇科肿瘤",
+    "耐药卵巢癌",
+    "靶向化疗",
+    "围产期心理筛查"
+  ],
+  "research": {
+    "generatedAt": "2026-12-17T23:31:49.478Z",
+    "dataAsOf": "2026-12-17T23:31:49.478Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及妊娠期高血糖的唾液生物标志物：一项范围综述、新鲜周期第4天胚胎移植的评估：与第5天移植的比较性荟萃分析、血液和唾液检测用于子宫内膜异位症的诊断准确性及预测值：一项决策分析。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43199953",
+        "pmid": "43199953",
+        "doi": "10.1186/s12902-026-02647-7",
+        "title": "Salivary biomarkers in hyperglycemia in pregnancy: a scoping review.",
+        "abstract": "BACKGROUND: Timely detection and low-burden assessment of hyperglycemia in pregnancy (HIP), particularly gestational diabetes mellitus (GDM), are clinically important. Saliva permits non-invasive repeated sampling, but the scope, consistency, and translational potential of salivary biomarkers in HIP remain unclear. This scoping review mapped the available comparative evidence, characterized the principal biomarker domains and reported discriminatory performance, and identified priorities for further validation.\nMETHODS: This scoping review was conducted in accordance with the JBI methodology and reported in accordance with PRISMA-ScR. Eight databases were searched in September 2026 for English- or Chinese-language studies published through August 31, 2026. Original comparative studies reporting biomarkers in directly collected saliva from women with HIP and normoglycemic pregnant women were eligible. Two reviewers independently screened records and charted data. Critical appraisal was performed using design-specific JBI tools.\nRESULTS: Thirty-one reports from nine countries were included; several arose from the same or potentially overlapping study populations, and most used cross-sectional or case-control designs and focused on GDM. Both studies of salivary glucose found higher postprandial or post-load values in GDM and positive blood-saliva correlations; one reported an AUC of 0.865 (95% CI 0.765-0.966) for 2-h postprandial unstimulated saliva. Oxidative stress findings highlighted MDA as a candidate, although results were not uniform; one study reported an AUC of 0.812 (95% CI 0.694-0.929). Selected adipokines showed study-specific discriminatory performance, with AUCs of 0.705 (95% CI 0.574-0.836) for visfatin and 0.641 (95% CI 0.520-0.761) for resistin. Inflammatory findings varied with periodontal context. Microbiome reports identified taxon-specific differences; one study internally validated saliva-only classification models, while another examined early-pregnancy microbial patterns in a separate cohort. Methodological heterogeneity, limited control of confounding, and the absence of external validation for reported diagnostic-performance estimates constrained interpretation.\nCONCLUSIONS: Findings for salivary glucose, MDA, and selected adipokines support further investigation in HIP, particularly GDM, but their diagnostic utility remains unestablished. Reported discriminatory performance is study-specific and requires confirmation through prospective studies with standardized collection and assay methods, appropriate consideration of periodontal status, and validation in independent cohorts.\nCLINICAL TRIAL NUMBER: Not applicable.",
+        "journal": "BMC endocrine disorders",
+        "authors": [
+          "Fan Ping",
+          "Ling Lyu",
+          "Qian Zhang",
+          "Qiqi Hang",
+          "Yiling Huang",
+          "Yiming Chen",
+          "Yu Huang",
+          "Zeyu Wu"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-10-12T00:00:00.000Z",
+        "activityAt": "2026-12-17T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199953/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "妊娠期高血糖的唾液生物标志物：一项范围综述",
+          "researchQuestion": "梳理妊娠期高血糖（HIP），尤其是妊娠期糖尿病（GDM）中唾液生物标志物的比较性证据，归纳主要生物标志物类别及其报道的判别性能，并确定进一步验证的重点。",
+          "studyDesign": "范围综述，遵循JBI方法学并按PRISMA-ScR报告；检索8个数据库，检索时间为2026年9月，纳入截至2026年8月31日发表的英文或中文研究；由两名评价者独立筛选和提取资料，并使用针对研究设计的JBI工具进行质量评价。",
+          "populationAndSample": "纳入报告直接采集的唾液生物标志物、并比较HIP女性与血糖正常孕妇的原始比较性研究。最终纳入来自9个国家的31篇报告；其中若干报告来自相同或可能重叠的研究人群；多数为横断面或病例对照设计，且主要关注GDM。",
+          "methods": "检索8个数据库，纳入英文或中文原始比较性研究；两名评价者独立筛选记录并提取资料；采用针对研究设计的JBI工具进行严格评价；对唾液葡萄糖、氧化应激标志物、脂肪因子、炎症标志物及微生物组等证据进行归纳。",
+          "keyResults": "两项唾液葡萄糖研究均发现GDM患者餐后或负荷后唾液葡萄糖值更高，并报告血液-唾液呈正相关；其中一项报告2小时餐后非刺激唾液葡萄糖的AUC为0.865（95% CI 0.765-0.966）。氧化应激方面，MDA被视为候选标志物，但结果并不一致；一项研究报告AUC为0.812（95% CI 0.694-0.929）。部分脂肪因子显示出研究特异的判别性能：visfatin的AUC为0.705（95% CI 0.574-0.836），resistin的AUC为0.641（95% CI 0.520-0.761）。炎症相关结果随牙周状况不同而变化。微生物组报告发现分类群特异性差异；一项研究对仅使用唾液的分类模型进行了内部验证，另一项研究在独立队列中考察了早孕期微生物模式。",
+          "limitations": "方法学异质性、对混杂因素控制有限，以及所报告诊断性能估计缺乏外部验证，限制了结果解读。若干报告来自相同或可能重叠的人群。",
+          "clinicalInterpretation": "唾液葡萄糖、MDA和部分脂肪因子的结果支持在HIP尤其是GDM中进一步研究，但其诊断效用尚未确立。所报道的判别性能具有研究特异性，需通过采用标准化采集和检测方法、适当考虑牙周状况并在独立队列中验证的前瞻性研究加以确认。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "7e72d862ee67b30721223622014fe0846a9d9c1da79e200553c93d35e7ca6de0"
+      },
+      {
+        "id": "pmid:43201121",
+        "pmid": "43201121",
+        "doi": "10.3389/fendo.2026.2006400",
+        "title": "Evaluation of day 4 embryo transfer in fresh cycles: a comparative meta-analysis with day 5 transfers.",
+        "abstract": "OBJECTIVE: This study aimed to compare the clinical outcomes of fresh-cycle embryo transfer on day 4 (D4) versus day 5 (D5) in women undergoing in vitro fertilization (IVF) or intracytoplasmic sperm injection (ICSI), by means of a meta-analysis.\nMETHODS: A systematic search was conducted in the database of Pubmed, Medline, Embase, CNKI, VIP, Wanfang, and Chinese Medical Journal Database. The search was last updated on August 30, 2026. The retrieved literature was screened and data were extracted according to predefined inclusion and exclusion criteria. The quality of included studies was assessed using the Newcastle-Ottowa Scale (NOS), and a systematic analysis was performed using ReviewManager 5.2 software and Stata 12.0 statistical software.\nRESULTS: Fourteen studies (3 prospective studies and 11 retrospective studies) were included. The results indicated no statistically significant difference in live birth rates [ RR = 1.00, 95% CI (0.93-1.08), P = 0.96] or clinical pregnancy rates[ RR = 0.99, 95% CI (0.94-1.04), P = 0.68] between D4 and D5 ET, Similarly, there were no significant differences in miscarriage rates[ RR = 1.05, 95% CI (0.83-1.32), P = 0.70], preterm birth rates[ RR = 1.38, 95% CI (0.77-2.46), P = 0.28] and multiple pregnancy rates[ RR = 1.32, 95% CI (0.64-2.72), P = 0.45]. Notably, D4 ET was associated with a significantly lower Implantation rate compared with D5 ET [ RR = 0.92,95% CI (0.86-1.0), P = 0.04].\nCONCLUSIONS: Current evidence suggests that D4 transfer can serve as an alternative strategy for embryo transfer in fresh cycles, offering patients, clinicians, and laboratories greater flexibility. As the quality of evidence for the primary outcomes is low, additional well-designed randomized controlled trials are still needed before robust conclusions can be drawn.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO, identifier CRD420261330123.",
+        "journal": "Frontiers in endocrinology",
+        "authors": [
+          "Bo Liang",
+          "Bo Zheng",
+          "Chun He",
+          "Fangfang Dai",
+          "Junxia Zhou",
+          "Shusong Wang",
+          "Yasong Geng"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "activityAt": "2026-12-17T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43201121/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine",
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 3.75,
+          "recency": 10,
+          "total": 88.75,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "新鲜周期第4天胚胎移植的评估：与第5天移植的比较性荟萃分析",
+          "researchQuestion": "比较接受体外受精（IVF）或卵胞浆内单精子注射（ICSI）的女性在新鲜周期中第4天（D4）与第5天（D5）胚胎移植的临床结局。",
+          "studyDesign": "荟萃分析；系统检索PubMed、Medline、Embase、CNKI、VIP、万方和中国医学期刊数据库，最后更新至2026年8月30日；按预设纳入和排除标准筛选文献并提取资料；使用Newcastle-Ottawa量表（NOS）评价纳入研究质量，并使用ReviewManager 5.2和Stata 12.0进行统计分析。",
+          "populationAndSample": "接受IVF或ICSI并进行新鲜周期胚胎移植的女性。共纳入14项研究，其中3项前瞻性研究和11项回顾性研究。",
+          "methods": "系统检索7个数据库，按预设标准筛选和提取数据，使用NOS进行质量评价，并采用ReviewManager 5.2和Stata 12.0进行荟萃分析。",
+          "keyResults": "D4与D5胚胎移植的活产率无统计学显著差异（RR=1.00，95% CI 0.93-1.08，P=0.96），临床妊娠率无统计学显著差异（RR=0.99，95% CI 0.94-1.04，P=0.68）。流产率（RR=1.05，95% CI 0.83-1.32，P=0.70）、早产率（RR=1.38，95% CI 0.77-2.46，P=0.28）和多胎妊娠率（RR=1.32，95% CI 0.64-2.72，P=0.45）亦无显著差异。与D5移植相比，D4移植与显著更低的着床率相关（RR=0.92，95% CI 0.86-1.0，P=0.04）。",
+          "limitations": "主要结局的证据质量低；作者指出仍需设计良好的随机对照试验才能得出稳健结论。纳入研究以回顾性研究为主（11/14）。",
+          "clinicalInterpretation": "该荟萃分析提示，D4移植可作为新鲜周期胚胎移植的一种替代策略，为患者、临床医生和实验室提供更大灵活性；但主要结局证据质量低，尚不能据此得出稳健结论，需进一步随机对照试验。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "bf8b4b190d07b691ec19c949d04ead64af5fb9624b729ec4960d04c3f134dd0f"
+      },
+      {
+        "id": "doi:10.1016/j.fertnstert.2026.12.015",
+        "doi": "10.1016/j.fertnstert.2026.12.015",
+        "title": "Diagnostic accuracy and predictive values of blood and saliva tests for endometriosis: a decision analysis",
+        "abstract": "To describe the accuracy and study populations of blood and saliva assays entering endometriosis care and assess what positive and negative results imply across different disease prevalences.",
+        "journal": "Fertility and Sterility",
+        "authors": [
+          "Canio Martinelli, Andrea Vidali, Alfredo Ercoli, Carlo Volpe, Stefano Cinti, Antonio Giordano"
+        ],
+        "publicationTypes": [],
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "activityAt": "2026-12-17T00:00:00.000Z",
+        "url": "https://www.fertstert.org/article/S0015-0282(26)02151-5/fulltext?rss=yes",
+        "sourceKinds": [
+          "journal-rss"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "血液和唾液检测用于子宫内膜异位症的诊断准确性及预测值：一项决策分析",
+          "researchQuestion": "描述进入子宫内膜异位症诊疗的血液和唾液检测的准确性及研究人群，并评估在不同疾病患病率下阳性结果和阴性结果的含义。",
+          "studyDesign": "标题提示为决策分析；摘要仅报告研究目的，未报告具体研究设计、检索或建模方法。",
+          "populationAndSample": "摘要未报告。",
+          "methods": "摘要未报告；仅说明拟描述血液和唾液检测的准确性及研究人群，并评估不同疾病患病率下阳性和阴性结果的含义。",
+          "keyResults": "摘要未报告。",
+          "limitations": "摘要未报告。",
+          "clinicalInterpretation": "摘要未报告具体诊断准确性或预测值结果，无法据此判断其临床意义；该研究旨在评估不同患病率情形下检测结果的含义。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "e729ab024789c7a9c83c9e5549f72446a49f806b4beb3cdceb993db56c581c9b"
+      },
+      {
+        "id": "pmid:43199692",
+        "pmid": "43199692",
+        "doi": "10.1007/s12011-026-05467-x",
+        "title": "Maternal Selenium and Pregnancy Outcomes: Heterogeneous Evidence and a Potential U-Shaped Link With Gestational Diabetes.",
+        "abstract": "Selenium acts through selenoproteins, key regulators of antioxidant defense and thyroid hormone metabolism. Suboptimal gestational selenium has been linked to adverse pregnancy outcomes, but clinical implications remain uncertain. This review synthesizes evidence on maternal selenium exposure and pregnancy outcomes. We searched PubMed, Web of Science, Embase, Scopus, and CNKI through December 2025. Eligible reports enrolled pregnant women or women assessed after miscarriage/recurrent pregnancy loss, measured selenium status or supplementation, and reported pregnancy outcomes or prior loss. Exposure was categorized into biomarkers, dietary intake, and supplementation. Quality was assessed using the Newcastle-Ottawa Scale and Cochrane RoB 2. A narrative synthesis was performed. Of 1,409 records identified, 60 primary study reports representing 53 distinct study populations or trials were synthesized, with one Mendelian randomization report retained as supplementary genetic evidence (54 distinct study sources; 61 reports overall). Low gestational selenium was associated with increased risks of multiple adverse outcomes in many studies, but findings were heterogeneous, with large cohorts reporting null or inverse associations, particularly for preterm birth, low birth weight, and hypertensive disorders. Results varied across selenium biomarkers (serum, plasma, whole blood, urine, GPx, SELENOP) and formulations (selenomethionine, sodium selenite, selenium-enriched yeast), reflecting different metabolic pools and bioavailability. A potential U-shaped association with GDM was identified but remains preliminary. Supplementation trials yielded mixed results, limited by small samples, variable doses, and co-interventions. Current evidence suggests a potential association between maternal selenium and pregnancy outcomes, but heterogeneity and null findings preclude definitive conclusions. Routine supplementation is not supported. Targeted intervention may benefit women with confirmed deficiency, but adequately powered trials are needed to establish optimal timing, dose, and formulation.",
+        "journal": "Biological trace element research",
+        "authors": [
+          "Hongling Zhang",
+          "Lingyun Xu",
+          "Songwei Li",
+          "Xiangyan Li",
+          "Xiaorui Peng",
+          "Yang Li",
+          "Yuanyuan Li",
+          "Yujia Zhou",
+          "Yulu Cheng"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "activityAt": "2026-12-17T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199692/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "母体硒与妊娠结局：异质性证据及与妊娠期糖尿病的潜在U形关联",
+          "researchQuestion": "综合母体硒暴露与妊娠结局的相关证据，并探讨其临床意义。",
+          "studyDesign": "综述，采用叙述性综合；检索PubMed、Web of Science、Embase、Scopus和CNKI，截至2025年12月；使用Newcastle-Ottawa量表和Cochrane RoB 2评价质量；将暴露分为生物标志物、膳食摄入和补充剂三类。",
+          "populationAndSample": "纳入孕妇，或流产后/复发性妊娠丢失后接受评估的女性；研究需测量硒状态或补充情况，并报告妊娠结局或既往妊娠丢失。共识别1,409条记录，综合60篇原始研究报告，代表53个不同研究人群或试验；另保留1篇孟德尔随机化报告作为补充遗传学证据，共计54个不同研究来源、61篇报告。",
+          "methods": "检索5个数据库至2025年12月；纳入孕妇或流产后/复发性妊娠丢失后评估的女性；按硒生物标志物、膳食摄入和补充剂分类暴露；使用Newcastle-Ottawa量表和Cochrane RoB 2进行质量评价；进行叙述性综合，并纳入1篇孟德尔随机化报告作为补充遗传学证据。",
+          "keyResults": "许多研究显示低妊娠期硒与多种不良结局风险增加相关，但结果存在异质性；大型队列报告了无效或反向关联，尤其是早产、低出生体重和高血压性疾病。结果因硒生物标志物（血清、血浆、全血、尿、GPx、SELENOP）和补充剂型（硒代蛋氨酸、亚硒酸钠、富硒酵母）而异，反映出不同的代谢池和生物利用度。观察到与GDM可能存在U形关联，但仍属初步发现。补充试验结果不一，并受样本量小、剂量变化和共同干预限制。",
+          "limitations": "证据异质性和无效结果使结论无法确定；结果因硒生物标志物和补充剂型不同而异；补充试验样本量小、剂量不一并存在共同干预；与GDM的U形关联仍属初步发现。",
+          "clinicalInterpretation": "当前证据提示母体硒与妊娠结局可能存在关联，但异质性和无效结果阻碍了确定性结论，不支持常规补充。对已确认缺乏的女性进行针对性干预可能有益，但仍需足够把握度的试验确定最佳时机、剂量和剂型。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "fb3a28e5e921cf587e4f9fa8c2506c7d27805e1b8d60f17295828892c736281d"
+      },
+      {
+        "id": "pmid:43199875",
+        "pmid": "43199875",
+        "doi": "10.1186/s12885-026-16893-4",
+        "title": "Uterine corpus volume changes during definitive chemoradiotherapy for cervical cancer in pregnancy.",
+        "abstract": "BACKGROUND: Cervical cancer in pregnancy (CCIP) is rare, and evidence on definitive (chemo)radiotherapy is limited. Within our institutional CCIP cohort, we focused on the subset who received definitive concurrent chemoradiotherapy and, using weekly cone beam computed tomography (CBCT), characterized uterine volume dynamics during treatment - an analysis not reported previously - alongside a matched comparison with non-pregnant patients.\nMETHODS: We retrospectively analyzed patients with CCIP who received definitive concurrent chemoradiotherapy at our center between January 1, 2013 and June 30, 2023. As far as the small numbers allowed, each case was matched to non-pregnant patients at a 1:2 ratio by age, year of diagnosis, histology and FIGO 2018 stage; exact balance on all covariates was not achievable. Clinical data and weekly uterine volume on CBCT were analyzed. Given the cohort size, analyses were descriptive and exploratory.\nRESULTS: Five patients with CCIP and ten matched non-pregnant patients were included; all had FIGO 2018 stage III disease. We analyzed 135 CBCT scans. Baseline characteristics did not differ significantly, although the groups were not balanced on every covariate. In patients with CCIP, uterine volume decreased progressively and significantly from week 4 onward relative to baseline (P < 0.05), whereas changes in non-pregnant patients were smaller and non-significant. The relative volume reduction from baseline to week 8 was significantly greater in CCIP than in non-pregnant patients (-52.1% vs. -28.1%, P = 0.003). With follow-up updated to May 2026 (median 38.3 months), distant metastasis occurred in 3/5 (60%) patients with CCIP versus 2/10 (20%) non-pregnant patients, and one patient with CCIP died. Survival endpoints were not formally compared given the sample size.\nCONCLUSIONS: In this small single-center series, delayed definitive chemoradiotherapy after delivery or pregnancy termination was feasible for locally advanced CCIP, and weekly CBCT revealed pronounced uterine volume reduction during treatment that may warrant adaptive replanning. These descriptive findings are hypothesis-generating; the higher rate of distant metastasis and the limited, incompletely matched sample preclude any conclusion of oncological equivalence with non-pregnant patients. Larger studies are needed.",
+        "journal": "BMC cancer",
+        "authors": [
+          "Fuquan Zhang",
+          "Hongnan Zhen",
+          "Hui Guan",
+          "Jie Shen",
+          "Jing Shen",
+          "Lei He",
+          "Weishi Cheng",
+          "Yuliang Sun",
+          "Zhikai Liu"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-28T00:00:00.000Z",
+        "activityAt": "2026-12-17T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199875/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "妊娠期宫颈癌根治性化放疗期间子宫体体积变化",
+          "researchQuestion": "在妊娠期宫颈癌（CCIP）机构队列中，描述接受根治性同步化放疗患者治疗期间基于每周锥形束CT（CBCT）的子宫体积动态变化，并与匹配的非妊娠患者进行比较。",
+          "studyDesign": "单中心回顾性队列分析；纳入2013年1月1日至2023年6月30日接受根治性同步化放疗的CCIP患者；在样本量允许范围内，按年龄、诊断年份、组织学和FIGO 2018分期以1:2比例匹配非妊娠患者；无法在所有协变量上实现精确平衡；鉴于队列规模，分析为描述性和探索性。",
+          "populationAndSample": "5例CCIP患者和10例匹配的非妊娠患者；所有患者均为FIGO 2018 III期疾病；共分析135次CBCT扫描。",
+          "methods": "回顾性分析2013年1月1日至2023年6月30日在本中心接受根治性同步化放疗的CCIP患者，并按1:2比例与年龄、诊断年份、组织学和FIGO 2018分期匹配非妊娠患者；分析临床资料及每周CBCT测量的子宫体积；因样本量小，采用描述性和探索性分析。",
+          "keyResults": "在CCIP患者中，子宫体积自第4周起较基线进行性且显著下降（P<0.05），而非妊娠患者的变化较小且无显著性。从基线至第8周的相对体积下降在CCIP患者中显著大于非妊娠患者（-52.1% vs. -28.1%，P=0.003）。随访更新至2026年5月，中位随访38.3个月；CCIP患者中3/5（60%）发生远处转移，非妊娠患者中2/10（20%）发生远处转移，1例CCIP患者死亡。鉴于样本量，未正式比较生存终点。",
+          "limitations": "小样本单中心系列；患者数量有限且匹配不完整、并非所有协变量均平衡；描述性和探索性分析；仅5例CCIP患者；未正式比较生存终点；可见CCIP患者远处转移率较高，因此不能得出与非妊娠患者肿瘤学等效的结论。",
+          "clinicalInterpretation": "在这一小型单中心系列中，分娩或终止妊娠后延迟根治性化放疗对局部晚期CCIP是可行的；每周CBCT显示治疗期间子宫体积明显缩小，可能提示需要适应性重新计划。这些描述性发现具有假设生成性质；较高的远处转移率及有限且匹配不完整的样本，不能支持与非妊娠患者肿瘤学等效的结论，仍需更大规模研究。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "b91fa1f5fd1b549402a2f612ff8f71864fd9c78929952fc06d732950f72ddc29"
+      }
+    ]
+  }
+}
