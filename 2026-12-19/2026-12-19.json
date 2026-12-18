@@ -1,0 +1,281 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-18T23:01:02.104Z",
+    "dataAsOf": "2026-12-18T23:01:02.104Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及低资源与中等收入国家宫颈癌前病变治疗的成本及成本效果：一项系统综述、普遍筛查与基于危险因素筛查诊断妊娠期糖尿病或孕期糖尿病、低资源与中等收入国家孕期女性复合微量营养素补充。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43207047",
+        "pmid": "43207047",
+        "doi": "10.1186/s13643-026-03333-4",
+        "title": "Cost and cost-effectiveness of cervical precancerous lesion treatment in low- and middle-income countries: a systematic review.",
+        "abstract": "BACKGROUND: Cervical cancer is the second leading cause of cancer mortality among women in low- and middle-income countries (LMICs), which accounts for approximately 90% of all cervical cancer deaths. This review aimed to collate data concerning the cost and cost-effectiveness of the recommended strategies for treating cervical precancerous lesions in LMICs.\nMETHODS: A systematic search was conducted in MEDLINE, EMBASE, Web of Science, and health economics databases, and the grey literature. All studies which reported economic evaluation of treatment strategies for cervical pre-cancer in English language were included. Rayyan and Endnote Software were used for screening followed by a risk of bias assessment by two independent reviewers. Cost and cost-effectiveness information were extracted and converted to 2023 US Dollars using CCEMG-EPPI Centre Cost Converter tool.\nRESULTS: Twenty-eight studies were identified and included in the review. The provider costs ranged from $5.38 in Thailand to $244.42 in Zimbabwe for cryotherapy, from $22.80 in Kenya to $2915.71 in China for loop electrosurgical excision procedure (LEEP) and from $131.34 in China to $822.57 in Thailand for cold knife cone (CKC). Thermal ablation costs ranged from $13.25 in China to $54.91 in Zambia. The costs of cryotherapy were $50.03 and $107.07 for LEEP in Kenya from a societal perspective. Three studies assessed cost-effectiveness of treatment strategies, two reported thermal ablations to be the most cost-effectiveness treatment strategy compared to cryotherapy and LEEP, while another found cryotherapy to be cost-effective when compared to LEEP.\nCONCLUSION: We found few studies about the costs and economic evaluation of treatment interventions for cervical precancerous lesions have been conducted in LMICs. The costs exhibited significant variability and are relatively high, which underscores the need for policies advocating for universal health coverage for cervical cancer interventions.\nSYSTEMATIC REVIEW REGISTRATION: PROSPERO CRD42022333979.",
+        "journal": "Systematic reviews",
+        "authors": [
+          "Alphonsina Kagaigai",
+          "Amani Thomas Mori",
+          "Grace Mallange",
+          "Oddvar Martin Kaarbøe"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-09-29T00:00:00.000Z",
+        "activityAt": "2026-12-18T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207047/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "低资源与中等收入国家宫颈癌前病变治疗的成本及成本效果：一项系统综述",
+          "researchQuestion": "汇总低资源与中等收入国家（LMICs）中推荐的宫颈癌前病变治疗策略的成本及成本效果数据。",
+          "studyDesign": "系统综述；检索MEDLINE、EMBASE、Web of Science、卫生经济学数据库及灰色文献，纳入报告宫颈癌前病变治疗策略经济学评价的英文研究；使用Rayyan和Endnote筛选，由两名独立评价者进行偏倚风险评估；成本按CCEMG-EPPI Centre Cost Converter工具转换为2023年美元。",
+          "populationAndSample": "共纳入28项来自LMICs的研究；摘要未报告各研究样本量或总样本量。",
+          "methods": "提取成本与成本效果信息，并统一转换为2023年美元；进行偏倚风险评估。",
+          "keyResults": "提供者成本方面：冷冻治疗（cryotherapy）从泰国5.38美元到津巴布韦244.42美元；宫颈环形电切术（LEEP）从肯尼亚22.80美元到中国2915.71美元；冷刀锥切术（CKC）从中国131.34美元到泰国822.57美元；热消融从中国13.25美元到赞比亚54.91美元。肯尼亚社会视角下冷冻治疗成本为50.03美元，LEEP为107.07美元。3项研究评估治疗策略的成本效果：2项报告热消融相较冷冻治疗和LEEP最具成本效果，另1项发现冷冻治疗相较LEEP具有成本效果。",
+          "limitations": "作者指出，LMICs中关于宫颈癌前病变治疗干预成本和经济学评价的研究较少；成本呈现显著变异且相对较高。纳入研究仅限英文；仅3项研究评估成本效果；摘要未报告各研究偏倚风险评估的具体结果。",
+          "clinicalInterpretation": "该综述提示LMICs中宫颈癌前病变治疗成本差异很大且经济评价证据有限，作者强调需要推动宫颈癌干预全民健康覆盖的政策；这些发现不应被解读为具体治疗策略的临床推荐或指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "ad0838ca28510cd9badb91d16a4fbbcaaf6828a3f7aefc6a6044dd768694d47f"
+      },
+      {
+        "id": "pmid:43209158",
+        "pmid": "43209158",
+        "doi": "10.1002/14651858.cd016294",
+        "title": "Universal versus risk factor-based screening for the diagnosis of gestational diabetes or diabetes in pregnancy.",
+        "abstract": "RATIONALE: Guidelines disagree on universal versus risk factor-based screening for diabetes in pregnancy. Whether universal screening improves maternal and infant outcomes remains uncertain. Previous reviews found insufficient evidence to favour either strategy, but they were conducted before the 2013 World Health Organization (WHO) classification that distinguished gestational diabetes mellitus from diabetes in pregnancy, warranting an updated assessment of the evidence.\nOBJECTIVES: To assess the effects of universal versus risk factor-based screening for hyperglycaemia in pregnant women.\nSEARCH METHODS: We searched CENTRAL, the Cochrane Database of Systematic Reviews, MEDLINE and Embase, together with trial registry records identified through CENTRAL (ClinicalTrials.gov; WHO ICTRP) and grey literature captured through Embase. We also performed reference checking, received suggestions from the WHO guideline panel and contacted study authors. The latest search date was 12 December 2025. We applied no language or date restrictions but excluded preprints and conference abstracts.\nELIGIBILITY CRITERIA: We included individual and cluster-randomised controlled trials (RCTs) in pregnant women without gestational diabetes, or without knowing whether they had gestational diabetes or pre-existing type 1 or type 2 diabetes, comparing protocols, guidelines or programmes of universal screening with risk factor-based screening for hyperglycaemia, using one- or two-step strategies (fasting plasma glucose, glycated haemoglobin or oral glucose tolerance test) and any author-defined diagnostic thresholds. We included non-randomised studies of interventions (NRSIs) with contemporaneous comparison groups in which both screening strategies were explicitly defined.\nOUTCOMES: Our critical outcomes were perinatal death; admission to neonatal intensive care; neonatal hypoglycaemia; large for gestational age; shoulder dystocia and birth trauma; hyperbilirubinaemia; respiratory distress syndrome; hypertensive disorders of pregnancy; maternal death; antenatal hospitalisation; maternal admission to intensive care; requirement for pharmacological treatment for hyperglycaemia; maternal infections; postpartum glucose intolerance or diabetes within 15 years of birth; diagnosis of gestational diabetes or diabetes in pregnancy; antenatal admissions and length of stay; maternal emergency department visits; length of postnatal and neonatal hospitalisation; accessibility and costs of care; and compliance with screening and follow-up guidelines.\nRISK OF BIAS: We used the Cochrane RoB 2 tool for randomised trials and ROBINS-I V2 for NRSIs, assessed per outcome and in duplicate. We assessed the trustworthiness of included trials using an adapted version of the INSPECT-SR tool.\nSYNTHESIS METHODS: We planned to conduct random-effects meta-analyses. As only one study contributed to each outcome, we report single-study estimates (risk ratios (RR) or mean differences (MD) with 95% CIs) within a structured synthesis; meta-analysis, subgroup, sensitivity and reporting bias analyses were not possible. We used GRADE to assess the certainty of the evidence for each outcome.\nINCLUDED STUDIES: We included two studies with 187,925 participants: one quasi-randomised trial published in 2000 (3742 women attending outpatient obstetric clinics at a national maternity hospital in Ireland over 24 months) and one NRSI from 2014 using nationwide registry data from 43 maternal health care areas in Sweden (184,183 women registered between 2011 and 2012). Mean maternal age ranged from 27.3 to 31.4 years. Almost all outcomes from the included trial were measured only in the subgroup of women with gestational diabetes at follow-up.\nSYNTHESIS OF RESULTS: Child-related outcomes. No study measured perinatal death. We are very uncertain whether universal screening reduces admission to neonatal intensive care (RR 0.15, 95% CI 0.02 to 1.24; I² not applicable; 1 study, 62 participants; very low-certainty evidence). The effect on neonatal hypoglycaemia was not estimable, as no events occurred in either group (1 quasi-RCT, 62 participants; very low-certainty evidence). We are very uncertain whether universal screening reduces large for gestational age (RR 0.43, 95% CI 0.16 to 1.13; I² not applicable; 1 study, 62 participants; very low-certainty evidence). No included study reported shoulder dystocia. We are very uncertain whether universal screening reduces hyperbilirubinaemia (RR 0.19, 95% CI 0.02 to 1.63; I² not applicable; 1 study, 62 participants; very low-certainty evidence). No study measured respiratory distress syndrome. Maternal outcomes. We are very uncertain whether universal screening reduces pre-eclampsia among women with gestational diabetes (RR 0.09, 95% CI 0.00 to 1.54; I² not applicable; 1 study, 62 participants; very low-certainty evidence). No included study reported maternal death, antenatal hospitalisation, admission to intensive care, requirement for pharmacological treatment for hyperglycaemia, maternal infections, or postpartum glucose intolerance or diabetes within 15 years after birth. Health service outcomes. We are very uncertain whether universal screening increases the detection of gestational diabetes (RR 1.85, 95% CI 1.12 to 3.04; I² not applicable; 1 study, 3152 participants; very low-certainty evidence). No included study reported antenatal admissions to hospital for the mother, maternal emergency department visits, length of postnatal hospitalisation for the mother, length of neonatal hospitalisation for the infant, accessibility or costs of care, or compliance with screening and follow-up guidelines. The NRSI, at critical risk of bias as it made no attempt to control for confounding, reported gestational diabetes in 2.2% of women screened universally versus 0.8% to 2.9% under three risk factor-based regimens, and similar proportions of large and small for gestational age infants. No study reported the detection of previously undiagnosed diabetes in pregnancy separately from gestational diabetes.\nAUTHORS: Universal screening may increase the detection of gestational diabetes compared with risk factor-based screening, but the evidence is very uncertain. For maternal and child health outcomes, the available data are of very low certainty, and so we are not able to draw conclusions about the effects of universal compared with risk factor-based screening. No studies evaluated perinatal death or maternal death, and no data are available relating to the detection of previously undiagnosed diabetes in pregnancy. It was not clear if adverse effects were monitored and reported in the included studies. The current studies predate the 2013 World Health Organization (WHO) classification. Adequately powered trials and rigorously analysed non-randomised studies, using current diagnostic criteria and reporting outcomes for all screened women, are needed.\nFUNDING: This Cochrane review was funded in part by the World Health Organization and the UNDP-UNFPA-UNICEF-WHO-World Bank Special Programme of Research, Development and Research Training in Human Reproduction (HRP), Switzerland, as part of the development of guidelines for hyperglycaemia in pregnancy.\nREGISTRATION: PROSPERO (CRD420251080688).",
+        "journal": "The Cochrane database of systematic reviews",
+        "authors": [
+          "Anna H Noel-Storr",
+          "Barkha Sirwani",
+          "Eva Madrid",
+          "Giovanna E Reyes-Neyra",
+          "Juan Va Franco",
+          "Katarzyna Wróblewska-Seniuk",
+          "Nicolás Meza",
+          "Nicole Skoetz",
+          "Rosa Corcoy",
+          "Sandra Tiller",
+          "Susan Banda",
+          "Ylva Carlsson"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "activityAt": "2026-12-18T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43209158/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "普遍筛查与基于危险因素筛查诊断妊娠期糖尿病或孕期糖尿病",
+          "researchQuestion": "评估对孕妇高血糖采用普遍筛查与基于危险因素筛查的效果差异。",
+          "studyDesign": "Cochrane系统综述；纳入个体随机和整群随机对照试验（RCT），以及两种筛查策略均有明确定义、具有同期对照组的非随机干预研究（NRSI）；检索截至2025年12月12日，无语言或日期限制，排除预印本和会议摘要；使用RoB 2、ROBINS-I V2和改编版INSPECT-SR工具评估偏倚和可信度；计划随机效应Meta分析，但每个结局仅1项研究贡献数据，故采用结构化合成；使用GRADE评估证据确定性。",
+          "populationAndSample": "纳入2项研究，共187,925名参与者：1项2000年发表的类随机试验，在爱尔兰一家国家级产科医院门诊产科诊所24个月内纳入3742名女性；1项2014年NRSI，使用瑞典43个孕产妇保健区域的全国登记数据，纳入2011—2012年登记的184,183名女性。平均孕产妇年龄为27.3—31.4岁。该试验的几乎所有随访结局仅在随访时患有妊娠期糖尿病的女性亚组中测量。",
+          "methods": "比较普遍筛查与基于危险因素筛查高血糖的方案、指南或项目，可采用一步法或两步法（空腹血糖、糖化血红蛋白或口服葡萄糖耐量试验）及作者定义的诊断阈值；评估母婴健康、卫生服务结局，并按结局进行GRADE分级。",
+          "keyResults": "儿童相关结局：无研究测量围产期死亡；普遍筛查是否降低新生儿重症监护入院非常不确定（RR 0.15，95% CI 0.02—1.24；1项研究，62名参与者；证据确定性极低）；新生儿低血糖因两组均无事件而无法估计（1项类RCT，62名参与者；证据确定性极低）；普遍筛查是否降低大于胎龄儿非常不确定（RR 0.43，95% CI 0.16—1.13；1项研究，62名参与者；证据确定性极低）；无研究报告肩难产；普遍筛查是否降低高胆红素血症非常不确定（RR 0.19，95% CI 0.02—1.63；1项研究，62名参与者；证据确定性极低）；无研究测量呼吸窘迫综合征。母体结局：在妊娠期糖尿病患者中，普遍筛查是否降低子痫前期非常不确定（RR 0.09，95% CI 0.00—1.54；1项研究，62名参与者；证据确定性极低）；无研究报告孕产妇死亡、产前住院、入住重症监护、需要降糖药物治疗、母体感染或产后15年内糖耐量异常或糖尿病。卫生服务结局：普遍筛查是否增加妊娠期糖尿病检出非常不确定（RR 1.85，95% CI 1.12—3.04；1项研究，3152名参与者；证据确定性极低）；无研究报告孕妇产前住院、孕产妇急诊就诊、产后住院时长、新生儿住院时长、医疗可及性或成本、筛查及随访指南依从性。该NRSI因未尝试控制混杂而处于极高偏倚风险，报告普遍筛查女性妊娠期糖尿病比例为2.2%，三种基于危险因素的方案下为0.8%—2.9%，大于胎龄儿和小于胎龄儿比例相似。无研究将孕期既往未诊断糖尿病的检出与妊娠期糖尿病分开报告。",
+          "limitations": "证据确定性极低，无法就普遍筛查与基于危险因素筛查对母婴健康结局的影响得出结论；无研究评估围产期死亡或孕产妇死亡；无关于孕期既往未诊断糖尿病检出的数据；不清楚纳入研究是否监测并报告不良效应；纳入研究早于2013年WHO分类；NRSI存在极高偏倚风险；由于每个结局仅1项研究，无法进行Meta分析、亚组分析、敏感性分析和报告偏倚分析。",
+          "clinicalInterpretation": "普遍筛查可能较基于危险因素筛查提高妊娠期糖尿病检出，但证据非常不确定；现有母婴健康结局数据确定性极低，不能据此判断两种筛查策略的优劣。作者呼吁开展样本量充分、采用当前诊断标准并报告所有接受筛查女性结局的试验及严格分析的非随机研究；该综述不构成筛查指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "a341f5b454d974fc31f5b4798e2416b7c1ae47192080e09c0b140d050ed3d7af"
+      },
+      {
+        "id": "pmid:43205459",
+        "pmid": "43205459",
+        "doi": "10.1002/14651858.cd004905.pub7",
+        "title": "Multiple micronutrient supplementation for women during pregnancy in low- and middle-income countries.",
+        "abstract": "RATIONALE: Pregnancy increases the micronutrient requirements of mothers and their developing fetuses, often exacerbating micronutrient deficiencies already experienced by women in low- and middle-income countries (LMICs). In 2020, the World Health Organization (WHO) recommended antenatal multiple micronutrient supplementation (MMS) in the context of rigorous research. Since then, there have been new MMS trials and their inclusion in our review updates the evidence on key outcomes. This is an update of a Cochrane review published in 2006 and previously updated in 2012, 2015, 2017, and 2019.\nOBJECTIVES: To evaluate the benefits and harms of oral multiple micronutrient supplementation (MMS) for pregnant women in low- and middle-income countries (LMICs), compared with iron and folic acid and/or placebo, for maternal, fetal, and infant health outcomes.\nSEARCH METHODS: For this update, we searched Cochrane Central Register of Controlled Trials (CENTRAL), MEDLINE, Embase, CINAHL, ClinicalTrials.gov, the WHO International Clinical Trials Registry Platform (ICTRP), and reference lists of retrieved studies to September 2025. We also contacted experts in the field.\nELIGIBILITY CRITERIA: Individually-randomized and cluster-randomized controlled trials evaluating MMS with iron and folic acid during pregnancy and its effects on maternal and infant outcomes were eligible, irrespective of the language or publication status of the trials. We excluded quasi-randomized trials and observational studies. Eligible comparators were iron with or without folic acid, or placebo. In this updated review, trials that continued preconception supplementation into pregnancy were eligible, and trials had to be conducted in LMICs.\nOUTCOMES: Our 'critical' infant outcomes included preterm birth, small-for-gestational age (SGA), low birthweight (LBW), small vulnerable newborns (SVN), stillbirth, neonatal mortality, and infant mortality. Critical maternal outcomes included anemia, mode of delivery, excessive weight gain, miscarriage, hemoglobin level, side effects, and well-being or satisfaction. We also assessed prespecified 'important' infant and maternal outcomes.\nRISK OF BIAS: We assessed the risk of bias (RoB) in all included trials using the Cochrane risk of bias tool RoB 1.\nSYNTHESIS METHODS: Two review authors independently assessed trials for inclusion, assessed their risk of bias, extracted data, and checked data for accuracy. We quantitatively synthesized results using random-effects meta-analysis, and assessed the certainty of the evidence using the GRADE approach.\nINCLUDED STUDIES: For this review update, we included six new trials, five of which were identified in the updated search, while one was previously classified as an ongoing study. We included 26 trials (involving 186,305 women), though only 24 trials (involving 170,330 women) contributed data to meta-analysis. Twelve trials were cluster-randomized and 14 were individually randomized. All 26 trials compared MMS to iron with or without folic acid.\nSYNTHESIS OF RESULTS: Multiple micronutrient supplementation with iron and folic acid versus iron with or without folic acid (24 trials) Critical infant outcomes MMS with iron and folic acid probably reduced the risk of SGA births (RR 0.92, 95% CI 0.87 to 0.97; 18 trials, 58,870 participants; moderate-certainty evidence) and the risk of LBW (RR 0.88, 95% CI 0.85 to 0.91; 20 trials, 70,888 participants; moderate-certainty evidence) compared to supplementation with iron (with or without folic acid). MMS also probably reduced the risk of SVN (RR 0.91, 95% CI 0.83 to 0.99; 1 trial, 1520 participants; moderate-certainty evidence), with the caveat that only one trial reported this outcome. MMS may have reduced the risk of preterm births (RR 0.95, 95% CI 0.89 to 1.00; 20 trials, 94,139 participants; low-certainty evidence). MMS probably makes little or no difference to stillbirth risk (RR 0.93, 95% CI 0.85 to 1.02; 19 trials, 101,078 participants; moderate-certainty evidence), though the confidence interval just crossed the line of no effect. We found that MMS may also result in little or no difference to neonatal mortality risk (RR 0.99, 95% CI 0.89 to 1.09; 15 trials, 83,588 participants; low-certainty evidence). MMS had an uncertain effect on infant mortality, which included the possibility of an appreciable increase or decrease in risk (RR 1.20, 95% CI 0.77 to 1.87; 3 trials, 16,338 participants; low-certainty evidence). Critical maternal outcomes MMS probably results in little or no difference in maternal anemia (RR 1.01, 95% CI 0.96 to 1.07; 12 trials, 31,749 participants; moderate-certainty evidence), and may result in little or no difference in miscarriage (RR 0.96, 95% CI 0.89 to 1.04; 15 trials, 117,617 participants; low-certainty evidence) and hemoglobin concentration in the third trimester (MD 0.52 g/L, 95% CI -0.46 g/L lower to 1.49 g/L higher; 7 trials, 6544 participants; low-certainty evidence). Conversely, MMS probably increases cesarean section (RR 1.14, 95% CI 1.00 to 1.31; 6 trials, 14,296 participants; moderate-certainty evidence), although the magnitude of effect remains uncertain. We are uncertain whether MMS increases excessive gestational weight gain (RR 1.09, 95% CI 0.78 to 1.54; 2 trials, 8453 participants; very low-certainty evidence) or increases the risk of gastrointestinal side effects, such as diarrhea (RR 0.75, 95% CI 0.35 to 1.61; 3 trials, 3688 participants; very low-certainty evidence) and vomiting (RR 0.96, 95% CI 0.68 to 1.37; 5 trials, 6861 participants; very low-certainty evidence). Multiple micronutrient supplementation with iron and folic acid versus placebo (0 trials) No trials evaluated this comparison.\nAUTHORS: Our findings suggest a positive impact of MMS with iron and folic acid on several birth outcomes, especially fetal growth. MMS in pregnancy probably leads to a reduction in the number of babies considered to be of LBW or SGA and the number of babies categorized as SVN, and may reduce the number of preterm births. While MMS may make little or no difference to the risk of stillbirth or neonatal mortality, the effect of MMS on infant mortality is inconclusive and includes possible benefits and harms that are likely attributable to various factors, including labor complications and quality of care in the first year after birth. The review's findings provide updated information on the replacement of iron and folic acid supplements with MMS for pregnant women residing in LMICs.\nFUNDING: The Bill & Melinda Gates Foundation REGISTRATION: The protocol for this updated review was prospectively registered on PROSPERO on 9 October 2024.",
+        "journal": "The Cochrane database of systematic reviews",
+        "authors": [
+          "Emily C Keats",
+          "Georgia Dominguez",
+          "Rachel Lee Him",
+          "Zulfiqar A Bhutta"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "activityAt": "2026-12-17T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43205459/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "低资源与中等收入国家孕期女性复合微量营养素补充",
+          "researchQuestion": "评估低资源与中等收入国家（LMICs）孕妇口服复合微量营养素补充（MMS）相较铁和叶酸和/或安慰剂对母体、胎儿和婴儿健康结局的获益与危害。",
+          "studyDesign": "Cochrane系统综述更新；纳入评估孕期MMS（含铁和叶酸）的个体随机和整群随机对照试验，排除类随机试验和观察性研究；比较组为铁（伴或不伴叶酸）或安慰剂；本次更新要求试验在LMICs开展；检索截至2025年9月；使用Cochrane RoB 1工具评估偏倚风险，采用随机效应Meta分析和GRADE分级。",
+          "populationAndSample": "纳入26项试验，共186,305名女性；其中24项试验（170,330名女性）贡献Meta分析数据；12项为整群随机，14项为个体随机。全部26项试验均比较MMS与铁（伴或不伴叶酸）。",
+          "methods": "由两名评价者独立筛选试验、评估偏倚风险、提取并核对数据；对二分类和连续性结局进行随机效应Meta分析，并使用GRADE评估证据确定性。",
+          "keyResults": "MMS加铁和叶酸与铁（伴或不伴叶酸）比较（24项试验）：关键婴儿结局方面，MMS可能降低小于胎龄儿（SGA）风险（RR 0.92，95% CI 0.87—0.97；18项试验，58,870名参与者；中等确定性证据）和低出生体重（LBW）风险（RR 0.88，95% CI 0.85—0.91；20项试验，70,888名参与者；中等确定性证据）；MMS也可能降低小于胎龄脆弱新生儿（SVN）风险（RR 0.91，95% CI 0.83—0.99；1项试验，1520名参与者；中等确定性证据），但仅1项试验报告该结局；MMS可能降低早产风险（RR 0.95，95% CI 0.89—1.00；20项试验，94,139名参与者；低确定性证据）；MMS对死产风险可能几乎无影响或无影响（RR 0.93，95% CI 0.85—1.02；19项试验，101,078名参与者；中等确定性证据），但置信区间刚好跨过无效线；MMS对新生儿死亡风险也可能几乎无影响或无影响（RR 0.99，95% CI 0.89—1.09；15项试验，83,588名参与者；低确定性证据）；MMS对婴儿死亡的影响不确定，可能包含风险明显增加或降低（RR 1.20，95% CI 0.77—1.87；3项试验，16,338名参与者；低确定性证据）。关键母体结局方面，MMS对母体贫血可能几乎无影响或无影响（RR 1.01，95% CI 0.96—1.07；12项试验，31,749名参与者；中等确定性证据），对流产可能几乎无影响或无影响（RR 0.96，95% CI 0.89—1.04；15项试验，117,617名参与者；低确定性证据），对孕晚期血红蛋白浓度可能几乎无影响或无影响（MD 0.52 g/L，95% CI -0.46 g/L至1.49 g/L；7项试验，6544名参与者；低确定性证据）；相反，MMS可能增加剖宫产（RR 1.14，95% CI 1.00—1.31；6项试验，14,296名参与者；中等确定性证据），但效应幅度仍不确定；MMS是否增加妊娠期体重过度增长（RR 1.09，95% CI 0.78—1.54；2项试验，8453名参与者；极低确定性证据）或增加腹泻（RR 0.75，95% CI 0.35—1.61；3项试验，3688名参与者；极低确定性证据）、呕吐（RR 0.96，95% CI 0.68—1.37；5项试验，6861名参与者；极低确定性证据）等胃肠道副作用尚不确定。MMS加铁和叶酸与安慰剂比较：无试验评估该比较。",
+          "limitations": "仅纳入LMICs试验；无MMS与安慰剂比较的试验；SVN结局仅1项试验报告；婴儿死亡效应不确定且证据确定性低；部分母体结局（体重增长、胃肠道副作用）证据确定性极低；摘要未报告各试验严重不良事件细节。",
+          "clinicalInterpretation": "在LMICs孕妇中，MMS加铁和叶酸可能降低SGA和LBW，并可能降低早产；对死产和新生儿死亡可能几乎无影响或无影响，对婴儿死亡的影响尚不确定。作者认为这些结果提供了关于在LMICs孕妇中以MMS替代铁和叶酸补充的更新信息，但不应直接改写为指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "f677637cd0f0cf75e5a327f3c2597e16a0f0746e494f8769a4c4bd1478603b5f"
+      },
+      {
+        "id": "pmid:43207389",
+        "pmid": "43207389",
+        "doi": "10.1111/ajo.70226",
+        "title": "Maternal and Neonatal Glycaemic Responses Following Antenatal Corticosteroids-A Secondary Analysis of the PRECeDe Pilot Trial.",
+        "abstract": "BACKGROUND: It is unclear if the benefits of antenatal corticosteroids (ACS) in reducing neonatal respiratory morbidity are outweighed by the risks of maternal hyperglycaemia and neonatal hypoglycaemia in women with diabetes or infants born via a late preterm or early term planned caesarean section (CS).\nAIMS: This study was a secondary analysis of the PRECeDe Pilot trial, designed to characterise the patterns of maternal and neonatal glycaemic responses following ACS or placebo in women with pregestational or gestational diabetes undergoing planned, pre-labour CS between 35 +0 and 38 +6 weeks' gestation.\nMATERIALS AND METHODS: Participants from the PRECeDe pilot (ACTRN12619001475134) were randomised to receive either two injections of betamethasone (11.4 mg) or normal saline placebo, 24 hours apart, within 7 days of planned CS. Glycaemic data from 47 women (22 ACS, 25 placebo) and 51 neonates (24 ACS, 27 placebo) were analysed. The primary outcome measure was the maternal peak, nadir and time to peak blood glucose (BG).\nRESULTS: ACS resulted in higher mean antenatal BG (7.3 vs. 5.5 mmol/L) with peaks at approximately 7-9 hours and 33-36 hours following the first dose. ACS significantly increased maternal BG compared with placebo (F = 18.11, p < 0.01). This effect was consistent across fasting, pre-prandial and post-prandial measurement times. Postnatal hyperglycaemia was more frequent following ACS (18% vs. 12%), while neonatal hypoglycaemia was less frequent (38% vs. 48%).\nCONCLUSIONS: Maternal hyperglycaemia is associated with ACS administration in women with diabetes. Understanding the temporal pattern of maternal hyperglycaemia post ACS will enable improved maternal glycaemic monitoring and insulin titration in women with diabetes. Larger trials are required to investigate the relationship between maternal hyperglycaemia and neonatal hypoglycaemia following ACS exposure.",
+        "journal": "The Australian & New Zealand journal of obstetrics & gynaecology",
+        "authors": [
+          "Annabel Jones",
+          "Carey Wilson",
+          "Christopher J Yates",
+          "Devaang A Kevat",
+          "Joanne M Said",
+          "Klea Atallah",
+          "Lex W Doyle",
+          "Mishael Thomas",
+          "Rosalynn Pszczola"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "activityAt": "2026-12-18T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207389/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 98.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "产前糖皮质激素后母体与新生儿血糖反应——PRECeDe试点试验的二次分析",
+          "researchQuestion": "描述患有孕前或妊娠期糖尿病、在35+0至38+6周接受计划性临产前剖宫产的女性中，使用产前糖皮质激素（ACS）或安慰剂后的母体和新生儿血糖反应模式。",
+          "studyDesign": "PRECeDe试点试验的二次分析；试点试验为随机对照试验（ACTRN12619001475134），参与者随机接受两次倍他米松（11.4 mg）注射或生理盐水安慰剂，间隔24小时，均在计划剖宫产前7天内给药。",
+          "populationAndSample": "分析47名女性（22名ACS，25名安慰剂）和51名新生儿（24名ACS，27名安慰剂）的血糖数据；女性患有孕前或妊娠期糖尿病，接受35+0至38+6周计划性临产前剖宫产。",
+          "methods": "分析母体和新生儿血糖数据；主要结局为母体血糖峰值、最低值及达峰时间。",
+          "keyResults": "ACS组平均产前血糖更高（7.3 vs. 5.5 mmol/L），峰值约在首剂后7—9小时和33—36小时出现。与安慰剂相比，ACS显著升高母体血糖（F=18.11，p<0.01），该效应在空腹、餐前和餐后测量时间点一致。ACS组产后高血糖更常见（18% vs. 12%），而新生儿低血糖较少见（38% vs. 48%）。",
+          "limitations": "这是小型试点试验的二次分析，样本量小；作者指出需要更大规模试验来研究ACS暴露后母体高血糖与新生儿低血糖之间的关系。摘要未报告其他局限性。",
+          "clinicalInterpretation": "在患有糖尿病的女性中，ACS给药与母体高血糖相关；了解ACS后母体高血糖的时间模式可能有助于改进血糖监测和胰岛素滴定。但该研究样本量小，且母体高血糖与新生儿低血糖的关系尚需更大试验验证，不能据此形成临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "24f9877695ce9701b136da128001d32d54e527201db3f5d4e287273dc493dd79"
+      },
+      {
+        "id": "pmid:43200037",
+        "pmid": "43200037",
+        "doi": "10.1186/s13014-026-02959-x",
+        "title": "Body composition and systemic inflammation as predictors of survival in locally advanced cervical cancer patients undergoing primary radio-chemotherapy: a subgroup analysis of a prospective randomized trial.",
+        "abstract": "OBJECTIVES: The impact of obesity, sarcopenia, and chronic inflammation on clinical outcomes in various cancer entities is well-documented. However, the role of these factors in cervical cancer is not yet fully elucidated. In this study, we examined baseline body composition and serum inflammation parameters in patients with locally advanced cervical cancer undergoing concurrent chemoradiotherapy.\nMETHODS: This exploratory post-hoc analysis included patients from the randomized Uterus-11 trial (NCT01049100) with available baseline clinical, laboratory and anthropometric data and an evaluable radiotherapy-planning CT image at L4. Body composition was assessed on planning CT before chemoradiotherapy. Associations of overall survival (OS) and progression-free survival (PFS) with these parameters were evaluated using Kaplan-Meier and Cox proportional-hazards models.\nRESULTS: From 255 patients, 83 were eligible for analysis with a median follow-up of 50 months. There were 23 deaths and 24 PFS events and 15 patients had a recorded relapse/progression, with overlap between relapse and death events. While the body-mass-index and local, intrapelvic fat content was not significantly associated with survival, univariate analyses revealed that measures of visceral obesity such as a high waist circumference (≥968 mm), increased waist-to-hip-ratio (≥0.96) and relative fat mass (>42.2%), were associated with significantly shorter survival. A psoas muscle index lower than 3.011, indicative of sarcopenia, and elevated systemic inflammation, as manifested by leukocytosis (>10 × 10 3 /µl) and stage 1 modified Glasgow-Prognostic-Score, were also identified as negative prognostic factors. In multivariate analysis, psoas muscle index and leukocytosis remained independent negative prognostic factors besides stage IVA disease.\nCONCLUSION: These post-hoc analyses of this homogeneous, well-characterized trial data set suggest that baseline body composition and inflammation parameters might represent prognostic markers in locally advanced cervical cancer patients undergoing chemoradiotherapy. Here, sarcopenia and systemic inflammation were independent negative prognostic factors. If proven in future prospective studies, pre-therapeutic body composition and inflammation parameters might stratify clinical decision makings.",
+        "journal": "Radiation oncology (London, England)",
+        "authors": [
+          "Audrey Tsunoda",
+          "Carminia Lapuz",
+          "Christhardt Koehler",
+          "Janis Morgenthaler",
+          "Maike Trommer",
+          "Mark Tacey",
+          "Richard Khor",
+          "Sebastian Theurich",
+          "Simone Ferdinandus",
+          "Simone Marnitz"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "activityAt": "2026-12-17T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43200037/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 98.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "身体成分和全身炎症作为接受初次放化疗的局部晚期宫颈癌患者生存预测因素：一项前瞻性随机试验的亚组分析",
+          "researchQuestion": "在接受同步放化疗的局部晚期宫颈癌患者中，评估基线身体成分和血清炎症参数与生存结局的关系。",
+          "studyDesign": "随机Uterus-11试验（NCT01049100）的探索性事后分析；纳入具有基线临床、实验室和人体测量数据以及L4水平可评估放疗计划CT图像的患者；在放化疗前通过计划CT评估身体成分；使用Kaplan-Meier和Cox比例风险模型评估总生存（OS）和无进展生存（PFS）与这些参数的关联。",
+          "populationAndSample": "255名患者中83名符合分析条件；中位随访50个月；记录到23例死亡、24例PFS事件，15名患者有复发/进展记录，复发与死亡事件之间存在重叠。",
+          "methods": "基于放疗计划CT评估身体成分；分析基线身体成分、血清炎症参数与OS和PFS的关联，并进行单变量和多变量Cox分析。",
+          "keyResults": "体重指数和局部盆腔内脂肪含量与生存无显著关联；单变量分析显示，内脏肥胖指标如高腰围（≥968 mm）、腰臀比升高（≥0.96）和相对脂肪量>42.2%与生存显著缩短相关。腰大肌指数低于3.011（提示肌少症）以及全身炎症升高，表现为白细胞增多（>10×10^3/µl）和修订版Glasgow预后评分1期，也被识别为负性预后因素。多变量分析中，除IVA期疾病外，腰大肌指数和白细胞增多仍是独立的负性预后因素。",
+          "limitations": "这是探索性事后分析，255名患者中仅83名符合分析条件；作者指出这些预后标志物仍需未来前瞻性研究验证；摘要未报告其他局限性。",
+          "clinicalInterpretation": "该事后分析提示，在局部晚期宫颈癌放化疗患者中，基线肌少症和全身炎症可能是独立负性预后因素；作者认为若未来前瞻性研究证实，治疗前身体成分和炎症参数可能有助于分层临床决策，但目前不能作为既定临床决策依据。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "df51fd50b36e9e7959e85e30373c28d015ef3184fa6016b3b6b65e728c7f3bac"
+      }
+    ]
+  }
+}
