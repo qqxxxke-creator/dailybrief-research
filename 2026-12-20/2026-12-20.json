@@ -1,0 +1,271 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-19T22:29:23.169Z",
+    "dataAsOf": "2026-12-19T22:29:23.169Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及2019年中国归因于人乳头瘤病毒感染的癌症发病率和死亡率估计、印度口腔癌、乳腺癌和宫颈癌筛查的障碍与促进因素：系统综述、模拟教学对护士和助产士子痫前期照护知识与自我效能的影响：随机对照试验。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43200837",
+        "pmid": "43200837",
+        "doi": "10.1002/cam4.72586",
+        "title": "Estimation of Cancer Incidence and Mortality Attributable to Human Papillomavirus Infection in China, 2019.",
+        "abstract": "BACKGROUND: Persistent infection with high-risk human papillomavirus (HPV) causes cervical cancer, and it also causes some cancers at other anogenital sites and in the head and neck. Here we estimated the incidence and mortality of HPV-attributable cancers in China in 2019 using primarily China-specific, cancer site-specific PAFs, providing baseline evidence before the first domestically made HPV vaccine was approved in China.\nMETHODS: HPV prevalence, HPV positivity among cancer cases, and relative risk estimates were obtained through a systematic review of the literature, prioritizing studies conducted in Chinese populations. PAF point estimates were calculated using Miettinen's formula in the main analysis and Levin's formula in the sensitivity analysis. We used 50,000 Monte Carlo iterations to derive 95% uncertainty intervals (UIs) for PAFs and attributable counts; age-standardized rates were reported as point estimates.\nRESULTS: In 2019, an estimated 122,361 incident cancer cases (95% UI 121,105-123,631) and 40,242 cancer deaths (95% UI 39,669-40,861) in China were attributable to HPV infection, corresponding to age-standardized incidence and mortality rates of 5.68 and 1.71 per 100,000 population, respectively. Cervical cancer accounted for most of the HPV-attributable burden. The HPV-attributable cancer burden was substantially higher among females than males, and age-standardized rates were higher in rural than urban areas.\nCONCLUSIONS: HPV infection remains a major contributor to the cancer burden in China, particularly through cervical cancer. These findings provide updated, China-specific estimates that support HPV vaccination, cervical cancer screening, and other targeted prevention strategies, while providing a baseline for evaluating future HPV control programs.",
+        "journal": "Cancer medicine",
+        "authors": [
+          "Hao Larissa Wang",
+          "Huan Yang",
+          "Jianbing Wang",
+          "Jingyi Shi",
+          "Jinhu Fan",
+          "Menglin Fan",
+          "Monireh Sadat Seyyedsalehi",
+          "Paolo Boffetta",
+          "Shuyan Shi",
+          "Tian Ge",
+          "Yeting Xu",
+          "Youlin Qiao",
+          "Zhengyang Shi"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "activityAt": "2026-12-17T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43200837/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 7.5,
+          "total": 97.5,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "2019年中国归因于人乳头瘤病毒感染的癌症发病率和死亡率估计",
+          "researchQuestion": "估计2019年中国归因于高危型人乳头瘤病毒（HPV）感染的癌症发病数和死亡数，描述其在不同性别和城乡间的负担，并为中国首个国产HPV疫苗获批前的基线评估提供依据。",
+          "studyDesign": "系统综述结合归因分数建模；主要分析使用Miettinen公式计算人群归因分数（PAF），敏感性分析使用Levin公式，并进行50,000次Monte Carlo迭代。",
+          "populationAndSample": "中国2019年癌症发病和死亡负担；通过系统综述获取HPV患病率、癌症病例中HPV阳性率及相对危险度估计，优先纳入中国人群研究。摘要未报告纳入研究数量或样本量。",
+          "methods": "系统检索文献，提取HPV患病率、癌症病例HPV阳性率及相对危险度；以Miettinen公式为主要方法计算PAF，以Levin公式进行敏感性分析；用50,000次Monte Carlo迭代推导PAF和归因计数的95%不确定性区间（UI）；年龄标化率以点估计报告。",
+          "keyResults": "2019年中国估计有122,361例新发癌症病例（95% UI 121,105-123,631）和40,242例癌症死亡（95% UI 39,669-40,861）归因于HPV感染，对应的年龄标化发病率和死亡率分别为5.68/10万和1.71/10万。宫颈癌占HPV归因负担的大部分。女性HPV归因癌症负担明显高于男性，农村地区年龄标化率高于城市地区。",
+          "limitations": "摘要未报告具体研究局限性。",
+          "clinicalInterpretation": "该研究提供了中国特异性、更新的HPV归因癌症负担估计，作者认为可为HPV疫苗接种、宫颈癌筛查及其他针对性预防策略提供支持，并为评估未来HPV控制项目提供基线；这些为负担估计结果，不是临床指南或因果效应结论。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "f0fe114e9e82cd2deae56351caf3f12cad46130360c3aeeb81da058553487747"
+      },
+      {
+        "id": "pmid:43212549",
+        "pmid": "43212549",
+        "doi": "10.1186/s12889-026-29309-6",
+        "title": "Barriers and facilitators of oral, breast, and cervical cancer screening in India: a systematic review.",
+        "abstract": "BACKGROUND: Oral, breast, and cervical cancer collectively constitute nearly one-third of new cancer cases in India, yet screening uptake remains critically low. Barriers operate across individual, sociocultural, socioeconomic, and health system levels. Yet, limited concrete systematic evidence exists on barriers to screening for oral, breast, and cervical cancers from both community and healthcare worker perspectives within the Indian context.\nMETHODS: A systematic review was conducted following PRISMA 2020 guidelines (PROSPERO Registration: CRD420261402558). The literature search covered studies published from January 2010 to May 2026 (coverage period). Database searches were executed between 15 April 2026 and 15 May 2026 (search execution period) across PubMed/MEDLINE, Scopus, and the Cochrane Library. The Population, Concept, Context (PCC) framework guided eligibility: adults aged ≥ 18 years and healthcare workers in India; barriers, facilitators, and factors affecting screening uptake or delivery of oral, breast, and cervical cancer screening across any Indian setting. Records were screened using Rayyan and quality assessed using the Mixed Methods Appraisal Tool (MMAT) 2018. Thematic synthesis was conducted, with community findings mapped to the Social Determinants of Health framework and healthcare worker findings mapped to the WHO Health System Building Blocks framework.\nRESULTS: Forty-one primary studies conducted across diverse regions of India were included, encompassing rural, urban, tribal, and mixed settings. From the community perspective, dominant barriers included fear of diagnosis, low perceived susceptibility, knowledge gaps, stigma surrounding breast and gynaecological examinations, male gatekeeping of healthcare decisions, financial and indirect cost burdens, distrust of public health facilities, and structural access constraints. From the healthcare workers' perspective, critical barriers included knowledge and skill deficits among frontline workers, excessive workload, inadequate training, weak referral systems, supply chain failures, poor health information systems, and fragmented governance. Facilitators included structured training programmes, ASHA-led outreach, free-of-cost screening services, community-based screening delivery, and coordinated multi-sectoral governance. The Sikkim HPV self-sampling study further highlighted the acceptability and feasibility of community-based implementation within its study setting.\nCONCLUSIONS: Cancer screening gaps in India reflect systemic failures operating simultaneously on the demand and supply sides. Addressing them requires integrated strategies targeting workforce capacity, governance coordination, indirect cost reduction, continuity of care after a positive screen, and culturally sensitive community engagement. Evidence-based, context-specific interventions are urgently needed to strengthen India's National Cancer Screening Programme-National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD).\nCLINICAL TRIAL NUMBER: PROSPERO ID: CRD420261402558.",
+        "journal": "BMC public health",
+        "authors": [
+          "Devprajy Parashar",
+          "Ghisaram Dewasi",
+          "Janesh Kumar Gautam",
+          "Pankaj Bhardwaj",
+          "Tulasie R"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-09-14T00:00:00.000Z",
+        "activityAt": "2026-12-19T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43212549/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 7.5,
+          "recency": 10,
+          "total": 92.5,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "印度口腔癌、乳腺癌和宫颈癌筛查的障碍与促进因素：系统综述",
+          "researchQuestion": "从社区人群和医疗卫生工作者视角，系统识别印度口腔癌、乳腺癌和宫颈癌筛查的障碍、促进因素及影响筛查接受或提供的因素。",
+          "studyDesign": "遵循PRISMA 2020指南的系统综述（PROSPERO注册号CRD420261402558）；采用PCC框架确定纳入标准，使用Rayyan筛选记录，采用MMAT 2018进行质量评价，并进行主题综合。",
+          "populationAndSample": "印度的成年人（≥18岁）和医疗卫生工作者；纳入41项在印度不同地区开展的原发性研究，涵盖农村、城市、部落和混合环境。",
+          "methods": "文献覆盖期限为2010年1月至2026年5月，检索执行时间为2026年4月15日至5月15日，检索PubMed/MEDLINE、Scopus和Cochrane Library；纳入影响口腔癌、乳腺癌和宫颈癌筛查接受或提供的障碍、促进因素及相关因素研究；将社区发现映射至健康社会决定因素框架，将医疗卫生工作者发现映射至WHO卫生系统六大构建模块框架。",
+          "keyResults": "社区层面的主要障碍包括害怕诊断、感知易感性低、知识缺口、对乳腺和妇科检查的污名化、男性对医疗决策的把关、经济及间接成本负担、对公共卫生机构的不信任以及结构性可及性限制。医疗卫生工作者层面的关键障碍包括一线工作者知识和技能不足、工作负荷过重、培训不足、转诊系统薄弱、供应链故障、卫生信息系统不佳和治理碎片化。促进因素包括结构化培训项目、ASHA主导的外展、免费筛查服务、社区筛查提供和协调的多部门治理。Sikkim HPV自采样研究进一步显示在其研究环境中社区实施的可接受性和可行性。",
+          "limitations": "摘要未报告具体研究局限性。",
+          "clinicalInterpretation": "作者认为印度癌症筛查差距反映了需求侧和供给侧同时存在的系统性失败，需要针对劳动力能力、治理协调、降低间接成本、阳性筛查后的照护连续性以及文化敏感的社区参与采取综合策略；并认为需要开展循证、情境特异性干预以加强印度国家癌症筛查项目-NP-NCD。该综述结论不应被改写为指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "91730078547c066da7cf5bdda3f7b3dc85be99635cc772982dfb32f4f06c40b3"
+      },
+      {
+        "id": "pmid:43212570",
+        "pmid": "43212570",
+        "doi": "10.1186/s12912-026-05428-8",
+        "title": "Effects of simulation-based education on nurses' and midwives' knowledge and self-efficacy in preeclampsia care: a randomized controlled trial.",
+        "abstract": "AIM: This study aimed to assess the effects of simulation-based education on nurses' and midwives' knowledge and self-efficacy in caring for pregnant women with preeclampsia.\nBACKGROUND: Simulation in gynecology involves recreating routine or critical gynecologic events across the female lifespan for procedural and behavioral skills training, practice, assessment, and research.\nMETHODS: This randomized controlled trial was conducted between February 2019 and August 2020 at a university hospital in Istanbul. A total of 76 nurses and midwives were randomized, with 38 participants allocated to each group, whereas 61 participants with complete baseline and four-week outcome data were included in the current complete-case analysis (intervention, n = 30; control, n = 31). The sample consisted of 61 nurses and midwives who held at least a bachelor's degree and had a minimum of six months of experience in obstetrics and delivery services. All participants in the intervention and control groups received online theoretical training on preeclampsia care. One week later, the intervention group participated in a simulation session using a standardized patient. Data were collected using the \"Participant Information Form\", \"Self-Efficacy Scale in the Follow-up and Care of Pregnant Women with Preeclampsia (SESPWP)\", \"Preeclampsia Information Assessment Form\", \"Objective Structured Clinical Assessment Form\", \"Educational Practices Questionnaire (EPQ)\", and \"Student Satisfaction and Self-Confidence in Learning Scale (SSSCLS)\".\nRESULTS: Posttest scores on the Preeclampsia Information Assessment Form were significantly higher in the intervention group than in the control group (p < 0.05). Although no significant between-group difference was observed in SESPWP scores, within-group analysis showed a significant pretest-to-posttest increase in the intervention group (p = 0.015). However the baseline-adjusted between-group effect was not statistically significant, the between-group difference in pre-post change was also not statistically significant. Scores on the EPQ and SSSCLS indicated high levels of satisfaction and positive evaluations of the simulation experience.\nCONCLUSION: Adding simulation-based training to shared online theoretical education was associated with higher baseline-adjusted knowledge at four weeks, although the between-group difference in pre-post change was not statistically significant in sensitivity analysis. No simulation-specific between-group effect on self-efficacy was demonstrated.\nTRIAL REGISTRATION: Clinical Trial registration number: NCT04915794, first submitted date: 26.01.2021, Preeclamptic Pregnancy Care Education.",
+        "journal": "BMC nursing",
+        "authors": [
+          "Gozde Kugcumen",
+          "Ilkay Gungor Satilmis"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-30T00:00:00.000Z",
+        "activityAt": "2026-12-19T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43212570/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "模拟教学对护士和助产士子痫前期照护知识与自我效能的影响：随机对照试验",
+          "researchQuestion": "评估模拟教学对护士和助产士照护子痫前期孕妇的知识和自我效能的影响。",
+          "studyDesign": "随机对照试验；2019年2月至2020年8月在伊斯坦布尔一所大学医院开展；共76名护士和助产士随机分组，每组38名；当前完整病例分析纳入具有完整基线和4周结局数据的61名参与者（干预组n=30，对照组n=31）。",
+          "populationAndSample": "61名护士和助产士，均至少具有学士学位，并在产科和分娩服务中至少有6个月经验。",
+          "methods": "干预组和对照组均接受子痫前期照护的线上理论培训；1周后，干预组参加使用标准化病人的模拟课程。使用参与者信息表、子痫前期孕妇随访和照护自我效能量表（SESPWP）、子痫前期信息评估表、客观结构化临床评估表、教育实践问卷（EPQ）及学生学习满意度和自信心量表（SSSCLS）收集数据。",
+          "keyResults": "干预组子痫前期信息评估表后测得分显著高于对照组（p<0.05）。SESPWP得分未观察到显著组间差异，但组内分析显示干预组从测试前到测试后显著升高（p=0.015）。基线校正后的组间效应未达统计学显著，前后变化量的组间差异也未达统计学显著。EPQ和SSSCLS得分显示对模拟体验的高满意度和积极评价。",
+          "limitations": "摘要未报告正式局限性；分析为完整病例分析，61/76名随机参与者具有完整基线和4周结局数据，且前后变化量的组间差异在敏感性分析中未达统计学显著。",
+          "clinicalInterpretation": "在共同线上理论教育基础上增加模拟培训，与4周时较高的基线校正知识相关，但敏感性分析中组间前后变化差异未达统计学显著；未显示模拟对自我效能具有特异性组间效应。作者结论为关联性发现，不应改写为因果或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "c11b54b41094883abb3c585592b95dc51eecf25234c6355de1c817bcf8126d25"
+      },
+      {
+        "id": "pmid:43206490",
+        "pmid": "43206490",
+        "doi": "10.1038/s43856-026-01879-x",
+        "title": "Multi-omic profiling reveals antibody-drug conjugate targetability in ovarian cancer.",
+        "abstract": "BACKGROUND: Antibody-drug conjugates (ADCs) represent a promising precision medicine approach for difficult-to-treat cancers, yet the spatial, temporal, and cellular heterogeneity of clinically approved ADC targets in ovarian high-grade serous carcinoma (HGSC) remains incompletely defined.\nMETHODS: We analyzed bulk RNA-sequencing, single-cell RNA-sequencing, and whole-genome sequencing data from 867 samples across 304 patients enrolled in the real-world, observational DECIDER cohort to systematically evaluate 11 approved ADC targets.\nRESULTS: Here we show that FOLR1, TACSTD2, and ERBB2 emerged as highly expressed candidates. Inter-patient variability exceeded intra-patient heterogeneity, which further decreased after neoadjuvant chemotherapy. Target expression was highly concordant across anatomical sites and largely stable from diagnosis to relapse. Single-cell RNA-sequencing results revealed that TACSTD2 and FOLR1 showed the most frequent cancer cell-restricted expression. In rare cases of gene amplification, ERBB2 and F3 emerged as potential targets alongside TACSTD2 and FOLR1. Overall, 80% of patients displayed homogeneous expression of at least one actionable target, with frequent co-expression of TACSTD2 and FOLR1.\nCONCLUSIONS: These findings indicate that ADC target expression in HGSC is broadly stable across space and time and support the prioritization and strategic integration of TACSTD2- and FOLR1-directed ADCs.",
+        "journal": "Communications medicine",
+        "authors": [
+          "Alexandra Lahtinen",
+          "Anna Pirttikoski",
+          "Anni Virtanen",
+          "Daria Afenteva",
+          "Elsi Pöllänen",
+          "Jaana Oikkonen",
+          "Jenni Söderlund",
+          "Johanna Hynninen",
+          "Kaiyang Zhang",
+          "Kari Lavikka",
+          "Sampsa Hautaniemi",
+          "Susanna Holmström",
+          "Taru A Muranen",
+          "Yilin Li"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-08T00:00:00.000Z",
+        "activityAt": "2026-12-18T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206490/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "多组学分析揭示卵巢癌中抗体药物偶联物的可靶向性",
+          "researchQuestion": "系统评估卵巢高级别浆液性癌（HGSC）中11种已获批抗体药物偶联物（ADC）靶点的空间、时间和细胞异质性，以明确可靶向性。",
+          "studyDesign": "真实世界观察性DECIDER队列的多组学分析；分析867份样本、304名患者的bulk RNA测序、单细胞RNA测序和全基因组测序数据。",
+          "populationAndSample": "DECIDER观察性队列中304名卵巢HGSC患者的867份样本；摘要未报告其他人口学或临床特征。",
+          "methods": "对867份样本的bulk RNA测序、单细胞RNA测序和全基因组测序数据进行系统分析，评估11种已获批ADC靶点；比较患者间和患者内异质性、新辅助化疗前后的变化、不同解剖部位及诊断至复发期间的表达一致性，并分析单细胞水平的癌细胞限制性表达和基因扩增。",
+          "keyResults": "FOLR1、TACSTD2和ERBB2为高表达候选靶点。患者间变异性超过患者内异质性，后者在新辅助化疗后进一步降低。靶点表达在不同解剖部位间高度一致，并从诊断至复发基本稳定。单细胞RNA测序显示TACSTD2和FOLR1具有最频繁的癌细胞限制性表达。在罕见的基因扩增病例中，ERBB2和F3与TACSTD2和FOLR1一起成为潜在靶点。总体而言，80%的患者至少有一种可操作靶点的均一表达，TACSTD2和FOLR1常见共表达。",
+          "limitations": "摘要未报告具体研究局限性；研究为观察性队列的多组学分析。",
+          "clinicalInterpretation": "作者认为HGSC中ADC靶点表达在空间和时间上总体稳定，支持优先考虑并策略性整合TACSTD2和FOLR1导向的ADC；该结果为靶点表达和可靶向性分析，不能等同于临床疗效或治疗指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "8721356cdb476ef6cf48872d81698e3030f1072290d7bcae00a0abed15a9c993"
+      },
+      {
+        "id": "pmid:43207118",
+        "pmid": "43207118",
+        "doi": "10.1002/ijgo.71575",
+        "title": "Secondary use of routine NIPT data for early risk stratification of gestational diabetes.",
+        "abstract": "Gestational diabetes mellitus (GDM) is associated with adverse maternal and perinatal outcomes, and routine screening or diagnosis is performed at 24-28 weeks of gestation. Early clinical and glycemic measures can identify women at increased risk, but early risk-stratification pathways remain inconsistent. Non-invasive prenatal testing (NIPT), usually performed at 10-18 weeks, provides data containing promoter or transcription start site coverage profiles, fragmentomic features, and maternal genetic information that may inform GDM risk. This review evaluates gestational timing, sequencing depth, incremental value beyond clinical variables, external validation, and potential clinical actionability, distinguishing secondary use of routine NIPT data from strategies requiring deeper sequencing, repeat library preparation, or ancillary testing. Selected GDM-related signals can be recovered from routine or near-routine-depth NIPT data collected before the conventional 24-28-week screening window. Among the few studies reporting directly comparable clinical models, NIPT-derived information has shown variable incremental gains in discrimination. However, appraisal using the prediction model risk of bias assessment tool + AI (PROBAST+AI) identified high concerns regarding model development quality and high overall risk of bias in performance evaluation across all six prediction studies, limiting confidence in these findings. Despite these limitations, secondary use of existing NIPT data may provide earlier complementary risk information without additional phlebotomy and with minimal additional laboratory burden, potentially allowing more time for metabolic assessment and management. Future research should prioritize prospective clinical-impact studies to determine whether earlier NIPT-derived risk information can alter management and improve maternal and perinatal outcomes.",
+        "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+        "authors": [
+          "Jinxin Li",
+          "Yingke Jiang"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "activityAt": "2026-12-18T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207118/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "常规NIPT数据的二次利用用于妊娠期糖尿病早期风险分层",
+          "researchQuestion": "评估常规无创产前检测（NIPT）数据用于妊娠期糖尿病（GDM）早期风险分层的妊娠时间、测序深度、超越临床变量的增量价值、外部验证及潜在临床可操作性。",
+          "studyDesign": "综述；区分常规NIPT数据的二次利用与需要更深测序、重复文库制备或辅助检测的策略，并使用PROBAST+AI评价预测模型偏倚风险。",
+          "populationAndSample": "摘要未报告具体纳入研究数量或样本量；在直接可比的临床模型研究中，摘要提到6项预测研究。",
+          "methods": "综述NIPT通常于10-18周进行，GDM常规筛查或诊断于24-28周进行；评估NIPT数据中的启动子或转录起始位点覆盖谱、片段组学特征和母体遗传信息是否可提供GDM风险信息；使用PROBAST+AI评价模型开发和性能评估的偏倚风险。",
+          "keyResults": "选定的GDM相关信号可从常规或接近常规深度的NIPT数据中恢复，这些数据采集于传统24-28周筛查窗口之前。在少数报告直接可比临床模型的研究中，NIPT衍生信息在区分度上的增量获益不一。使用PROBAST+AI评价发现，全部6项预测研究在模型开发质量方面存在高担忧，在性能评估方面总体偏倚风险高，限制了对这些发现的信心。尽管存在局限性，现有NIPT数据的二次利用可能在不额外采血和最小额实验室负担下提供更早的补充风险信息，并可能为代谢评估和管理留出更多时间。",
+          "limitations": "全部6项预测研究的模型开发质量存在高担忧，性能评估总体偏倚风险高；摘要指出未来需优先开展前瞻性临床影响研究，以确定早期NIPT衍生风险信息是否能改变管理并改善母儿结局。",
+          "clinicalInterpretation": "常规NIPT数据的二次利用可能为GDM早期风险分层提供补充信息，但现有预测模型偏倚风险高、增量区分获益不一，且尚不能据此认为可改变临床管理或改善结局；其潜在临床价值需前瞻性临床影响研究验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "f5b77c00aa3a140fcf000883a572516b134db639e8600121870e9fdf360ed4b0"
+      }
+    ]
+  }
+}
