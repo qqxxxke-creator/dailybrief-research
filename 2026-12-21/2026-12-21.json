@@ -1,0 +1,272 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-20T22:43:19.065Z",
+    "dataAsOf": "2026-12-20T22:43:19.065Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及合并系统性红斑狼疮妊娠的母体和围产期结局：系统评价与荟萃分析、从胎儿生长受限到子痫前期的诊断间隔中的母体生化特征与妊娠结局、YAP1相关调控PVT1及miR-1207-5p在卵巢癌细胞恶性表型中的潜在作用。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43213935",
+        "pmid": "43213935",
+        "doi": "10.3389/fimmu.2026.1995201",
+        "title": "Maternal and perinatal outcomes in pregnancies complicated by systemic lupus erythematosus: a Systematic Review and meta-analysis.",
+        "abstract": "BACKGROUND: Systemic lupus erythematosus (SLE) is associated with adverse pregnancy outcomes (APOs). This systematic review and meta-analysis synthesized recent evidence comparing pregnancy outcomes between individuals with and without SLE.\nMETHODS: PubMed, Embase, and Web of Science were searched for observational studies published from January 2020 to June 15, 2026. The protocol was registered with PROSPERO (CRD420251023901). Relative risks (RRs) and 95% confidence intervals (CIs) were pooled using random-effects models. Study quality was assessed using the Newcastle-Ottawa Scale or Agency for Healthcare Research and Quality checklist. Heterogeneity, robustness, and publication bias were evaluated using I², leave-one-out analyses, and Egger's test and funnel plots, respectively. Subgroup analyses were conducted by geographic region, study design, and control-group type.\nRESULTS: Twenty-three moderate- to high-quality observational studies were included. SLE was associated with increased risks of acute kidney injury (RR = 7.68, 95% CI: 6.53-9.04), cesarean delivery (RR = 1.90, 1.59-2.26), hypertensive disorders of pregnancy (RR = 1.86, 1.63-2.13), peripartum cardiomyopathy (RR = 4.44, 3.20-6.15), preeclampsia/eclampsia (RR = 2.94, 2.26-3.83), venous thromboembolism (RR = 4.84, 1.22-19.30), and overall APOs (RR = 2.30, 1.27-4.13). Increased fetal and neonatal risks included adverse fetal outcomes (RR = 2.81, 1.37-5.79), intrauterine growth restriction (RR = 2.66, 1.79-3.96), low birth weight (RR = 4.95, 3.50-6.99), neonatal intensive care admission (RR = 3.14, 1.70-5.80), preterm birth before 37 weeks (RR = 3.12, 2.63-3.70) and 34 weeks (RR = 6.38, 1.39-29.27), small-for-gestational-age birth (RR = 2.29, 2.10-2.50), and stillbirth (RR = 2.34, 1.85-2.95). Associations with gestational diabetes (RR = 1.47, 0.83-2.61) and miscarriage (RR = 3.54, 0.28-45.36) were not statistically significant. The gestational diabetes estimate showed substantial heterogeneity and limited robustness. Evidence certainty across 17 outcomes ranged from moderate to very low.\nCONCLUSION: SLE is associated with increased maternal, fetal, and neonatal risks. These pregnancies require individualized preconception assessment, optimized disease control, and close multidisciplinary monitoring.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO/, identifier CRD420251023901.",
+        "journal": "Frontiers in immunology",
+        "authors": [
+          "Huiting Zhang",
+          "Jianshu Cai",
+          "Lili Wu",
+          "Lu Liu",
+          "Yunqing Zhang",
+          "Yuyu Sun"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "activityAt": "2026-12-20T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43213935/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 11.25,
+          "recency": 10,
+          "total": 96.25,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "合并系统性红斑狼疮妊娠的母体和围产期结局：系统评价与荟萃分析",
+          "researchQuestion": "比较系统性红斑狼疮（SLE）与非SLE妊娠者的妊娠结局，并综合近期观察性研究证据。",
+          "studyDesign": "系统评价与荟萃分析，纳入观察性研究，采用随机效应模型合并相对风险（RR）。",
+          "populationAndSample": "纳入23项中等至高质量观察性研究；个体受试者样本量摘要未报告。",
+          "methods": "检索PubMed、Embase和Web of Science自2020年1月至2026年6月15日发表的观察性研究；方案注册于PROSPERO（CRD420251023901）。采用随机效应模型合并RR及95%置信区间（CI）；使用Newcastle-Ottawa量表或Agency for Healthcare Research and Quality清单评估研究质量；采用I²、留一法分析、Egger检验和漏斗图评估异质性、稳健性和发表偏倚；按地理区域、研究设计和对照组类型进行亚组分析。",
+          "keyResults": "SLE与急性肾损伤风险升高相关（RR = 7.68，95% CI：6.53–9.04）、剖宫产（RR = 1.90，95% CI：1.59–2.26）、妊娠期高血压疾病（RR = 1.86，95% CI：1.63–2.13）、围产期心肌病（RR = 4.44，95% CI：3.20–6.15）、子痫前期/子痫（RR = 2.94，95% CI：2.26–3.83）、静脉血栓栓塞（RR = 4.84，95% CI：1.22–19.30）及总体不良妊娠结局（RR = 2.30，95% CI：1.27–4.13）。胎儿和新生儿风险升高包括胎儿不良结局（RR = 2.81，95% CI：1.37–5.79）、宫内生长受限（RR = 2.66，95% CI：1.79–3.96）、低出生体重（RR = 4.95，95% CI：3.50–6.99）、新生儿重症监护入住（RR = 3.14，95% CI：1.70–5.80）、孕37周前早产（RR = 3.12，95% CI：2.63–3.70）和孕34周前早产（RR = 6.38，95% CI：1.39–29.27）、小于胎龄儿（RR = 2.29，95% CI：2.10–2.50）及死产（RR = 2.34，95% CI：1.85–2.95）。妊娠期糖尿病（RR = 1.47，95% CI：0.83–2.61）和流产（RR = 3.54，95% CI：0.28–45.36）的关联无统计学显著性。妊娠期糖尿病估计存在明显异质性且稳健性有限。17项结局的证据确定性为中等至极低。",
+          "limitations": "摘要未报告正式局限性；纳入证据均为观察性研究，17项结局的证据确定性为中等至极低，妊娠期糖尿病估计异质性明显且稳健性有限。发表偏倚等具体结果摘要未报告。",
+          "clinicalInterpretation": "该荟萃分析提示SLE妊娠与多种母体、胎儿和新生儿不良结局风险升高相关。作者结论强调个体化孕前评估、优化疾病控制和密切多学科监测；鉴于证据来自观察性研究且确定性不等，不能据此推断因果关系，也不能替代指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "d0ea3666154cb820bdef416a5c4c3a098182da0fb5b03489613e81f4da1fb994"
+      },
+      {
+        "id": "pmid:43213747",
+        "pmid": "43213747",
+        "doi": "10.3389/fendo.2026.2019592",
+        "title": "Maternal biochemical profiles and pregnancy outcomes across diagnostic intervals from fetal growth restriction to preeclampsia.",
+        "abstract": "BACKGROUND: Preeclampsia and fetal growth restriction share common placental pathophysiology. The prognostic value of the interval between fetal growth restriction diagnosis and subsequent preeclampsia remains unclear. We aimed to describe the phenotype of fetal growth restriction diagnosed before preeclampsia and examine whether the interval to preeclampsia diagnosis is associated with adverse outcomes.\nMETHODS: This retrospective cohort study included singleton pregnancies with fetal growth restriction diagnosed at a tertiary center between 2014 and 2024. Those in whom preeclampsia was diagnosed more than one week after fetal growth restriction formed the fetal-growth-restriction-first group (571 women). Diagnostic lead time was defined as the interval between the two diagnoses. Patients were divided at the median lead time of 8 weeks into a group with an interval of 8 weeks or less (260 women) and a group with an interval of more than 8 weeks (311 women). The comparison group comprised pregnancies in which preeclampsia was diagnosed at or before fetal growth restriction, or within one week after it (2,620 women), or was not diagnosed (1,380 women). Restricted cubic spline analysis and multivariable regression were used to assess the association between lead time and adverse outcomes. Maternal laboratory profiles were compared across lead-time subgroups.\nRESULTS: Diagnostic lead time showed a non-linear association with adverse outcomes. Risk was highest when lead time was less than 5 weeks, decreased around 8-9 weeks, and rose again with longer intervals. Significant non-linearity was observed for obstetric adverse outcome (P = 0.016), preterm delivery, and severe small-for-gestational-age (P ≤ 0.001). Multivariable analyses identified diagnostic lead time as independently associated with adverse outcomes. Patients with lead time ≤15 weeks showed greater abnormalities in maternal laboratory profiles, including elevated liver enzymes, coagulation activation, and systemic inflammation.\nCONCLUSIONS: In pregnancies with fetal growth restriction preceding preeclampsia, diagnostic lead time is a novel temporal marker associated with heterogeneous obstetric and neonatal risks. Its non-linear relationship with adverse outcomes suggests that the timing of preeclampsia after fetal growth restriction may provide complementary information for risk assessment.",
+        "journal": "Frontiers in endocrinology",
+        "authors": [
+          "Chengxin Yang",
+          "Jianying Yan",
+          "Lu Chen",
+          "Xia Xu",
+          "Xiaoyang Lin",
+          "Yanhong Xu",
+          "Zewei Liang"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "activityAt": "2026-12-20T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43213747/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "从胎儿生长受限到子痫前期的诊断间隔中的母体生化特征与妊娠结局",
+          "researchQuestion": "描述子痫前期前已诊断胎儿生长受限（FGR）的表型，并检验FGR至子痫前期诊断间隔是否与不良结局相关。",
+          "studyDesign": "单中心回顾性队列研究。",
+          "populationAndSample": "2014年至2024年在一家三级中心诊断FGR的单胎妊娠。子痫前期在FGR诊断后超过1周诊断者为FGR先行组（571例）；按诊断间隔中位数8周分为间隔≤8周组（260例）和间隔>8周组（311例）。对照组包括子痫前期在FGR诊断时或之前、或其后1周内诊断者（2,620例），以及未诊断子痫前期者（1,380例）。",
+          "methods": "将诊断领先时间定义为FGR与子痫前期两次诊断之间的间隔；采用限制性立方样条分析和多变量回归评估诊断间隔与不良结局的关联；比较不同诊断间隔亚组的母体实验室指标。",
+          "keyResults": "诊断间隔与不良结局呈非线性关联：间隔小于5周时风险最高，约8–9周时下降，间隔更长时再次升高。产科不良结局（P = 0.016）、早产和重度小于胎龄儿（P ≤ 0.001）均观察到显著非线性。多变量分析显示诊断间隔与不良结局独立相关。诊断间隔≤15周的患者母体实验室指标异常更明显，包括肝酶升高、凝血激活和全身炎症。",
+          "limitations": "摘要未报告明确局限性；研究为单中心回顾性队列，偏倚控制和外部推广性未在摘要中说明。",
+          "clinicalInterpretation": "在FGR早于子痫前期的妊娠中，诊断间隔与异质性产科和新生儿风险呈非线性关联，可能为风险评估提供补充信息；但该结果为观察性关联，不能推断因果关系或据此制定临床路径。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "1fb65288234274f964ee45cf87cd0709f1f0127fac2fd70311109732dde43c56"
+      },
+      {
+        "id": "pmid:43213756",
+        "pmid": "43213756",
+        "doi": "10.3389/fonc.2026.1979547",
+        "title": "YAP1-associated regulation of PVT1 and the potential involvement of miR-1207-5p in malignant phenotypes of ovarian cancer cells.",
+        "abstract": "INTRODUCTION: Ovarian cancer (OC) is a malignancy characterized by frequent recurrence and therapeutic resistance. Yes-associated protein 1 (YAP1) and the long non-coding RNA PVT1 have been implicated in tumor progression and stemness-associated phenotypes. Our previous studies identified an association between PVT1 expression, FOXM1, and malignant behavior in OC. However, the relationships among YAP1, PVT1, and miR-1207 family members, as well as their potential involvement in responses to verteporfin (VP), remain incompletely understood.\nMETHODS: ES2 and SKOV3 ovarian cancer cells were used to investigate the effects of VP on YAP1-associated signaling, PVT1 expression, and stemness-associated phenotypes. YAP1 knockdown was performed to examine changes in PVT1 and miR-1207-5p/3p expression. miR-1207-5p overexpression and inhibition experiments were conducted to investigate its involvement in VP-associated cellular responses. Sphere formation, invasion, apoptosis, and the expression of relevant molecular markers were assessed. Cisplatin responses and apoptosis following VP co-treatment were further examined in sphere-enriched populations derived from SKOV3 and cisplatin-resistant SKOV3/DDP cells.\nRESULTS: YAP1 knockdown was associated with reduced PVT1 expression and increased miR-1207-5p and miR-1207-3p levels. VP treatment was associated with changes in YAP1-associated signaling, PVT1 expression, and stemness-associated phenotypes. miR-1207-5p overexpression partially restored sphere formation and invasion-related phenotypes under VP treatment, whereas miR-1207-5p inhibition attenuated VP-associated apoptosis. In addition, VP co-treatment was associated with enhanced apoptotic responses in cisplatin-treated, sphere-enriched populations derived from both SKOV3 and SKOV3/DDP cells.\nDISCUSSION: These findings suggest that YAP1-associated signaling, PVT1 expression, and miR-1207 family members are associated with malignant phenotypes and cellular responses to VP in the OC models examined. The distinct effects of miR-1207-5p on sphere formation, invasion, and apoptosis indicate that its biological roles may be context-dependent. Further studies are required to clarify the underlying molecular mechanisms and evaluate the potential therapeutic relevance of these findings.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Ke Yi",
+          "Xufeng Gao",
+          "Zhiyi Zhou",
+          "Ziyi Zhao"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "activityAt": "2026-12-20T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43213756/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "YAP1相关调控PVT1及miR-1207-5p在卵巢癌细胞恶性表型中的潜在作用",
+          "researchQuestion": "探究YAP1、PVT1与miR-1207家族成员之间的关系，以及它们在卵巢癌恶性表型和维替泊芬（VP）细胞反应中的潜在作用。",
+          "studyDesign": "体外细胞实验。",
+          "populationAndSample": "ES2和SKOV3卵巢癌细胞；以及来源于SKOV3和顺铂耐药SKOV3/DDP细胞的成球富集细胞群。生物学重复数或样本量摘要未报告。",
+          "methods": "在ES2和SKOV3细胞中研究VP对YAP1相关信号、PVT1表达和干性相关表型的影响；进行YAP1敲低以观察PVT1及miR-1207-5p/3p表达变化；进行miR-1207-5p过表达和抑制实验以探究其与VP相关细胞反应的关系；评估成球、侵袭、凋亡及相关分子标志物表达；在SKOV3和SKOV3/DDP来源的成球富集细胞中进一步检测顺铂反应及VP共处理后的凋亡。",
+          "keyResults": "YAP1敲低与PVT1表达降低及miR-1207-5p和miR-1207-3p水平升高相关。VP处理与YAP1相关信号、PVT1表达及干性相关表型变化相关。miR-1207-5p过表达部分恢复了VP处理下的成球和侵袭相关表型，而miR-1207-5p抑制减弱了VP相关凋亡。此外，VP共处理与顺铂处理的SKOV3和SKOV3/DDP来源成球富集细胞群凋亡反应增强相关。",
+          "limitations": "摘要未报告正式局限性；研究为体外细胞模型，作者指出miR-1207-5p在成球、侵袭和凋亡中的不同作用提示其生物学角色可能依赖背景，仍需进一步研究以阐明分子机制并评估治疗相关性。",
+          "clinicalInterpretation": "结果提示YAP1相关信号、PVT1表达和miR-1207家族成员可能与所检测卵巢癌模型中的恶性表型及细胞对VP的反应相关；但仅基于体外细胞模型，不能推断临床疗效或治疗价值。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "ef477357454d8a753ee739135373c6b4c0ce4af55ab9afb63fcab0f0e9d8d9ee"
+      },
+      {
+        "id": "pmid:43213821",
+        "pmid": "43213821",
+        "doi": "10.3389/fonc.2026.1971916",
+        "title": "Safety and efficacy of gemcitabine-based concurrent chemoradiotherapy in patients with locally advanced cervical cancer and renal impairment: results from a phase II trial.",
+        "abstract": "BACKGROUND: Concurrent chemoradiotherapy (CRT) with cisplatin is the standard treatment for locally advanced cervical cancer (LACC); however, its nephrotoxicity limits its use in patients with renal impairment, for whom effective treatment options remain scarce. Gemcitabine has shown radio sensitizing activity with a favorable safety profile and may represent a suitable alternative.\nOBJECTIVE: To evaluate the safety and efficacy of gemcitabine-based CRT in patients with LACC and renal impairment.\nMETHODS: In this prospective, open-label, single-arm phase II trial (NCT03101995), patients with LACC and an estimated glomerular filtration rate (eGFR) of 15-59 mL/min/1.73 m 2 received weekly gemcitabine (300 mg/m²), external beam radiotherapy (50.4 Gy), and intracavitary brachytherapy (24-26 Gy). All patients were evaluated for urinary diversion before treatment.\nRESULTS: Thirty-nine patients were enrolled (mean age, 52 years), of whom 87.2% had FIGO stage IIIC1-IVA disease. The objective response rate was 66.7%. Dose reductions due to grade ≥3 adverse events were required in 12.8% of patients. Median overall survival was 28.25 months and progression-free survival was 17.5 months. Renal improvement was observed during treatment with median eGFR increasing from 28 (prior to protocol inclusion) to 41 mL/min/1.73 m² at the start of treatment (baseline) to 59 mL/min/1.73 m² after treatment, with a mean within-patient change of +23.59 mL/min/1.73 m² (95% CI, 14.86-32.33; p< 0.001).\nCONCLUSIONS: In patients with LACC and renal impairment, gemcitabine-based CRT was associated with observed antitumor activity, while renal function improved during treatment. Treatment-related toxicity was also documented. These findings suggest that gemcitabine-based CRT could be a feasible treatment option for cisplatin-ineligible patients, warranting further evaluation in comparative studies.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Aida Mota-García",
+          "Armando Vázquez-Rangel",
+          "Berenice Cano-Escobar",
+          "Carolina Rodríguez-Ibarra",
+          "David Cantú-De León",
+          "Eder Arango-Bravo",
+          "Irlanda Pacheco-Bravo",
+          "Javier Altamirano-García",
+          "Jorge Guerrero-Ixtlahuac",
+          "Lucely Del Carmen Cetina-Pérez",
+          "Osvaldo García-Pérez",
+          "Quetzali Pitalúa-Cortés",
+          "Rodrigo Estefano Reyes-Casarrubias",
+          "Silvia Alarcón-Barrios",
+          "Tatiana Galicia-Carmona",
+          "Vianey Díaz-Moreno"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "activityAt": "2026-12-20T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43213821/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "吉西他滨为基础的同步放化疗在局部晚期宫颈癌合并肾功能损害患者中的安全性和有效性：一项II期试验结果",
+          "researchQuestion": "评估吉西他滨为基础的同步放化疗在局部晚期宫颈癌（LACC）合并肾功能损害患者中的安全性和有效性。",
+          "studyDesign": "前瞻性、开放标签、单臂II期试验（NCT03101995）。",
+          "populationAndSample": "纳入39例LACC且估算肾小球滤过率（eGFR）为15–59 mL/min/1.73 m²的患者；平均年龄52岁；87.2%为FIGO IIIC1–IVA期。",
+          "methods": "患者接受每周吉西他滨300 mg/m²、外照射放疗50.4 Gy和腔内近距离放疗24–26 Gy；所有患者在治疗前评估尿流改道。",
+          "keyResults": "客观缓解率为66.7%。12.8%的患者因≥3级不良事件需要减量。中位总生存期为28.25个月，无进展生存期为17.5个月。治疗期间观察到肾功能改善：中位eGFR从方案纳入前的28 mL/min/1.73 m²升至治疗开始时（基线）的41 mL/min/1.73 m²，治疗后升至59 mL/min/1.73 m²；患者内平均变化为+23.59 mL/min/1.73 m²（95% CI：14.86–32.33；p < 0.001）。",
+          "limitations": "摘要未报告正式局限性；为单臂II期试验，无同期对照，作者指出需在对照研究中进一步评估。",
+          "clinicalInterpretation": "在LACC合并肾功能损害患者中，吉西他滨为基础的同步放化疗与观察到的抗肿瘤活性和治疗期间肾功能改善相关，同时也记录了治疗相关毒性。该单臂研究结果提示其可能为顺铂不合格患者的一种可行选择，但不能证明优于其他方案，也不能作为指南推荐。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "ed5aee8281e9c69179df238ddb9270034929ccb6736762a137c27efbf1e0c9ba"
+      },
+      {
+        "id": "pmid:43214222",
+        "pmid": "43214222",
+        "doi": "10.1155/crom/3974980",
+        "title": "Management of Steroid-Resistant Immune-Related Colitis Requiring Prolonged Interruption of Definitive Chemoradiotherapy for Cervical Cancer: A Case Report.",
+        "abstract": "BACKGROUND: Concurrent chemoradiotherapy (CCRT) with cisplatin plus pembrolizumab is emerging as a new standard treatment for locally advanced cervical cancer. However, management of immune-related adverse events (irAEs) during CCRT remains challenging. We report a case of steroid-resistant irAE colitis that developed during CCRT with pembrolizumab.\nCASE PRESENTATION: A 48-year-old woman with cervical squamous cell carcinoma (cT2bN1M0, FIGO 2018 Stage IIIC1r) underwent CCRT with pembrolizumab. Four weeks after treatment initiation, she developed fever, abdominal pain, and diarrhea requiring emergency hospitalization. Computed tomography revealed diffuse intestinal edema, right hydronephrosis, and a ureteral stone. Initial diagnoses included pyelonephritis and radiation enteritis. Despite antibiotic therapy and exclusion of Clostridium difficile and cytomegalovirus infection, symptoms persisted. Colonoscopy and histopathologic examination confirmed irAE colitis. The patient required systemic corticosteroids and additional immunosuppressive therapy with infliximab. Radiotherapy was interrupted and ultimately extended to 102 days, whereas corticosteroid treatment continued for a total of 113 days.\nCONCLUSION: Distinguishing irAE colitis from radiation-induced toxicity during CCRT is challenging and may delay appropriate treatment. This case highlights the challenges of balancing gastrointestinal toxicity against the adverse oncologic impact of prolonged radiotherapy interruption and underscores the need for evidence-based guidance regarding radiotherapy resumption after severe irAEs.",
+        "journal": "Case reports in oncological medicine",
+        "authors": [
+          "Keita Asano",
+          "Koji Konishi",
+          "Masahiro Morimoto",
+          "Miho Kitai",
+          "Yasuyuki Morita",
+          "Yui Nonokawa"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "activityAt": "2026-12-20T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214222/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "需要长期中断宫颈癌根治性放化疗的激素抵抗性免疫相关结肠炎的管理：病例报告",
+          "researchQuestion": "报告一例宫颈癌同步放化疗联合帕博利珠单抗期间发生激素抵抗性免疫相关结肠炎、需长期中断放疗的病例及其管理挑战。",
+          "studyDesign": "病例报告。",
+          "populationAndSample": "单例48岁女性宫颈鳞状细胞癌患者（cT2bN1M0，FIGO 2018 IIIC1r期）。",
+          "methods": "患者接受顺铂联合帕博利珠单抗的同步放化疗；出现症状后行临床评估、计算机断层扫描、抗生素治疗并排除艰难梭菌和巨细胞病毒感染；通过结肠镜和组织病理学检查确诊免疫相关结肠炎；给予全身皮质类固醇及英夫利西单抗免疫抑制治疗，并记录放疗中断和皮质类固醇治疗时长。",
+          "keyResults": "治疗开始4周后，患者出现发热、腹痛和腹泻，需急诊住院。计算机断层扫描显示弥漫性肠壁水肿、右侧肾积水和输尿管结石。初始诊断包括肾盂肾炎和放射性肠炎。尽管接受抗生素治疗并排除艰难梭菌和巨细胞病毒感染，症状仍持续。结肠镜和组织病理学检查确诊免疫相关结肠炎。患者需要全身皮质类固醇和英夫利西单抗额外免疫抑制治疗。放疗中断，最终疗程延长至102天；皮质类固醇治疗共持续113天。",
+          "limitations": "摘要未报告正式局限性；为单例病例报告，不能推断发生率或因果关系，作者指出严重免疫相关不良事件后放疗恢复时机缺乏循证指导。",
+          "clinicalInterpretation": "该病例提示在同步放化疗联合帕博利珠单抗期间，免疫相关结肠炎与放射性肠炎的鉴别具有挑战性，可能延误适当治疗；严重胃肠道毒性与长期中断放疗的肿瘤学影响之间需要权衡。单例报告不能作为指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "7fe2da812409465e75ee5fa85e76ed798cfecc4ed2918c1894582139a0237a35"
+      }
+    ]
+  }
+}
