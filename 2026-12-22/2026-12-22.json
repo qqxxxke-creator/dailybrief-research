@@ -1,0 +1,273 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-22T00:23:51.416Z",
+    "dataAsOf": "2026-12-22T00:23:51.416Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及将远程医疗整合到子宫内膜异位症患者的常规随访中：一项关于患者满意度和医疗资源利用的随机试点研究、辅助HPV疫苗接种对接受CIN 2-3治疗女性生活质量的影响、子宫内膜异位症的累积负担：对探索患者体验的定性研究综述的概念性综合。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43218435",
+        "pmid": "43218435",
+        "doi": "10.1186/s12905-026-04944-8",
+        "title": "Integrating telemedicine into routine follow-up care for patients with endometriosis: a randomised pilot study on patient satisfaction and healthcare resource utilization.",
+        "abstract": "BACKGROUND: Endometriosis is a hormone-dependent chronic inflammatory disorder characterized by the ectopic presence of endometrial-like tissue. Given its chronic, potentially progressive nature, affected women often require multidisciplinary, long-term follow-up with regular consultations to monitor symptoms, treatment adherence, and therapeutic adjustments. Incorporating mobile health (mHealth) tools and e-consultations into gynecologic care pathways may modernize endometriosis management by facilitating timely communication, personalized monitoring, and greater patient autonomy.\nMATERIAL AND METHODS: We conducted a prospective, single-center, randomized pilot trial in an endometriosis referral center to evaluate the effect of a mobile telemedicine application as an add-on to standard follow-up of women with endometriosis compared with standard care alone. The primary outcome was patient satisfaction, measured at study completion using the validated Client Satisfaction Questionnaire (CSQ-8) and a custom-designed, non-validated online satisfaction survey. Secondary outcomes were: healthcare resource utilization (number of additional or emergency consultations during the study period); changes in pain scores for dysmenorrhea, dyspareunia, dysuria, dyschezia, chronic pelvic pain, and shoulder pain; changes in treatment requirements; and quality of life assessed using the Spanish version of the Endometriosis Health Profile-30 (EHP-30) and EuroQol-5D. The follow-up period was 6 months.\nRESULTS: Sixty participants were randomized: 31 to the intervention group and 29 to the control group. CSQ-8 scores at the final visit did not differ significantly between groups (18.9 ± 3.57 vs. 18.8 ± 0.92; p = 0.946). However, although assessed using a non-validated survey, a significantly greater proportion of app users reported having effective tools for communication with physicians and considered provider response times adequate (survey response rate 64.5% (20/31) in the intervention group and 75.9% (22/29) in the control group). The intervention group also had fewer additional or emergency consultations for endometriosis-related issues (16.1% vs. 44.8%; p = 0.032). No significant differences in pain or quality-of-life scores were observed between groups.\nCONCLUSIONS: In our study, adding a mobile telemedicine application to standard endometriosis follow-up did not improve patient reported satisfaction. However, exploratory findings suggested better patient-perceived communication with healthcare professionals, and the intervention was associated with fewer additional consultations. These findings suggest that mHealth-based telemedicine strategies may support patient-centered care, strengthen continuity of care, and contribute to a more efficient use of healthcare resources in chronic gynaecological conditions.\nTRIAL REGISTRATION: Clinical trial registration NCT06976957; https://clinicaltrials.gov/study/NCT06976957. Registration date : 19 Dec 2023.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Diana Marre",
+          "Elisa Llurba",
+          "Isabet Mayordomo Bofill",
+          "Jordi Real Gatius",
+          "Josep Estadella",
+          "Josep Perelló Capó",
+          "Mar Gomis-Pastor",
+          "Ramon Rovira Negre",
+          "Rocio Luna Guibourg",
+          "Silvia Cabrera",
+          "Taisia Melnychuk"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-10-01T00:00:00.000Z",
+        "activityAt": "2026-12-21T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43218435/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 98.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "将远程医疗整合到子宫内膜异位症患者的常规随访中：一项关于患者满意度和医疗资源利用的随机试点研究",
+          "researchQuestion": "评估在子宫内膜异位症女性标准随访基础上增加移动远程医疗应用，与单纯标准随访相比，对患者满意度、医疗资源利用、疼痛、治疗需求及生活质量的影响。",
+          "studyDesign": "前瞻性、单中心、随机试点试验；随访期6个月；试验注册号NCT06976957。",
+          "populationAndSample": "在子宫内膜异位症转诊中心纳入60名参与者并随机分组：干预组31例，对照组29例。",
+          "methods": "干预组在标准随访基础上使用移动远程医疗应用，对照组仅接受标准随访。主要结局为研究完成时使用经验证的Client Satisfaction Questionnaire（CSQ-8）及自定义、未经验证的在线满意度调查评估患者满意度。次要结局包括医疗资源利用（研究期间额外或急诊咨询次数）、痛经、性交痛、排尿痛、排便痛、慢性盆腔痛和肩痛评分变化、治疗需求变化，以及使用西班牙版Endometriosis Health Profile-30（EHP-30）和EuroQol-5D评估的生活质量。",
+          "keyResults": "最终访视时CSQ-8评分组间无显著差异（18.9 ± 3.57 vs. 18.8 ± 0.92；p = 0.946）。基于未经验证的调查，应用组中报告拥有与医生沟通的有效工具并认为医生响应时间充足的比例显著更高（调查应答率：干预组64.5%（20/31），对照组75.9%（22/29）；具体比例摘要未报告）。干预组因子宫内膜异位症相关问题发生的额外或急诊咨询更少（16.1% vs. 44.8%；p = 0.032）。两组疼痛评分或生活质量评分均无显著差异。",
+          "limitations": "摘要未报告盲法、样本量计算及更多方法学细节；为单中心随机试点研究，样本量60；自定义满意度调查未经验证；沟通改善和咨询减少等部分结果为探索性发现。",
+          "clinicalInterpretation": "在该试点研究中，增加移动远程医疗应用未改善患者报告满意度；探索性结果提示可能与更好的患者感知沟通及更少额外咨询相关，但不能据此确立因果关系或形成临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "88b259af9bfac88255116f3766569533df195a2badd1b702116e3ff4d7100758"
+      },
+      {
+        "id": "pmid:43222342",
+        "pmid": "43222342",
+        "doi": "10.1371/journal.pone.0364537",
+        "title": "The impact of adjuvant HPV vaccination on quality of life in women treated for CIN 2-3.",
+        "abstract": "INTRODUCTION: High grade cervical intra-epithelial neoplasia is mainly caused by persistent high risk human papillomavirus infection and is a precursor of cervical cancer. Although loop electrosurgical excision procedure (LEEP) is an effective treatment, HPV infection and treatment can negatively impact quality of life (QoL) through emotional, sexual, and social burden. Adjuvant prophylactic HPV vaccination around LEEP has been proposed to reduce recurrence and potentially improve QoL.\nAIM: To evaluate whether adjuvant HPV vaccination impacts health-related QoL in women treated with LEEP for cervical dysplasia.\nMETHODS: Data were derived from the VACCIN randomized controlled trial, in which women undergoing LEEP for CIN 2-3 were randomized to receive adjuvant prophylactic HPV vaccination or placebo. QoL was assessed using the EQ-5D-5L questionnaire at baseline, 2-, 6-, and 24-months post-treatment. Outcomes were analyzed using linear mixed-effects models, adjusting for all relevant covariates.\nRESULTS: There were no significant QoL differences between the vaccination and placebo groups at any follow-up. Younger women reported consistently higher anxiety and lower VAS scores, regardless of outcome and HPV status, highlighting their increased psychological vulnerability.\nCONCLUSION: Adjuvant HPV vaccination after LEEP showed no statistically differences in QoL outcomes compared to placebo. Results advocate prioritizing primary preventive HPV vaccination before disease onset. Exploratory findings suggest a potential need for education and psychological support among younger women.\nTRIAL REGISTRATION: Dutch trial registry (NL-OMON22561). International Clinical Trial Registry Platform (EUCTR2018-002764-94-NL).",
+        "journal": "PloS one",
+        "authors": [
+          "Heleen van Beekhuizen",
+          "Katerina Sidera",
+          "Ralf van de Laar",
+          "Vera Vaessen",
+          "Ward Hofhuis"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "activityAt": "2026-12-21T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43222342/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 98.75,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "辅助HPV疫苗接种对接受CIN 2-3治疗女性生活质量的影响",
+          "researchQuestion": "评估在因宫颈上皮内瘤变2-3级（CIN 2-3）接受LEEP治疗的女性中，辅助预防性HPV疫苗接种是否影响健康相关生活质量。",
+          "studyDesign": "基于VACCIN随机对照试验的数据分析；参与者随机接受辅助预防性HPV疫苗接种或安慰剂；于基线、治疗后2、6和24个月评估生活质量；使用线性混合效应模型并校正所有相关协变量。试验注册：荷兰试验注册（NL-OMON22561）及国际临床试验注册平台（EUCTR2018-002764-94-NL）。",
+          "populationAndSample": "接受LEEP治疗的CIN 2-3女性，来源于VACCIN随机对照试验；样本量摘要未报告。",
+          "methods": "使用EQ-5D-5L问卷在基线、2、6和24个月评估生活质量；采用线性混合效应模型分析，并校正所有相关协变量。",
+          "keyResults": "疫苗接种组与安慰剂组在任何随访时间点均无显著生活质量差异。年轻女性无论结局和HPV状态如何，均持续报告更高焦虑和更低VAS评分，提示其心理脆弱性增加。",
+          "limitations": "摘要未报告样本量、具体效应量及更多局限性；年轻女性相关发现为探索性结果。",
+          "clinicalInterpretation": "该分析未显示LEEP后辅助HPV疫苗接种相较安慰剂对生活质量有统计学差异；作者提出应优先重视疾病发生前的原发性HPV预防接种，并提示年轻女性可能需要教育和心理支持，但这些均不应被改写为指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "3075ff926afbffe2d387ccca6ff2526ae78ac7ed57062c492e1c34f83f0c7796"
+      },
+      {
+        "id": "pmid:43218901",
+        "pmid": "43218901",
+        "doi": "10.1111/1471-0528.70398",
+        "title": "The Cumulative Tolls of Endometriosis: A Conceptual Synthesis of Reviews of Qualitative Research Exploring Patient Experiences of Endometriosis.",
+        "abstract": "OBJECTIVE: To conduct a conceptual synthesis of reviews of qualitative research exploring patients' experience of endometriosis and develop an overarching conceptual understanding of its impacts.\nDESIGN: Mega-ethnography synthesising reviews of qualitative research of patients' experiences of endometriosis.\nSETTING: Reviews identified through MEDLINE, Embase, CINAHL, PsycINFO and Web of Science.\nPOPULATION: People with suspected or confirmed endometriosis.\nMETHODS: Higher-order themes were developed and into an overarching conceptual model.\nMAIN OUTCOME MEASURES: Conceptual understanding of the impacts of endometriosis.\nRESULTS: Six interconnected themes captured the cumulative tolls of endometriosis: (1) the toll on my body; (2) the toll on me; (3) the toll of doctorability, encompassing uncertainty about whether symptoms warranted medical attention; (4) the toll of seeking and receiving a diagnosis; (5) the toll of treatment; and (6) the toll of negotiating healthcare encounters. These burdens accumulated and compounded each other over time.\nCONCLUSIONS: Endometriosis is experienced as a cumulative condition affecting physical, emotional and social wellbeing. Efforts to improve outcomes should extend beyond reducing diagnostic delay to include supportive healthcare encounters, effective treatments and whole-pathway models of care that recognise the ongoing burden of living with endometriosis.",
+        "journal": "BJOG : an international journal of obstetrics and gynaecology",
+        "authors": [
+          "Abigail McNiven",
+          "Abigail McNiven, \nSharon Dixon, \nRachel Dewar‐Haggart, \nKaty Vincent, \nNeelam Heera‐Shergill, \nFrancine Toye",
+          "Francine Toye",
+          "Katy Vincent",
+          "Neelam Heera-Shergill",
+          "Rachel Dewar-Haggart",
+          "Sharon Dixon"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-21T05:35:06.000Z",
+        "activityAt": "2026-12-21T05:35:06.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43218901/",
+        "sourceKinds": [
+          "journal-rss",
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "子宫内膜异位症的累积负担：对探索患者体验的定性研究综述的概念性综合",
+          "researchQuestion": "对探索子宫内膜异位症患者体验的定性研究综述进行概念性综合，并形成对其影响的总括性概念理解。",
+          "studyDesign": "mega-ethnography（对定性研究综述的综合）；检索MEDLINE、Embase、CINAHL、PsycINFO和Web of Science。",
+          "populationAndSample": "疑似或确诊子宫内膜异位症的人群；纳入综述数量及样本量摘要未报告。",
+          "methods": "对定性研究综述进行综合，提炼更高阶主题并形成总括性概念模型。主要结局指标为对子宫内膜异位症影响的概念性理解。",
+          "keyResults": "形成六个相互关联的主题，描述子宫内膜异位症的累积负担：（1）对身体造成的负担；（2）对自我造成的负担；（3）可就医性负担，包括对症状是否值得就医的不确定性；（4）寻求和获得诊断的负担；（5）治疗的负担；（6）协商医疗接触的负担。这些负担随时间累积并相互叠加。",
+          "limitations": "为定性研究综述的概念性综合，摘要未报告纳入综述数量、质量评价方法及更多局限性；不提供定量效应估计。",
+          "clinicalInterpretation": "该概念综合提示子宫内膜异位症被体验为影响身体、情绪和社会福祉的累积性疾病；改善结局的努力可超越缩短诊断延迟，纳入支持性医疗接触、有效治疗及承认持续负担的全路径照护模式，但这属于概念性理解而非直接临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "6771bc3d83972b6df591d25ee18ee2f2f170c6515e16a2fbd97f85c81ae0859d"
+      },
+      {
+        "id": "pmid:43218587",
+        "pmid": "43218587",
+        "doi": "10.1186/s13256-026-06604-9",
+        "title": "Necrotizing fasciitis in the setting of radiation-induced rectal injury after radiotherapy for cervical cancer: a case report.",
+        "abstract": "INTRODUCTION: Radiation-induced rectal injury is a common complication of pelvic radiotherapy, but the development of rectal perforation and subsequent necrotizing fasciitis in this context is extremely rare. We report this case to alert clinicians to this potentially fatal sequela and to emphasize the importance of early recognition and aggressive intervention.\nCASE PRESENTATION: A 55-year-old Asian woman, previously treated with concurrent chemoradiotherapy for cervical squamous cell carcinoma, presented with acute abdominal pain and hematochezia 16 months after completing radiotherapy. Emergency laparotomy revealed no identifiable fistula, and a colostomy was performed. Twenty days postoperatively, necrotizing fasciitis developed in the left inguinal region. The patient underwent extensive surgical debridement. Intraoperatively, a rectovaginal fistula and a posterior rectal wall perforation were identified. The fistula was resected, the perforation was drained, and necrotic tissue was excised. After three months of wound care, the patient recovered well. At one-year follow-up, she remained in permanent colostomy status, with no recurrent pelvic abscess or residual cervical cancer.\nCONCLUSION: This case illustrates that necrotizing fasciitis can be a devastating complication associated with radiation-induced rectal injury in patients with pelvic malignancies. A high index of suspicion, timely surgical debridement, and multidisciplinary management are critical for improving outcomes in this life-threatening condition. Clinicians should closely monitor post-radiation gastrointestinal symptoms to prevent the development of perforation and secondary necrotizing fasciitis.",
+        "journal": "Journal of medical case reports",
+        "authors": [
+          "Chao Wang",
+          "Guoxing Zhang",
+          "Rongna Jiang",
+          "Shuo Yang",
+          "Yujie Gao"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-10-01T00:00:00.000Z",
+        "activityAt": "2026-12-21T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43218587/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "宫颈癌放疗后放射性直肠损伤背景下发生坏死性筋膜炎：一例报告",
+          "researchQuestion": "报告宫颈癌放疗后放射性直肠损伤背景下发生直肠穿孔并继发坏死性筋膜炎的罕见、可能致命病例，以提示早期识别和积极干预的重要性。",
+          "studyDesign": "病例报告。",
+          "populationAndSample": "一名55岁亚洲女性，既往因宫颈鳞状细胞癌接受同步放化疗；在完成放疗16个月后出现急性腹痛和便血。",
+          "methods": "急诊剖腹探查未发现可识别瘘管，行结肠造口术；术后20天左腹股沟区发生坏死性筋膜炎，随后接受广泛外科清创。术中识别出直肠阴道瘘和后壁直肠穿孔，行瘘管切除、穿孔引流及坏死组织切除；之后进行3个月伤口护理，并随访1年。",
+          "keyResults": "经3个月伤口护理后患者恢复良好；1年随访时仍处于永久性结肠造口状态，无复发性盆腔脓肿或残留宫颈癌。",
+          "limitations": "单例病例报告，不能推断发生率或因果关系；摘要未报告其他局限性。",
+          "clinicalInterpretation": "该病例提示，在接受盆腔放疗的盆腔恶性肿瘤患者中，坏死性筋膜炎可作为放射性直肠损伤相关的严重并发症；作者强调高度怀疑、及时外科清创和多学科管理的重要性，并建议密切监测放疗后胃肠道症状，但单例报告不能作为指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "f76580d88f3d4ec8098105f1a4b8f975c3ecc7c96b5f9f3e80cc174ba8e0ebf1"
+      },
+      {
+        "id": "pmid:43218754",
+        "pmid": "43218754",
+        "doi": "10.1186/s13014-026-02931-9",
+        "title": "A novel 3D-printed applicator for image-guided interstitial brachytherapy in locally advanced cervical cancer: superior dosimetry, efficacy, and safety.",
+        "abstract": "OBJECTIVE: To evaluate the dosimetry, efficacy and safety of individualized 3-dimensional (3D)-printed applicator for interstitial brachytherapy (ISBT) compared to the freehand ISBT in locally advanced cervical cancer (LACC).\nMETHODS: This retrospective study included 100 patients with LACC who underwent concurrent chemoradiotherapy at our institution between January 2020 and December 2024. Among them, 49 patients received ISBT using 3D-printed applicators, and 51 underwent freehand ISBT. The high-risk clinical target volume (HR-CTV) D90 and D2cc for organs at risks were compared between the two groups. The survival outcomes and treatment-related complications were assessed.\nRESULTS: The HR-CTV D90 was significantly higher in the 3D-printed group than in the freehand group (91.27 ± 1.76 Gy vs. 89.33 ± 1.72 Gy, P < 0.001), while bladder and rectum D2cc were significantly lower (83.77 ± 2.03 Gy vs. 85.37 ± 1.81 Gy, P < 0.001; 70.26 ± 1.87 Gy vs. 72.01 ± 1.53 Gy, P < 0.001). And a lower sigmoid D2cc trend was observed in the 3D-printed group (68.07 ± 2.07 Gy vs. 68.69 ± 1.50 Gy, P = 0.09). The incidence of treatment-related complications did not differ significantly between the two groups. The 3-year overall survival (71.5% vs. 69.8%; P = 0.79) and 3-year disease-free survival (71.7% vs. 67.0%; P = 0.80) rates were comparable between the 3D-printed and freehand groups. However, the 3D-printed group showed significantly improved 3-year local recurrence-free survival (86.5% vs. 67.0%; P = 0.04).\nCONCLUSION: Compared to freehand ISBT, the 3D-printed ISBT provides superior dosimetric outcomes with a favorable safety.\nCLINICAL TRIAL NUMBER: Not applicable.",
+        "journal": "Radiation oncology (London, England)",
+        "authors": [
+          "Hao Shao",
+          "Hexiang Chai",
+          "Huanhuan Li",
+          "Meilin Lv",
+          "Qimei Li",
+          "Wenting Jiang",
+          "Xia Lin",
+          "Yihan Wang",
+          "Yizhou Deng",
+          "Zhongshan Liu"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-10-01T00:00:00.000Z",
+        "activityAt": "2026-12-21T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43218754/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "一种用于局部晚期宫颈癌图像引导组织间近距离放疗的新型3D打印施源器：更优剂量学、疗效和安全性",
+          "researchQuestion": "评估个体化3D打印施源器用于局部晚期宫颈癌（LACC）图像引导组织间近距离放疗（ISBT）的剂量学、疗效和安全性，并与自由手ISBT比较。",
+          "studyDesign": "回顾性研究；纳入2020年1月至2024年12月在本机构接受同步放化疗的100例LACC患者。",
+          "populationAndSample": "100例局部晚期宫颈癌患者；其中49例接受3D打印施源器ISBT，51例接受自由手ISBT。",
+          "methods": "比较两组高危临床靶区（HR-CTV）D90及危及器官D2cc；评估生存结局和治疗相关并发症。",
+          "keyResults": "3D打印组HR-CTV D90显著高于自由手组（91.27 ± 1.76 Gy vs. 89.33 ± 1.72 Gy，P < 0.001）；膀胱和直肠D2cc显著更低（83.77 ± 2.03 Gy vs. 85.37 ± 1.81 Gy，P < 0.001；70.26 ± 1.87 Gy vs. 72.01 ± 1.53 Gy，P < 0.001）。3D打印组乙状结肠D2cc呈更低趋势（68.07 ± 2.07 Gy vs. 68.69 ± 1.50 Gy，P = 0.09）。两组治疗相关并发症发生率无显著差异。3年总生存率（71.5% vs. 69.8%；P = 0.79）和3年无病生存率（71.7% vs. 67.0%；P = 0.80）相当；3D打印组3年局部无复发生存率显著改善（86.5% vs. 67.0%；P = 0.04）。",
+          "limitations": "回顾性、单机构、非随机研究，样本量100；摘要未报告随访时间、混杂因素控制及更多局限性。",
+          "clinicalInterpretation": "在该回顾性队列中，3D打印ISBT与较优剂量学结果及更高3年局部无复发生存率相关，且安全性结局与自由手ISBT相当；由于回顾性设计，不能确立因果关系，需进一步研究验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "01399678d151c27811d26f2c92c9a7f751a8ee75a61691f41762176bb6e85eaf"
+      }
+    ]
+  }
+}
