@@ -1,0 +1,267 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-22T22:22:05.194Z",
+    "dataAsOf": "2026-12-22T22:22:05.194Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及埃塞俄比亚宫颈高危人乳头瘤病毒感染的分子流行病学（2000—2026）：系统综述与荟萃分析、结构化运动训练对子宫内膜异位症女性疼痛及多维症状负担的影响：更新系统综述与荟萃分析、妊娠期糖尿病孕妇自发性早产风险预测模型：系统综述。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43224303",
+        "pmid": "43224303",
+        "doi": "10.1186/s12905-026-04960-8",
+        "title": "Molecular epidemiology of cervical high-risk human papillomavirus infection in Ethiopia (2000-2026): a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Cervical cancer is a major cause of cancer-related morbidity and mortality among women in Ethiopia and is largely attributable to persistent infection with high-risk human papillomavirus (HR-HPV). Women living with HIV have an increased risk of persistent HR-HPV infection. This systematic review and meta-analysis aimed to estimate the prevalence of cervical HR-HPV infection among Ethiopian women and describe regional and genotype-specific distributions.\nMETHODS: PubMed/MEDLINE, Scopus, Web of Science, Google Scholar, and African Journals Online were searched from January 2000 to February 2026. Eligible studies were observational studies that used validated molecular HPV-detection methods in Ethiopian women. Pooled prevalence estimates with 95% confidence intervals (CIs) were calculated using the DerSimonian-Laird random-effects model following Freeman-Tukey double-arcsine transformation. Heterogeneity was assessed with I² and Cochran's Q and pre-specified subgroup analyses examined geographic region, study approach, and study setting.\nRESULTS: Twenty-seven studies (n = 14,225 women) from six Ethiopian regions met inclusion criteria. The overall pooled HR-HPV prevalence was 33.6% (95% CI: 28.4, 38.9), with substantial heterogeneity (I² = 99.9%, p < 0.001). Prevalence varied significantly by region (p < 0.001): Amhara 46.5% (95% CI: 20.2, 70.6), Addis Ababa 37.0% (95% CI: 22.9, 51.1), Oromia 28.2% (95% CI: 24.5, 32.0), SNNP 15.8% (95% CI: 12.7, 18.9), and Somali/Harar 13.1% (95% CI: 10.9, 15.3); the SNNP, Somali/Harar, and multiple-regions estimates are each based on a single primary study and should be regarded as preliminary. Among HR-HPV-positive women, HPV-16 was the most prevalent genotype 32.0%, (95% CI: 23.9, 40.1), followed by HPV-31 (8.9%), HPV-35 (7.6%), HPV-45 (6.4%), and HPV-18 (6.0%). The nonavalent vaccine was estimated to cover 68.3% of detected genotypes, compared with 37.9% for the bivalent/quadrivalent vaccines.\nCONCLUSIONS: The findings indicate a substantial burden of cervical HR-HPV infection among Ethiopian women, although the very high between-study heterogeneity limits interpretation of the pooled estimate as a precise national prevalence. HPV-16 was the most frequently detected genotype, while several non-16/18 high-risk types were also commonly identified. These findings support strengthening and expanding HPV vaccination and cervical cancer screening services and establishing national HPV genotype surveillance to monitor genotype distribution over time. Future research should prioritize population-based studies in underrepresented regions and longitudinal studies to establish post-vaccination baseline trends and evaluate changes in HR-HPV genotype distribution.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Afewerk Habtamu",
+          "Amanuel Mengesha",
+          "Endashaw Belayhun",
+          "Keleb Takele",
+          "Saleamlak Sebsibe",
+          "Sisay Desale"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-10-01T00:00:00.000Z",
+        "activityAt": "2026-12-22T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224303/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "埃塞俄比亚宫颈高危人乳头瘤病毒感染的分子流行病学（2000—2026）：系统综述与荟萃分析",
+          "researchQuestion": "旨在估计埃塞俄比亚女性宫颈高危人乳头瘤病毒（HR-HPV）感染的患病率，并描述其地区和基因型分布。",
+          "studyDesign": "系统综述与荟萃分析，纳入使用经验证的分子HPV检测方法的观察性研究。",
+          "populationAndSample": "共纳入来自埃塞俄比亚6个地区的27项研究，合计14,225名女性。",
+          "methods": "检索PubMed/MEDLINE、Scopus、Web of Science、Google Scholar和African Journals Online，时间范围为2000年1月至2026年2月。采用Freeman-Tukey双反正弦转换后，以DerSimonian-Laird随机效应模型计算合并患病率及95%置信区间（CI）；使用I²和Cochran Q评估异质性；预设亚组分析考察地理区域、研究方法和研究场所。",
+          "keyResults": "总体合并HR-HPV患病率为33.6%（95% CI：28.4—38.9），异质性显著（I²=99.9%，p<0.001）。地区间患病率差异显著（p<0.001）：Amhara为46.5%（95% CI：20.2—70.6），Addis Ababa为37.0%（95% CI：22.9—51.1），Oromia为28.2%（95% CI：24.5—32.0），SNNP为15.8%（95% CI：12.7—18.9），Somali/Harar为13.1%（95% CI：10.9—15.3）；其中SNNP、Somali/Harar及多地区估计均各基于1项原始研究，应视为初步结果。在HR-HPV阳性女性中，HPV-16最常见，为32.0%（95% CI：23.9—40.1），其次为HPV-31（8.9%）、HPV-35（7.6%）、HPV-45（6.4%）和HPV-18（6.0%）。九价疫苗估计可覆盖68.3%的检出基因型，二价/四价疫苗为37.9%。",
+          "limitations": "研究间异质性极高，限制将合并估计解释为精确的国家患病率；SNNP、Somali/Harar及多地区估计各仅基于1项原始研究，属于初步结果；摘要还提出需在代表性不足地区开展基于人群的研究，并进行纵向研究以建立接种后基线趋势和评估HR-HPV基因型分布变化。",
+          "clinicalInterpretation": "作者认为，这些发现提示埃塞俄比亚女性宫颈HR-HPV感染负担较大，但不能将合并估计视为精确的国家患病率；HPV-16是最常检出的基因型，同时多种非16/18高危型也较常见。作者提出这些发现支持加强和扩大HPV疫苗接种与宫颈癌筛查服务，并建立国家HPV基因型监测以追踪基因型分布变化。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "64f0b5f3ff92756a98dafbadb02129d1c1943894bb93671fe410e8547b98105b"
+      },
+      {
+        "id": "pmid:43224484",
+        "pmid": "43224484",
+        "doi": "10.1186/s40359-026-05724-7",
+        "title": "Effects of structured exercise training on pain and multidimensional symptom burden in women with endometriosis: an updated systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Endometriosis is associated with persistent pain and a broad symptom burden. We evaluated the effects of repeated structured exercise using published adjusted or longitudinal trial estimates where available and small-sample meta-analytic methods.\nMETHODS: This PRISMA 2020 systematic review was registered in PROSPERO (CRD420261400459). Six databases and ClinicalTrials.gov were searched through 20 August 2026 without language restriction; backward citation searching was also performed. Two reviewers independently screened records and full texts, extracted data, assessed result-level risk of bias and rated certainty; disagreements were resolved by discussion and, when required, a third reviewer. Random-effects meta-analyses used restricted maximum likelihood (REML) with Hartung-Knapp inference and alternative small-k models. GRADE used review-stage clinical decision thresholds.\nRESULTS: The searches identified 3,197 database records and 68 ClinicalTrials.gov records. Eight reports from six independent trials were included, and five trials contributed quantitative data. Overall endometriosis-related pain (4 trials, N = 271) yielded SMD - 0.36 (95% CI - 0.95 to 0.24; I²=57.2%; prediction interval - 1.74 to 1.03). Psychological distress (3 trials, N = 243; SMD - 0.29, 95% CI - 1.43 to 0.85) and sexual function (3 trials, N = 144; MD - 2.23, 95% CI - 5.96 to 1.51) were also very uncertain. Statistical significance differed across random-effects specifications for five syntheses. Harms reporting was inconsistent. Certainty was very low for all key outcomes.\nCONCLUSIONS: Current randomised evidence does not establish a clinically important benefit of structured exercise for endometriosis-associated pain or the wider symptom burden. Point estimates generally favoured exercise, but the evidence is very uncertain because trials were few and small, confidence intervals were wide, several syntheses were method-dependent, and risk-of-bias concerns were common. Decisions to use structured exercise should be individualised according to patient preference, general physical-activity guidance, comorbidity and tolerance rather than an assumed endometriosis-specific benefit; better powered trials and systematic harms reporting are needed.\nREGISTRATION: PROSPERO CRD420261400459 (registered 20 May 2026; post-registration amendments are reported in the manuscript and supplementary materials).",
+        "journal": "BMC psychology",
+        "authors": [
+          "Ling Wang",
+          "Mohan Sun",
+          "Weibao Liang",
+          "Yutong Zhu"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-10-01T00:00:00.000Z",
+        "activityAt": "2026-12-22T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224484/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "结构化运动训练对子宫内膜异位症女性疼痛及多维症状负担的影响：更新系统综述与荟萃分析",
+          "researchQuestion": "评估重复结构化运动对子宫内膜异位症相关疼痛及广泛症状负担的影响，并在可用时使用已发表的校正后或纵向试验估计及小样本荟萃分析方法。",
+          "studyDesign": "更新系统综述与荟萃分析（PRISMA 2020；PROSPERO CRD420261400459）。",
+          "populationAndSample": "共纳入来自6项独立试验的8篇报告，其中5项试验提供定量数据。总体子宫内膜异位症相关疼痛分析纳入4项试验、N=271；心理困扰分析纳入3项试验、N=243；性功能分析纳入3项试验、N=144。",
+          "methods": "检索6个数据库和ClinicalTrials.gov，截至2026年8月20日，无语言限制，并进行回溯引文检索。两位评审者独立筛选记录和全文、提取数据、评估结果层面偏倚风险及证据确定性，分歧通过讨论解决，必要时由第三位评审者裁决。随机效应荟萃分析采用限制最大似然（REML）联合Hartung-Knapp推断及替代性小k模型；GRADE采用综述阶段临床决策阈值。",
+          "keyResults": "检索发现3,197条数据库记录和68条ClinicalTrials.gov记录。总体子宫内膜异位症相关疼痛（4项试验，N=271）的SMD为-0.36（95% CI：-0.95至0.24；I²=57.2%；预测区间：-1.74至1.03）。心理困扰（3项试验，N=243）的SMD为-0.29（95% CI：-1.43至0.85），性功能（3项试验，N=144）的MD为-2.23（95% CI：-5.96至1.51），结果均非常不确定。五项合并分析的统计学显著性在不同随机效应设定下存在差异；不良事件报告不一致；所有关键结局的证据确定性均为极低。",
+          "limitations": "试验数量少且样本量小，置信区间宽，若干合并分析结果依赖统计模型设定，偏倚风险问题常见，不良事件报告不一致；所有关键结局的证据确定性均为极低。",
+          "clinicalInterpretation": "作者认为，当前随机证据尚不能确立结构化运动对子宫内膜异位症相关疼痛或更广泛症状负担具有临床重要获益。点估计总体上倾向于运动，但证据非常不确定；作者提出是否使用结构化运动应根据患者偏好、一般体力活动指导、合并症和耐受性进行个体化考虑，而不应假定其具有子宫内膜异位症特异性获益，并需要样本量更充分且系统报告不良事件的试验。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "610150357526093d5be95285ae640424bccd8bd4470c4a16dc39759670cad049"
+      },
+      {
+        "id": "pmid:43225147",
+        "pmid": "43225147",
+        "doi": "10.3389/fendo.2026.1997427",
+        "title": "Risk prediction models for spontaneous preterm birth in pregnant women with gestational diabetes mellitus: a systematic review.",
+        "abstract": "OBJECTIVE: To systematically review risk prediction models for spontaneous preterm birth (SPTB) in pregnant women with gestational diabetes mellitus (GDM), to assess their readiness for clinical application and limitations to broader generalization, and to provide a reference for the future development and validation of clinically applicable risk prediction tools for SPTB in GDM pregnancies.\nMETHODS: This review was registered on PROSPERO (CRD420261500521). The CNKI, Wanfang Data Knowledge Service Platform, VIP, Chinese Biomedical Literature Database, PubMed, Embase, Web of Science, and Cochrane Library databases were systematically searched from inception to June 27, 2026. Study screening and data extraction were conducted in accordance with the PRISMA statement and the CHARMS checklist, and the risk of bias and applicability of the included studies were assessed using the PROBAST tool.\nRESULTS: A total of seven studies comprising 11 prediction models and 2,346 participants were included. The incidence of SPTB ranged from 15.25% to 45.52%. Logistic regression was the predominant modeling approach, while two studies applied tree-based or machine-learning methods: Wang C et al. constructed logistic regression and decision-tree models, and Lin YY et al. compared decision tree, K-nearest neighbours, random forest, and support vector machine models. The models demonstrated apparently high discrimination in development cohorts or internally validated datasets, with reported AUCs ranging from 0.832 to 0.964; in addition, two studies reported C-indices of 0.859-0.861. Calibration was variably reported, mostly relying on visual calibration curves or the Hosmer-Lemeshow test, whereas quantitative measures (e.g., calibration slope, intercept, or observed-to-expected ratio) were rarely reported. Only one study performed temporal validation. The most frequently recurring predictors across models included pre-pregnancy BMI (n = 6), maternal age (n = 5), and gestational infection (n = 4). However, all included studies were conducted in China, and the PROBAST assessment indicated a high overall risk of bias, particularly in the predictors and analysis domains. Although the populations, predictors, and outcomes were generally consistent with the review question, some studies raised applicability concerns regarding the intended use setting and timing of predictor ascertainment. Therefore, these apparently high AUC values are likely to be optimistic and should be interpreted with caution. Furthermore, because most models lacked independent external validation, their true predictive performance requires further evaluation.\nCONCLUSIONS: Existing risk prediction models for SPTB in women with GDM show apparently high discrimination in development or internally validated datasets; however, these estimates are likely optimistic, and their performance in independent populations remains uncertain. Their value for clinical dissemination and application remains to be further verified, owing to limited sample sizes, methodological bias, insufficient external validation, and the lack of clinical utility evaluation. Furthermore, the exclusive use of Chinese cohorts and the high overall risk of bias significantly limit the generalizability and reliability of these models. Differences in GDM diagnostic criteria, prevalence, ethnicity, obstetric management, and healthcare systems may substantially affect model transportability. Therefore, these models require validation in geographically and ethnically diverse populations before broader clinical implementation. Future research should conduct multicenter, large-sample, prospective studies, standardize predictor handling and model validation, and strengthen calibration, external validation, and clinical utility assessment.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO/, identifier CRD420261500521.",
+        "journal": "Frontiers in endocrinology",
+        "authors": [
+          "Jingjing Wang",
+          "Qiaoyan Liu",
+          "Wei Yin",
+          "Xin Li"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "activityAt": "2026-12-22T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225147/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "妊娠期糖尿病孕妇自发性早产风险预测模型：系统综述",
+          "researchQuestion": "系统综述妊娠期糖尿病（GDM）孕妇自发性早产（SPTB）的风险预测模型，评估其临床应用的准备程度及更广泛推广的局限性，并为未来开发和验证适用于GDM妊娠的SPTB风险预测工具提供参考。",
+          "studyDesign": "系统综述（PROSPERO CRD420261500521）。",
+          "populationAndSample": "共纳入7项研究，包含11个预测模型和2,346名参与者；SPTB发生率为15.25%—45.52%。所有纳入研究均在中国开展。",
+          "methods": "检索CNKI、万方数据知识服务平台、维普、中国生物医学文献数据库、PubMed、Embase、Web of Science和Cochrane Library，时间自建库至2026年6月27日。依照PRISMA声明和CHARMS清单进行研究筛选与数据提取，并使用PROBAST工具评估偏倚风险和适用性。",
+          "keyResults": "共纳入7项研究、11个预测模型和2,346名参与者，SPTB发生率为15.25%—45.52%。建模方法以逻辑回归为主；两项研究采用树模型或机器学习方法：Wang C等构建了逻辑回归和决策树模型，Lin YY等比较了决策树、K近邻、随机森林和支持向量机模型。模型在开发队列或内部验证数据集中显示出表观较高的区分度，报告AUC为0.832—0.964；另有2项研究报告C-index为0.859—0.861。校准报告不一致，多依赖视觉校准曲线或Hosmer-Lemeshow检验，较少报告校准斜率、截距或观察/预期比等定量指标；仅1项研究进行了时间验证。模型中最常重复出现的预测因子包括孕前BMI（n=6）、母亲年龄（n=5）和妊娠期感染（n=4）。所有研究均在中国开展，PROBAST评估显示总体偏倚风险高，尤其在预测因子和分析领域；部分研究在预期使用场景和预测因子确定时机方面存在适用性担忧。因此，表观较高的AUC可能偏乐观，且多数模型缺乏独立外部验证。",
+          "limitations": "样本量有限、方法学偏倚、外部验证不足及缺乏临床效用评价；所有纳入研究均来自中国队列，总体偏倚风险高，限制模型的普遍性和可靠性；GDM诊断标准、患病率、种族、产科管理和医疗体系差异可能显著影响模型可移植性。",
+          "clinicalInterpretation": "作者认为，现有GDM孕妇SPTB风险预测模型在开发或内部验证数据中显示表观较高区分度，但这些估计可能偏乐观，其在独立人群中的表现仍不确定；由于样本量、方法学偏倚、外部验证和临床效用评价不足，其临床推广和应用价值尚待验证。作者提出这些模型在更广泛临床实施前需在地理和族裔多样化人群中验证，并建议未来开展多中心、大样本、前瞻性研究，规范预测因子处理和模型验证，加强校准、外部验证及临床效用评估。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "1439923111fe75755c445d23722ba904a36c1fdf7f27a9472c0f1a1cbfe64dde"
+      },
+      {
+        "id": "pmid:43225293",
+        "pmid": "43225293",
+        "doi": "10.3389/fonc.2026.2004345",
+        "title": "Cell-free DNA methylation versus microRNAs for the diagnosis of ovarian cancer: a meta-analysis and adjusted indirect comparison of diagnostic test accuracy.",
+        "abstract": "BACKGROUND: This study aims to evaluate and compare the diagnostic performance of microRNAs (miRNAs) and cell-free DNA (cfDNA) methylation biomarkers for ovarian cancer (OC) through a meta-analysis and indirect comparison.\nMETHODS: A comprehensive literature search was conducted from January 1, 2005, to May 30, 2026. Two independent reviewers screened the studies, extracted data, and assessed methodological quality. The pooled sensitivity, specificity, positive likelihood ratio (PLR), negative likelihood ratio (NLR), diagnostic odds ratio (DOR), area under the receiver operating characteristic curves (AUC), and the summary receiver operating characteristic curve (SROC) with 95% confidence intervals (CIs) were calculated to assess the diagnostic accuracy. In addition, adjusted indirect comparison between miRNAs and cfDNA methylation biomarkers was performed to estimate the relative diagnostic odds ratios (RDORs), using histopathological examination as the common reference standard, to evaluate the diagnostic efficacy of cfDNA methylation biomarkers and miRNAs.\nRESULTS: A total of 60 articles met the inclusion criteria. For cfDNA methylation, the pooled sensitivity, specificity, PLR, NLR, DOR and the AUC were 0.77, 0.92, 9.10, 0.25, 29.87 and 0.92, respectively. For miRNA, the corresponding values were 0.73, 0.79, 3.40, 0.34, 9.84, and 0.83. The specificity of cfDNA methylation was substantially higher than that of miRNA (92% vs. 79%), and the AUC for cfDNA methylation (0.92) exceeded that of miRNA (0.83). Using histopathological examination as the reference standard, the adjusted indirect comparison showed an RDOR of 2.76 for cfDNA methylation vs. miRNA, indicating that cfDNA methylation possesses significantly greater diagnostic accuracy than miRNA for the detection of OC. Although the results of this study are encouraging, differences in cfDNA methylation detection methods, methylation targets and patient populations have made it difficult to draw firm conclusions.\nCONCLUSION: This meta-analysis demonstrated that cfDNA methylation showed superior overall diagnostic accuracy compared with miRNA. The reliability of the reported performance remains limited, and further investigation is required before firm conclusions can be drawn.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Fang Yuan",
+          "Lijiang Fang",
+          "Minjie Zhang",
+          "Weiwei Liang",
+          "Xiaolan Yan"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "activityAt": "2026-12-22T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225293/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "游离DNA甲基化与微小RNA用于卵巢癌诊断：诊断试验准确性的荟萃分析与校正间接比较",
+          "researchQuestion": "通过荟萃分析和间接比较评估并比较微小RNA（miRNA）与游离DNA（cfDNA）甲基化生物标志物对卵巢癌的诊断性能。",
+          "studyDesign": "诊断试验准确性荟萃分析与校正间接比较。",
+          "populationAndSample": "共纳入60篇符合纳入标准的文章；摘要未报告参与者总样本量。",
+          "methods": "检索时间为2005年1月1日至2026年5月30日。两位独立评审者筛选研究、提取数据并评估方法学质量。计算合并灵敏度、特异度、阳性似然比、阴性似然比、诊断优势比、受试者工作特征曲线下面积及95% CI，并绘制汇总受试者工作特征曲线（SROC）。以组织病理学检查作为共同参考标准，对cfDNA甲基化与miRNA进行校正间接比较，估计相对诊断优势比（RDOR）。",
+          "keyResults": "cfDNA甲基化的合并灵敏度、特异度、阳性似然比、阴性似然比、诊断优势比和AUC分别为0.77、0.92、9.10、0.25、29.87和0.92；miRNA对应值分别为0.73、0.79、3.40、0.34、9.84和0.83。cfDNA甲基化的特异度明显高于miRNA（92% vs. 79%），AUC（0.92）亦高于miRNA（0.83）。以组织病理学检查为参考标准，校正间接比较显示cfDNA甲基化相对于miRNA的RDOR为2.76，表明cfDNA甲基化对卵巢癌检测具有显著更高的诊断准确性。",
+          "limitations": "cfDNA甲基化检测方法、甲基化靶点和患者人群存在差异，使研究难以得出确定结论；作者指出所报告性能的可靠性仍然有限，需要进一步研究；摘要未报告具体方法学质量评价结果。",
+          "clinicalInterpretation": "作者认为，该荟萃分析显示cfDNA甲基化相较miRNA具有更优的总体诊断准确性，但所报告性能的可靠性仍有限，在形成确定结论前还需进一步研究；该结果不能据此作为确定的临床诊断依据。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "c8c8f1989107ea275f38eb9036dbe03861ec965c8b51eadd6ad56abd4fb9310e"
+      },
+      {
+        "id": "pmid:43225690",
+        "pmid": "43225690",
+        "doi": "10.7717/peerj.22036",
+        "title": "Effectiveness of different types of medications in treating unexplained recurrent spontaneous abortion: a systematic review and network meta-analysis.",
+        "abstract": "BACKGROUND: This study intends to assess the safety and efficacy of 14 different types of medications used alone or in combination for the treatment of unexplained recurrent spontaneous abortion (URSA).\nMETHODOLOGY: Cohort studies and randomized controlled trials on the treatment of URSA with different types of medications were searched in PubMed, Web of Science, Cochrane Library, Embase, CNKI, CQVIP, Wanfang Data, and SinoMed. A network meta-analysis (NMA) was conducted using R 4.3.1, RStudio, and Stata 18.0, and the treatment regimens were ranked according to the SUCRA values.\nRESULTS: The NMA of 40 clinical studies (a total of 8,524 patients with URSA) revealed different therapeutic effects. Immune-modulating medications ( e.g. , cyclosporine A and granulocyte colony-stimulating factor) and multiple regimens of combination treatment ( e.g. , low-molecular-weight heparin (LMWH) + low-dose aspirin [LDA] + glucocorticoid [GC] and LDA + progestin [Prog] + GC) demonstrated significant advantages in raising live birth rate, reducing miscarriage rate, and reducing complications of pregnancy and delivery. Anticoagulant therapies ( e.g. , LMWH+LDA and LDA alone) significantly lowered preterm birth rate, but they are linked to an elevated risk of cesarean section rate and incidence rate of intrauterine growth restriction in neonates. No considerable differences were noted in average gestational age at delivery, average gestational weeks at miscarriage, and neonatal birth weight among all interventions.\nCONCLUSION: Immune-modulating and combined interventions demonstrate great potential in improving pregnancy outcomes, but individualized treatment regimens need to be formulated based on the individualized situation of patients and the balance between risks and benefits of interventions.",
+        "journal": "PeerJ",
+        "authors": [
+          "Juan Sui",
+          "Liuxin Yang",
+          "Mengxue Ren",
+          "Xiyan Wang",
+          "Yanan Ouyang",
+          "Yuling Qin",
+          "Zitong Hou",
+          "Ziwei Chen"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Network Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "activityAt": "2026-12-22T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225690/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "不同类型药物治疗不明原因复发性流产的有效性：系统综述与网络荟萃分析",
+          "researchQuestion": "评估14种不同类型药物单用或联合治疗不明原因复发性流产（URSA）的安全性和有效性。",
+          "studyDesign": "系统综述与网络荟萃分析，纳入队列研究和随机对照试验。",
+          "populationAndSample": "共纳入40项临床研究，合计8,524例URSA患者。",
+          "methods": "检索PubMed、Web of Science、Cochrane Library、Embase、CNKI、CQVIP、万方数据和SinoMed中关于不同类型药物治疗URSA的队列研究和随机对照试验。使用R 4.3.1、RStudio和Stata 18.0进行网络荟萃分析，并根据SUCRA值对治疗方案进行排序。",
+          "keyResults": "40项临床研究（共8,524例URSA患者）的网络荟萃分析显示不同治疗方案疗效不同。免疫调节药物（如环孢素A和粒细胞集落刺激因子）及多种联合治疗方案（如低分子肝素+低剂量阿司匹林+糖皮质激素，以及低剂量阿司匹林+孕激素+糖皮质激素）在提高活产率、降低流产率及减少妊娠和分娩并发症方面表现出显著优势。抗凝治疗（如低分子肝素+低剂量阿司匹林及单用低剂量阿司匹林）显著降低早产率，但与剖宫产率及新生儿宫内生长受限发生率升高相关。各干预措施在平均分娩孕周、平均流产孕周和新生儿出生体重方面未见显著差异。",
+          "limitations": "摘要未报告具体偏倚风险、证据质量或异质性评估结果；作者强调需根据患者个体情况及干预措施的风险获益平衡制定个体化治疗方案。",
+          "clinicalInterpretation": "作者认为，免疫调节和联合干预在改善妊娠结局方面显示出较大潜力，但需基于患者个体情况和干预风险获益平衡制定个体化治疗方案；不能据此将某一方案视为通用首选或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "94caca7b8bce4cc4bcf909b7c62500e82268ab324bb8b9272519e5cb1f76a4fe"
+      }
+    ]
+  }
+}
