@@ -1,0 +1,286 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-23T23:26:56.500Z",
+    "dataAsOf": "2026-12-23T23:26:56.500Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及撒哈拉以南非洲宫颈癌随访筛查依从性与病变复发：系统综述与荟萃分析、美国HBV感染母亲不良妊娠结局风险增加：系统综述与荟萃分析、牙周炎、孕产妇肥胖与不良妊娠结局的关联：系统综述。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43229290",
+        "pmid": "43229290",
+        "doi": "10.1186/s41043-026-01471-y",
+        "title": "Adherence to cervical cancer follow-up screening and lesion recurrence in sub-Saharan Africa: a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Timely follow-up after screening and treatment is essential for effective cervical cancer prevention. However, adherence remains markedly low across many low-resource settings, where missed follow-up and high recurrence rates undermine the effectiveness of screening programs. As a result, cervical cancer persists as the fourth leading cause of cancer mortality among women worldwide, with sub-Saharan Africa bearing a disproportionate burden due to geographic, structural, and health-system inequities.\nOBJECTIVE: To estimate the pooled adherence to cervical cancer follow-up screening among women treated for precancerous cervical lesions following a positive screening result and to determine the one-year recurrence rate of cervical lesions in sub-Saharan Africa,2026.\nMETHODS: This systematic review and meta-analysis followed JBI methodological guidelines and was reported according to PRISMA standards. Relevant studies were identified through systematically searches of PubMed, EMBASE, CINAHL, Web of Science, and Scopus. Data were extracted using a standardized template, and analyses were conducted in STATA version 17. Study quality was appraised using Newcastle-Ottawa Scale. A Maximum Likelihood random-effects model was employed to pool prevalence estimates. Heterogeneity was assessed using the Cochrane Q test and I² statistic, and publication bias was evaluated using funnel plots and Egger's test.\nRESULTS: Of 1325 records identified, 19 studies involving 14,448 women met the inclusion criteria and included in this review. The pooled adherence to cervical cancer follow-up screening among women with a positive screening result was 46.27% (95% CI: 37.29-55.26). The pooled one-year recurrence rate of cervical lesions after treatment was 15.89% (95% CI: 8.84-22.94%), increasing to 21.74% (95% CI: 7.86-35.62%) among women living with HIV. Counselling on the recommended follow-up schedule was consistently associated with improved adherence, whereas marital status showed inconsistent associations across studies. A commonly reported barrier to follow-up was women's low perceived risk of cervical cancer.\nCONCLUSION: Adherence to cervical cancer follow-up screening in sub-Saharan Africa remains suboptimal. Counselling was consistently associated with improved adherence, whereas low perceived risk was a major barrier. Approximately one in six women experienced recurrence after treatment, increasing to one in five among women living with HIV. Strengthening follow-up systems through multicomponent interventions, including counselling, telephone reminders, community health worker engagement, and couple-centered approaches, may improve adherence and support cervical cancer prevention.",
+        "journal": "Journal of health, population, and nutrition",
+        "authors": [
+          "Diriba Bekele",
+          "Mandana Vahabi",
+          "Yonas Abebe Tarefa"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Review",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-10-05T00:00:00.000Z",
+        "activityAt": "2026-12-23T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43229290/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "撒哈拉以南非洲宫颈癌随访筛查依从性与病变复发：系统综述与荟萃分析",
+          "researchQuestion": "估计筛查阳性后因癌前宫颈病变接受治疗的女性中宫颈癌随访筛查的合并依从性，并确定撒哈拉以南非洲宫颈病变的1年复发率（2026）。",
+          "studyDesign": "系统综述与荟萃分析，遵循JBI方法学指南并按PRISMA标准报告。",
+          "populationAndSample": "共识别1325条记录，最终纳入19项研究、14,448名女性。",
+          "methods": "系统检索PubMed、EMBASE、CINAHL、Web of Science和Scopus；使用标准化模板提取数据，在STATA 17中分析；采用Newcastle-Ottawa量表评价研究质量；使用最大似然随机效应模型合并患病率估计；采用Cochrane Q检验和I²统计量评估异质性，并通过漏斗图和Egger检验评估发表偏倚。",
+          "keyResults": "筛查阳性女性宫颈癌随访筛查的合并依从性为46.27%（95% CI：37.29-55.26）。治疗后宫颈病变的合并1年复发率为15.89%（95% CI：8.84-22.94%），在HIV感染女性中升至21.74%（95% CI：7.86-35.62%）。关于推荐随访时间的咨询与依从性改善一致相关，而婚姻状况在各研究中的关联不一致。随访的常见障碍是女性对宫颈癌的低感知风险。",
+          "limitations": "摘要未报告明确局限性。",
+          "clinicalInterpretation": "在撒哈拉以南非洲，宫颈癌随访筛查依从性仍不理想；咨询与较高依从性一致相关，低感知风险是主要障碍。约六分之一女性治疗后复发，HIV感染女性约五分之一。作者认为，通过咨询、电话提醒、社区卫生工作者参与及以夫妇为中心的多组分干预强化随访系统，或可改善依从性并支持宫颈癌预防；该结果为系统综述与荟萃分析结论，不应直接改写为临床指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "f3b961c243872aaaa308e64e0f4e9aeba0276e6f90326884709e660f01e96fcd"
+      },
+      {
+        "id": "pmid:43225992",
+        "pmid": "43225992",
+        "doi": "10.1111/jvh.70285",
+        "title": "HBV-Infected Mothers in the United States Have an Increased Risk of Adverse Pregnancy Outcomes: Systematic Review and Meta-Analysis.",
+        "abstract": "The United States is unique in its epidemiological risk factors for HBV infection and resource-rich obstetric management. We conducted a systematic review and meta-analysis to evaluate the prevalence and risk of adverse pregnancy outcomes (APO) and adverse neonatal outcomes (ANO) in HBV-infected mothers in the United States. We searched 3 databases for studies published between January 1, 2008 and March 1, 2026. All studies of HBV-infected women from a United States population reporting on at least one APO or ANO of interest were included. Rates of APOs and ANOs between HBV-infected and non-infected mothers were compared via a meta-analysis of dichotomous events. Our systematic review and meta-analysis included 7 studies, totaling 61,505 HBV-infected mothers. Preterm birth/labor (10%) and gestational diabetes mellitus (GDM) (8%) were the most common APOs, and small for gestational age (20%) was the most common ANO. Compared to non-infected mothers, HBV-infected mothers had an increased risk of GDM (OR 1.91, p < 0.001), intrauterine growth restriction (OR 1.07, p = 0.01), and overall risk of any APO (OR 1.73, p < 0.01). There is high to moderate quality evidence to suggest that HBV-infected mothers and their infants in the United States may be at increased risk of APOs in general, especially GDM and intrauterine growth restriction; this should be incorporated into counselling of individuals with HBV during pregnancy. Future studies should explore whether antiviral treatment during pregnancy can mitigate the risk of these APO/ANOs.",
+        "journal": "Journal of viral hepatitis",
+        "authors": [
+          "Alexia Ziyan Ma",
+          "Ashley Brown",
+          "Carin Carroll",
+          "Clara McNatt",
+          "Himel Mallick",
+          "Jeanette Rios",
+          "Jessica D Lee",
+          "Lauren Alpert",
+          "Lital Aliasi-Sinai",
+          "Marcia Lange",
+          "Tatyana Kushner",
+          "Xiaotao Zhang",
+          "Zimo Zhang"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review"
+        ],
+        "publishedAt": "2027-01-01T00:00:00.000Z",
+        "activityAt": "2026-12-22T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225992/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "美国HBV感染母亲不良妊娠结局风险增加：系统综述与荟萃分析",
+          "researchQuestion": "评估美国HBV感染母亲不良妊娠结局和不良新生儿结局的患病率及风险。",
+          "studyDesign": "系统综述与荟萃分析。",
+          "populationAndSample": "纳入7项研究，共61,505名HBV感染母亲；研究来自美国人群，报告至少一种关注的不良妊娠结局或不良新生儿结局。",
+          "methods": "检索3个数据库，纳入2008年1月1日至2026年3月1日发表的研究；通过二分类事件的荟萃分析比较HBV感染母亲与非感染母亲的不良妊娠结局和不良新生儿结局发生率。",
+          "keyResults": "最常见的APO为早产/早产临产（10%）和妊娠期糖尿病（GDM）（8%）；最常见ANO为小于胎龄儿（20%）。与非感染母亲相比，HBV感染母亲GDM风险增加（OR 1.91，p < 0.001）、宫内生长受限风险增加（OR 1.07，p = 0.01），任何APO的总体风险增加（OR 1.73，p < 0.01）。高至中等质量证据提示，美国HBV感染母亲及其婴儿总体上可能处于APO风险增加，尤其是GDM和宫内生长受限。",
+          "limitations": "摘要未报告明确局限性；作者建议未来研究探索孕期抗病毒治疗能否降低这些APO/ANO风险。",
+          "clinicalInterpretation": "研究提示美国HBV感染孕妇可能与总体不良妊娠结局风险增加相关，尤其GDM和宫内生长受限；作者认为应将这些信息纳入孕期咨询。摘要未说明孕期抗病毒治疗可降低风险，仅提出未来研究方向。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "cf613484f6e9f27969a99135fe5fb49ce08f2fc5b2e3cc7a9aa001ba351ffdd4"
+      },
+      {
+        "id": "pmid:43224300",
+        "pmid": "43224300",
+        "doi": "10.1186/s12903-026-09778-2",
+        "title": "The association of periodontitis, maternal obesity with adverse pregnancy outcomes: a systematic review.",
+        "abstract": "BACKGROUND: Periodontitis and maternal obesity are prevalent inflammatory conditions that may independently and collectively influence adverse pregnancy outcomes. However, evidence examining their combined impact remains limited.\nMETHODS: This systematic review was conducted in accordance with PRISMA 2020 guidelines and registered in PROSPERO (CRD42023443741). Electronic databases including PubMed, Scopus, Web of Science, and Cochrane Library were searched for studies published between 2013 and 2023. Observational studies assessing the association between periodontitis, maternal obesity, and adverse pregnancy outcomes were included. Due to heterogeneity in study designs, exposure definitions, and outcome measures, meta-analysis was not feasible, and a qualitative synthesis was performed.\nRESULTS: A total of 219 records were identified, of which 6 studies met the inclusion criteria. The majority of included studies demonstrated an association between periodontitis and adverse pregnancy outcomes, including preterm birth, low birth weight, and preeclampsia. Several studies also suggested a possible combined effect of maternal obesity and periodontitis, amplifying the risk of adverse outcomes. Risk of bias assessment showed that all included studies were of moderate methodological quality. However, inconsistencies were observed across studies, likely due to methodological differences and residual confounding.\nCONCLUSION: This review suggests that periodontitis, particularly when combined with maternal obesity, may increase the risk of adverse pregnancy outcomes. The findings suggest that oral health assessment and weight management may be important considerations during prenatal care; however, further prospective studies are required before definitive clinical recommendations can be made.\nTRIAL REGISTRATION: Register Name: PROSPERO (International Prospective Register of Systematic Reviews).\nREGISTRATION NUMBER: CRD42023443741.",
+        "journal": "BMC oral health",
+        "authors": [
+          "Anum Rahim",
+          "Armish Hassan",
+          "Evidence synthesis Unit",
+          "Jannat Khurram",
+          "Shiyam Sunder Tikmani"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-10-02T00:00:00.000Z",
+        "activityAt": "2026-12-22T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224300/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 11.25,
+          "recency": 10,
+          "total": 96.25,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "牙周炎、孕产妇肥胖与不良妊娠结局的关联：系统综述",
+          "researchQuestion": "评估牙周炎、孕产妇肥胖与不良妊娠结局之间的关联，尤其是两者联合影响。",
+          "studyDesign": "系统综述；因研究设计、暴露定义和结局指标异质性，未进行荟萃分析，采用定性综合。",
+          "populationAndSample": "共识别219条记录，最终纳入6项符合标准的观察性研究。",
+          "methods": "按照PRISMA 2020指南开展，并在PROSPERO注册（CRD42023443741）；检索PubMed、Scopus、Web of Science和Cochrane Library，时间范围为2013年至2023年；纳入评估牙周炎、孕产妇肥胖与不良妊娠结局关联的观察性研究。",
+          "keyResults": "多数纳入研究显示牙周炎与不良妊娠结局相关，包括早产、低出生体重和子痫前期。若干研究还提示孕产妇肥胖与牙周炎可能存在联合效应，放大不良结局风险。偏倚风险评估显示所有纳入研究均为中等方法学质量。但研究间存在不一致，可能源于方法学差异和残余混杂。",
+          "limitations": "研究间在设计、暴露定义和结局指标方面存在异质性，无法进行荟萃分析；纳入研究均为中等方法学质量，且研究间存在不一致，可能由方法学差异和残余混杂导致。",
+          "clinicalInterpretation": "本综述提示牙周炎，尤其与孕产妇肥胖合并时，可能增加不良妊娠结局风险。作者认为口腔健康评估和体重管理可能是产前保健的重要考虑，但在形成确定性临床推荐前仍需进一步前瞻性研究。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "9f07c616aeec069b6a5567e0595233f2df81df367ae113b65dd19c084aa00cdb"
+      },
+      {
+        "id": "pmid:43228451",
+        "pmid": "43228451",
+        "doi": "10.1136/jitc-2026-017040",
+        "title": "Phase-I trial of neoadjuvant DURValumab ImmunoTherapy (DURVIT) delivered peritumorally in early-stage cervical cancer: safety and immune efficacy data.",
+        "abstract": "BACKGROUND: Immune checkpoint blockade is increasingly used in patients with cervical cancer, but treatment-related toxicities remain a major concern. Early metastatic spread through tumor-draining lymph nodes strongly predicts poor outcome. Local administration of immune checkpoint blockade in early-stage disease may enhance drug exposure and immune defenses in these lymph nodes, while reducing systemic toxicity. We therefore assessed the safety, tolerability, and immunological effects of neoadjuvant, peritumorally injected durvalumab/anti-PD-L1 in early-stage cervical cancer.\nMETHODS: A phase-I study was performed in 12 patients with early-stage (International Federation of Gynecology and Obstetrics 2009 stage IB-IIA) cervical cancer, scheduled for radical hysterectomy and pelvic lymphadenectomy. Durvalumab was injected peritumorally once, 2 weeks before surgery, at three escalating doses (5, 10, or 20 mg) in a 3+3 cohort design, with expansion of the highest dose level to six. Primary endpoints were safety and toxicity. Secondary endpoints were immunological effects, monitored by flow cytometry and immunohistochemistry.\nRESULTS: 12 patients were included (six squamous cell carcinomas and six adenocarcinomas). No dose-limiting toxicities or treatment-related serious adverse events were observed. The maximum tolerated dose was the highest tested dose of 20 mg locally administered durvalumab. One patient from the 20 mg-dose cohort developed immune-related thyroiditis, resulting in grade 2 hypothyroidism. Dose-differential immune effects were observed, with CD8 + T-cell activation in tumor-draining lymph nodes and peripheral blood, as well as an absolute increase in tumor-infiltrating CD8 + T-cells at 5/10 mg-dose levels and expansion of regulatory T-cells (Tregs) in peripheral blood at the 20 mg-dose level. Activation and reduced exhaustion of CD8 + T-cells predominated in patients with squamous cell carcinomas, whereas Treg expansion predominated in patients with adenocarcinomas.\nCONCLUSIONS: This first-in-human phase-I study demonstrated low-dose neoadjuvant peritumoral anti-PD-L1 therapy to be safe and to induce CD8 + T-cell activation and tumor infiltration in early-stage cervical cancer.\nTRIAL REGISTRATION NUMBER: NTR6119/NL-OMON29031.",
+        "journal": "Journal for immunotherapy of cancer",
+        "authors": [
+          "A Marijne Heeren",
+          "Anita G M Stam",
+          "Constantijne H Mom",
+          "Ekaterina S Jordanova",
+          "Gemma G Kenter",
+          "Jossie Rotman",
+          "Joyce Bakker",
+          "Maaike C G Bleeker",
+          "Malou L H Snijders",
+          "Marije A Strikwerda",
+          "Nienke E van Trommel",
+          "Sinéad M Lougheed",
+          "Sofia Antonopoulou",
+          "Tanja D de Gruijl",
+          "Vinitha Kandiah"
+        ],
+        "publicationTypes": [
+          "Clinical Trial, Phase I",
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "activityAt": "2026-12-22T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43228451/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 21.25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 96.25,
+          "evidenceRank": 0.85
+        },
+        "summaryZh": {
+          "titleZh": "早期宫颈癌瘤周给药新辅助度伐利尤单抗免疫治疗（DURVIT）的I期试验：安全性和免疫疗效数据",
+          "researchQuestion": "评估新辅助、瘤周注射度伐利尤单抗/anti-PD-L1在早期宫颈癌中的安全性、耐受性和免疫学效应。",
+          "studyDesign": "I期试验，采用3+3队列剂量递增设计，并最高剂量水平扩展至6例。",
+          "populationAndSample": "纳入12例早期宫颈癌患者（FIGO 2009分期IB-IIA），计划接受根治性子宫切除术和盆腔淋巴结清扫术；其中6例鳞状细胞癌、6例腺癌。",
+          "methods": "术前2周单次瘤周注射度伐利尤单抗，剂量递增为5、10或20 mg；主要终点为安全性和毒性；次要终点为通过流式细胞术和免疫组织化学监测的免疫学效应。",
+          "keyResults": "未观察到剂量限制性毒性或治疗相关严重不良事件。最大耐受剂量为所测试的最高剂量20 mg局部给药度伐利尤单抗。20 mg剂量队列中1例患者发生免疫相关甲状腺炎，导致2级甲状腺功能减退。观察到剂量差异性的免疫效应：肿瘤引流淋巴结和外周血中CD8+ T细胞活化；5/10 mg剂量水平肿瘤浸润CD8+ T细胞绝对增加；20 mg剂量水平外周血调节性T细胞（Tregs）扩增。鳞状细胞癌患者以CD8+ T细胞活化和耗竭减少为主，腺癌患者以Treg扩增为主。",
+          "limitations": "摘要未报告明确局限性。",
+          "clinicalInterpretation": "这项首次人体I期研究显示，低剂量新辅助瘤周anti-PD-L1治疗在早期宫颈癌中安全性良好，并可诱导CD8+ T细胞活化和肿瘤浸润。作为12例I期研究，结果尚不能据此形成常规临床推荐。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "82cf32fc414a6f69fb4775676591cc9f5293e59806d4e0b1ef9b27d48ea79380"
+      },
+      {
+        "id": "pmid:43225644",
+        "pmid": "43225644",
+        "doi": "10.2147/dddt.s652098",
+        "title": "Comparison of Different Doses of Mivacurium During Anesthesia Induction for Laryngeal Mask Airway Insertion in Hysteroscopic Surgery: A Single-Center, Prospective, Single-Blind Randomized Controlled Trial.",
+        "abstract": "PURPOSE: To compare the metabolism of different doses of mivacurium and their effects on laryngeal mask airway (LMA) insertion conditions during hysteroscopic surgery, and to compare patient benefits.\nPATIENTS AND METHODS: A total of 198 patients undergoing hysteroscopy were randomly assigned to the low-dose mivacurium group (group L, 0.07 mg/kg, ×1.0 ED95), the medium-dose mivacurium group (group M, 0.14 mg/kg, ×2.0 ED95), and the high-dose mivacurium group (group H, 0.21mg/kg, ×3.0 ED95). The primary outcome was the recovery index (RI); secondary outcomes were LMA insertion process assessment, neuromuscular monitoring, perioperative hemodynamics, and the incidence of adverse reactions, including dizziness, rash, etc.\nRESULTS: There were no significant differences in RI. Fewer patients in group L had complete mouth opening (59.1% vs 89.4% vs 80.3%, p < 0.001). Group L had more intraoperative body movements (18.2% vs 1.5% vs 1.5%, p < 0.001). The incidence of rash was higher in group H (0.0% vs 1.5% vs 10.6%, p = 0.006), and other adverse reactions, including agitation, nausea, and vomiting, did not differ. The rate of TOFr inhibition to below 25% was lower in group L (80.3% vs 98.5% vs 100%, p < 0.001). As the dose of mivacurium increased, the time to peak effect (3.59 (3.79) vs 2.50 (1.04) vs 1.92 (0.87) minutes, p < 0.001) and the neuromuscular recovery time lengthened (20.09 ± 4.53 vs 24.07 ± 4.11 vs 26.52 ± 5.64 minutes, p < 0.001). Muscle relaxation recovery time increased with increasing dosage.\nCONCLUSION: Anesthesia induction with medium and high doses of mivacurium provided more favorable LMA insertion conditions than the low dose, but the high dose was associated with a higher incidence of rash.",
+        "journal": "Drug design, development and therapy",
+        "authors": [
+          "Jiangxiao Cai",
+          "Minghong Ju",
+          "Wen He",
+          "Xiaodong Wang",
+          "Xiaojing Cong",
+          "Yingchao Guan",
+          "Yusong Lin"
+        ],
+        "publicationTypes": [
+          "Case Reports",
+          "Clinical Trial",
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "activityAt": "2026-12-22T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225644/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "minimally-invasive-surgery"
+        ],
+        "assignedTopicId": "minimally-invasive-surgery",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 23.75,
+          "clinicalActionability": 7.5,
+          "recency": 10,
+          "total": 91.25,
+          "evidenceRank": 0.95
+        },
+        "summaryZh": {
+          "titleZh": "宫腔镜手术麻醉诱导期间不同剂量米库氯铵用于喉罩置入的比较：单中心、前瞻性、单盲随机对照试验",
+          "researchQuestion": "比较不同剂量米库氯铵的代谢及其对宫腔镜手术中喉罩置入条件的影响，并比较患者获益。",
+          "studyDesign": "单中心、前瞻性、单盲随机对照试验。",
+          "populationAndSample": "共198例接受宫腔镜手术的患者，随机分为低剂量组（L组，0.07 mg/kg，×1.0 ED95）、中剂量组（M组，0.14 mg/kg，×2.0 ED95）和高剂量组（H组，0.21 mg/kg，×3.0 ED95）。",
+          "methods": "主要结局为恢复指数（RI）；次要结局包括喉罩置入过程评估、神经肌肉监测、围术期血流动力学及不良反应发生率（包括头晕、皮疹等）。",
+          "keyResults": "各组RI无显著差异。L组完全张口患者比例更少（59.1% vs 89.4% vs 80.3%，p < 0.001）。L组术中出现体动更多（18.2% vs 1.5% vs 1.5%，p < 0.001）。H组皮疹发生率更高（0.0% vs 1.5% vs 10.6%，p = 0.006），其他不良反应包括躁动、恶心和呕吐无差异。L组TOFr抑制至25%以下的比例更低（80.3% vs 98.5% vs 100%，p < 0.001）。随着米库氯铵剂量增加，达峰效应时间（3.59（3.79） vs 2.50（1.04） vs 1.92（0.87）分钟，p < 0.001）和神经肌肉恢复时间延长（20.09 ± 4.53 vs 24.07 ± 4.11 vs 26.52 ± 5.64分钟，p < 0.001）。肌肉松弛恢复时间随剂量增加而延长。",
+          "limitations": "摘要未报告明确局限性。",
+          "clinicalInterpretation": "中、高剂量米库氯铵麻醉诱导较低剂量提供更有利的喉罩置入条件，但高剂量与更高的皮疹发生率相关；临床使用需权衡置入条件与不良反应。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "c07a01b038392ba684a93d716086e68303fd736cd7c42c44d96bbb2813b4bfa4"
+      }
+    ]
+  }
+}
