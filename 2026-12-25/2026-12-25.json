@@ -1,0 +1,266 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-24T22:44:51.202Z",
+    "dataAsOf": "2026-12-24T22:44:51.202Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及拓宽卵巢体内磁共振波谱癌症生物标志物诊断窗口的新兴策略：系统评价、阿贝西利联合内分泌治疗低级别浆液性卵巢癌和雌激素受体阳性子宫内膜癌的II期研究、TC化疗+贝伐珠单抗+替雷利珠单抗对复发性宫颈癌患者的疗效及其对生存的影响。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43239931",
+        "pmid": "43239931",
+        "doi": "10.1177/15330338261519204",
+        "title": "Emerging Strategies to Widen the Diagnostic Window of Cancer Biomarkers for in Vivo Magnetic Resonance Spectroscopy of the Ovary: A Systematic Review.",
+        "abstract": "IntroductionOvarian cancer remains a critical clinical-public health concern because of late detection with high mortality. Early-stage ovarian cancer has an excellent prognosis, but diagnostically-accurate methods are lacking. Efforts are ongoing to improve early detection through better imaging techniques via the Ovarian-Adnexal Reporting and Data System (O-RADS). Magnetic resonance spectroscopy (MRS) could be invaluable for distinguishing benign, borderline and malignant ovarian lesions. Complementing anatomical scanning, MRS can peer into tissue chemical content, providing quantitative information of prime diagnostic relevance.MethodsWe performed a systematic review following PRISMA guidelines to ascertain the state-of-the-art of MRS for ovarian cancer diagnostics. Searching PUBMED, Embase, Cochrane-Review and Web-of-Science yielded 746 publications.ResultsTwenty-three studies were identified in which in vivo MRS was applied to evaluate ovarian lesions among approximately 700 women: 48% with cancerous, 10% with borderline and 42% with benign ovarian lesions, all histopathologically-confirmed subsequently. Eight studies generated statistically-significant findings distinguishing the clinical categories. In no study were the MRS findings sufficient to be certain that an ovarian lesion was benign or malignant. In pooled analysis from all available data, choline was more often identified in malignant than benign lesions (p<0.001). However, choline was undetected in 17% of cancerous lesions, but detected in 31% of benign lesions. Other identified metabolites were less informative. Most of the studies relied upon ordinary Fourier-based signal processing, with x ¯ ± SD = 3.6 ± 1.4 metabolites identified. In contrast, applying the derivative fast Padé transform (with cross-validation) to MRS time signals encoded in vivo from a borderline ovarian cyst, >300 peaks were clearly-identified as quantifiable, including cancer biomarker components of total choline: phosphocholine and glycerophosphocholine.ConclusionImplementation of the appropriate signal processing methodologies could help pave the way towards inclusion of in vivo MRS into O-RADS.",
+        "journal": "Technology in cancer research & treatment",
+        "authors": [
+          "Dževad Belkić",
+          "Karen Belkić"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-24T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43239931/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "拓宽卵巢体内磁共振波谱癌症生物标志物诊断窗口的新兴策略：系统评价",
+          "researchQuestion": "旨在明确体内磁共振波谱（MRS）用于卵巢癌诊断的当前技术水平，并探讨通过改进信号处理等方法拓宽卵巢癌生物标志物诊断窗口的策略。",
+          "studyDesign": "遵循PRISMA指南的系统评价；检索PUBMED、Embase、Cochrane-Review和Web-of-Science，共获得746篇文献。",
+          "populationAndSample": "最终纳入23项研究，约700名女性接受体内MRS评估卵巢病变；病变均经组织病理学确认。其中48%为癌性、10%为交界性、42%为良性卵巢病变。",
+          "methods": "系统检索并总结体内MRS用于卵巢病变诊断的研究；对全部可用数据进行胆碱合并分析；比较常规基于傅里叶的信号处理与导数快速Padé变换（带交叉验证）在MRS时间信号分析中的表现。",
+          "keyResults": "8项研究产生了区分临床类别的统计学显著结果。没有任何研究中的MRS发现足以确定卵巢病变为良性或恶性。合并分析显示，胆碱在恶性病变中比良性病变更常被识别（p<0.001）；但17%的癌性病变未检出胆碱，而31%的良性病变检出胆碱。其他被识别的代谢物信息量较低。多数研究依赖常规傅里叶信号处理，平均识别3.6±1.4种代谢物。将导数快速Padé变换（带交叉验证）应用于一例交界性卵巢囊肿的体内MRS时间信号时，超过300个峰被清晰识别为可定量峰，包括总胆碱的癌症生物标志物成分磷酸胆碱和甘油磷酸胆碱。",
+          "limitations": "没有任何研究中的MRS结果足以确定卵巢病变为良性或恶性；胆碱在17%癌性病变中未检出、在31%良性病变中检出，其他代谢物信息量较低；多数研究依赖常规傅里叶信号处理，平均仅识别3.6±1.4种代谢物；Padé变换示例来自一例交界性卵巢囊肿的体内MRS时间信号。",
+          "clinicalInterpretation": "在合适的信号处理方法支持下，体内MRS未来可能有助于纳入O-RADS框架；但当前证据尚不足以将MRS发现作为卵巢病变良恶性的确定依据。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "3ccc6c10dd8f924421d9269894add080ce72c1f8c06243c4cd1c5726dd8d8f9f"
+      },
+      {
+        "id": "pmid:43233430",
+        "pmid": "43233430",
+        "doi": "10.1200/po-26-00611",
+        "title": "Phase II Study of Abemaciclib Combined With Endocrine Therapy in Low-Grade Serous Ovarian Cancer and Estrogen Receptor-Positive Endometrial Cancer.",
+        "abstract": "PURPOSE: Given the high frequency of estrogen receptor (ER) expression and dysregulation of the CDK4/6 pathway in endometrial cancer (EC) and ovarian cancer (OC), we studied the combination of the CDK4/6 inhibitor abemaciclib with endocrine therapy in recurrent EC and OC.\nMETHODS: This open-label, single-arm, phase II study enrolled women with measurable, recurrent ER-positive EC and low-grade serous OC (LGSOC) and select patients with high-grade serous OC (HGSOC) with CDK4/6 pathway activation features. Patients received abemaciclib 150 mg orally twice daily with endocrine therapy. The primary end point was 24-week progression-free survival rate (24-week PFS). Secondary end points were objective response rates (ORRs), PFS, clinical benefit rate, and safety.\nRESULTS: Of 50 screened patients, 43 were enrolled and treated (21 with EC, 14 with LGSOC, 8 with HGSOC). The overall cohort had a 24-week PFS rate of 53.1% (95% CI, 38 to 68) and a median PFS of 6.1 months (95% CI, 2.4 to 11.9). In ER+ EC and LGSOC, the 24-week PFS rate was 56.1% (95% CI, 34.5 to 77.7) and 71.4% (47.8 to 95.1) and the median PFS was 9.0 months (95% CI, 2.4 to 11.3) and 17.5 months (3.5 to NR), respectively. The ORR was 21% in patient with EC and 14% in patients with LGSOC. Among patients with EC, median PFS in those with no specific molecular classification (NSMP) subtype was significantly longer compared with other molecular profiles (10.4 [95% CI, 2.4 to 21.0] v 1.9 [1.7 to 9.3] months; P = .02). Limited clinical activity was seen in select patients with HGSOC, with CDK4/6 pathway-activating alterations.\nCONCLUSION: Abemaciclib with endocrine therapy demonstrated durable clinical activity in LGSOC and ER-positive EC, particularly the NSMP subtype. This combination represents a promising therapeutic option warranting further study.",
+        "journal": "JCO precision oncology",
+        "authors": [
+          "Bridget Johnson",
+          "Chi-Hong Tseng",
+          "Christine Kivork",
+          "Evelyn Garcia",
+          "Gottfried E Konecny",
+          "Ivonne Kriss Grande",
+          "James Chauv",
+          "Jianyu Rao",
+          "Jordyn Silverstein",
+          "Kari Kubalanza",
+          "Lisa Del Rio",
+          "Nasim Herrington",
+          "Neda Moatamed"
+        ],
+        "publicationTypes": [
+          "Clinical Trial, Phase II",
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "activityAt": "2026-12-23T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43233430/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 21.25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 96.25,
+          "evidenceRank": 0.85
+        },
+        "summaryZh": {
+          "titleZh": "阿贝西利联合内分泌治疗低级别浆液性卵巢癌和雌激素受体阳性子宫内膜癌的II期研究",
+          "researchQuestion": "研究CDK4/6抑制剂阿贝西利联合内分泌治疗在复发性雌激素受体阳性子宫内膜癌、低级别浆液性卵巢癌及选择性高级别浆液性卵巢癌中的疗效和安全性。",
+          "studyDesign": "开放标签、单臂II期研究。",
+          "populationAndSample": "共筛查50例，43例入组并接受治疗：21例子宫内膜癌、14例低级别浆液性卵巢癌、8例高级别浆液性卵巢癌。入组对象为可测量复发性ER阳性子宫内膜癌、低级别浆液性卵巢癌，以及具有CDK4/6通路激活特征的选择性高级别浆液性卵巢癌患者。",
+          "methods": "患者接受阿贝西利150 mg口服每日两次联合内分泌治疗。主要终点为24周无进展生存率（24-week PFS）；次要终点包括客观缓解率、无进展生存期、临床受益率和安全性。",
+          "keyResults": "总体队列24周PFS率为53.1%（95% CI，38至68），中位PFS为6.1个月（95% CI，2.4至11.9）。在ER阳性子宫内膜癌和低级别浆液性卵巢癌中，24周PFS率分别为56.1%（95% CI，34.5至77.7）和71.4%（95% CI，47.8至95.1），中位PFS分别为9.0个月（95% CI，2.4至11.3）和17.5个月（95% CI，3.5至NR）。子宫内膜癌患者客观缓解率为21%，低级别浆液性卵巢癌患者为14%。在子宫内膜癌患者中，无特定分子分型（NSMP）亚型的中位PFS较其他分子特征显著更长：10.4个月（95% CI，2.4至21.0）对1.9个月（95% CI，1.7至9.3），P=.02。在具有CDK4/6通路激活改变的选择性高级别浆液性卵巢癌患者中观察到有限临床活性。",
+          "limitations": "单臂、开放标签设计，无同期对照；样本量有限（43例）；高级别浆液性卵巢癌仅8例且仅见有限临床活性；摘要未报告更长期随访信息。",
+          "clinicalInterpretation": "阿贝西利联合内分泌治疗在低级别浆液性卵巢癌和ER阳性子宫内膜癌，尤其是NSMP亚型中显示出持久临床活性，提示该联合方案是有前景、值得进一步研究的治疗选择；尚不能据此确立为标准治疗。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "a4be949c96c198a74a3ea8fbd861ed5a460b0e2e766e922b656c02d9e8a0ffe8"
+      },
+      {
+        "id": "pmid:43235119",
+        "pmid": "43235119",
+        "doi": "10.1186/s12885-026-16935-x",
+        "title": "Effect of TC chemotherapy + Beva + Tislelizumab in patients with recurrent cervical cancer and its influence on survival.",
+        "abstract": "OBJECTIVE: To evaluate the efficacy and survival outcomes of TC chemotherapy combined with bevacizumab and tislelizumab in patients with recurrent cervical cancer.\nMETHODS: A total of 50 patients with recurrent cervical cancer treated between May 2019 and May 2023 were retrospectively analyzed. Patients were divided into two groups: the control group (TC chemotherapy + bevacizumab) and the study group (TC chemotherapy + bevacizumab + tislelizumab), with 25 patients in each group. Clinical efficacy, immune function indicators (CD3+, CD4+, CD8+), adverse reactions, recurrence rates, and survival outcomes were compared. Follow-up was conducted until May 2024.\nRESULTS: The study group demonstrated significantly improved clinical efficacy compared to the control group (P < 0.05), with higher complete response rates and tumor-free survival. After treatment, the study group showed higher peripheral blood CD3 + and CD4 + levels and lower peripheral CD8 + levels than the control group (P < 0.05), indicating a change in peripheral T-cell subset distribution. The incidence of severe adverse reactions, including myelosuppression and gastrointestinal toxicity, was lower in the study group during early treatment. Median overall survival (15.8 vs. 13.2 months; log-rank χ² = 4.92, P = 0.027) and progression-free survival (13.5 vs. 11.0 months; log-rank χ² = 5.14, P = 0.023) were significantly longer in the study group. The 1-year overall survival rates were 76.0% and 60.0%, and the 2-year overall survival rates were 32.0% and 16.0% in the study and control groups, respectively.\nCONCLUSION: The addition of tislelizumab to TC chemotherapy and bevacizumab significantly improves treatment efficacy, immune function, and survival outcomes in patients with recurrent cervical cancer, while maintaining an acceptable safety profile. This combined therapeutic approach shows promise as an effective strategy for managing recurrent cervical cancer.",
+        "journal": "BMC cancer",
+        "authors": [
+          "Haiyan Geng",
+          "Hongwei Zhao",
+          "Lijun Yan",
+          "Meiting Cao"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-09-29T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43235119/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "TC化疗+贝伐珠单抗+替雷利珠单抗对复发性宫颈癌患者的疗效及其对生存的影响",
+          "researchQuestion": "评估TC化疗联合贝伐珠单抗和替雷利珠单抗治疗复发性宫颈癌的疗效及生存结局。",
+          "studyDesign": "回顾性分析；2019年5月至2023年5月治疗的50例复发性宫颈癌患者分为两组，每组25例，随访至2024年5月。",
+          "populationAndSample": "50例复发性宫颈癌患者；对照组25例接受TC化疗+贝伐珠单抗，研究组25例接受TC化疗+贝伐珠单抗+替雷利珠单抗。",
+          "methods": "比较两组临床疗效、免疫功能指标（CD3+、CD4+、CD8+）、不良反应、复发率和生存结局；随访至2024年5月。",
+          "keyResults": "研究组临床疗效较对照组显著改善（P<0.05），完全缓解率和无瘤生存更高。治疗后研究组外周血CD3+和CD4+水平更高、CD8+水平更低（P<0.05），提示外周T细胞亚群分布发生变化。早期治疗期间，研究组包括骨髓抑制和胃肠道毒性在内的严重不良反应发生率更低。研究组中位总生存期（15.8对13.2个月；log-rank χ²=4.92，P=0.027）和中位无进展生存期（13.5对11.0个月；log-rank χ²=5.14，P=0.023）均显著更长。研究组和对照组1年总生存率分别为76.0%和60.0%，2年总生存率分别为32.0%和16.0%。",
+          "limitations": "回顾性分析，每组25例，样本量较小；摘要未报告随机化、盲法及多变量校正信息。",
+          "clinicalInterpretation": "在复发性宫颈癌中，TC化疗联合贝伐珠单抗基础上加用替雷利珠单抗与更好的疗效、外周T细胞亚群分布变化和生存结果相关，且安全性可接受；但该结果来自回顾性小样本研究，需进一步验证，不能视为既定治疗指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "48dfceec13a4ce393e4936bd5e9109edaca1dd8feb6e8efc469a736f938aeb76"
+      },
+      {
+        "id": "pmid:43236053",
+        "pmid": "43236053",
+        "doi": "10.3389/fmed.2026.1942510",
+        "title": "Transparency, treatment-information quality, and readability of Turkish-language endometriosis webpages: a cross-sectional Google search study.",
+        "abstract": "BACKGROUND: People affected by endometriosis may use online resources to interpret persistent symptoms, prepare for clinical consultations, and understand diagnostic and treatment options. The usefulness of these resources depends partly on whether basic content is present, whether sources are transparent, and whether the text is readable. This study evaluated Turkish-language webpages about endometriosis identified through disease-label-based Google searches.\nMETHODS: In this descriptive cross-sectional study, the first 100 Google results for each of two Turkish disease-label terms (\"endometriozis\" and \"çikolata kisti\") were screened on 21 September 2024, and 149 eligible webpages were included. Webpages were classified by information-provider type and assessed for the presence of four basic content domains and with the DISCERN instrument (a tool for judging the quality of written consumer health information on treatment choices), the Journal of the American Medical Association (JAMA) benchmark criteria, and the Ateşman readability formula.\nRESULTS: A definition of endometriosis was present on 90.6% of webpages, at least two symptoms on 92.6%, at least one risk factor on 62.4%, and at least one treatment option on 79.2%. Overall, 66.4% of webpages met at least three of the four JAMA transparency benchmarks. JAMA score distributions differed across provider categories [H(2) = 38.168, p < 0.001, ε 2 = 0.26], as did Ateşman score distributions [H(2) = 8.867, p = 0.012, ε 2 = 0.06], whereas DISCERN scores did not [H(2) = 0.961, p = 0.618]. In total, 30.9% of webpages were difficult or very difficult to read. The 20 highest-ranked eligible webpages had higher DISCERN scores than the remaining 129 webpages (U = 174.5, p < 0.001, rank-biserial r = 0.87), whereas JAMA and Ateşman scores did not differ.\nCONCLUSIONS: Among Turkish-language webpages retrieved through disease-label searches, definitions and symptoms were commonly present, whereas risk-factor and treatment information was less consistently mentioned. Clinical accuracy and patient comprehension were not assessed; the findings therefore describe selected attributes of the observed webpages rather than their overall clinical trustworthiness.",
+        "journal": "Frontiers in medicine",
+        "authors": [
+          "Merve Arıoğlu Karcı",
+          "Ömer Hayri Yalınkaya",
+          "Orhan Yanar",
+          "Sadık Orhun Aktaş",
+          "Veysel Toprak",
+          "Yüksel Onaran"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43236053/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "endometriosis-benign-gynecology"
+        ],
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "土耳其语子宫内膜异位症网页的透明度、治疗信息质量和可读性：一项横断面Google搜索研究",
+          "researchQuestion": "评估通过疾病标签Google搜索获得的土耳其语子宫内膜异位症网页是否包含基本内容、来源是否透明以及文本是否可读。",
+          "studyDesign": "描述性横断面研究；于2024年9月21日检索并筛选两个土耳其语疾病标签词（\"endometriozis\"和\"çikolata kisti\"）各自的Google前100条结果。",
+          "populationAndSample": "共纳入149个符合条件的网页。",
+          "methods": "按信息提供者类型对网页分类，评估4个基本内容领域的出现情况，并使用DISCERN工具、JAMA基准标准和Ateşman可读性公式进行评价。",
+          "keyResults": "90.6%的网页包含子宫内膜异位症定义，92.6%包含至少2种症状，62.4%包含至少1个风险因素，79.2%包含至少1种治疗选择。总体66.4%的网页满足4项JAMA透明度基准中的至少3项。不同提供者类别间JAMA评分分布不同[H(2)=38.168，p<0.001，ε²=0.26]，Ateşman评分分布也不同[H(2)=8.867，p=0.012，ε²=0.06]，而DISCERN评分分布无差异[H(2)=0.961，p=0.618]。30.9%的网页难以或非常难以阅读。排名最高的20个符合条件的网页DISCERN评分高于其余129个网页（U=174.5，p<0.001，rank-biserial r=0.87），但JAMA和Ateşman评分无差异。",
+          "limitations": "未评估临床准确性和患者理解度；结果仅描述所观察网页的选定属性，不能代表其整体临床可信度；为横断面搜索研究。",
+          "clinicalInterpretation": "通过疾病标签检索到的土耳其语子宫内膜异位症网页中，定义和症状信息较常见，而风险因素和治疗信息提及不够一致，约三成网页难以阅读；网页透明度和可读性因提供者类型及搜索排名而异，但临床准确性未评价。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "1854be723f172b184d0a32cd8a39ceaf520f571b122f223085bee9e994529cc0"
+      },
+      {
+        "id": "pmid:43236393",
+        "pmid": "43236393",
+        "doi": "10.2147/ijwh.s662547",
+        "title": "The Role of Adipokine Dysfunction and Redox-Regulated Mitochondrial Autophagy in Obesity-Related Infertility: A Narrative Review and Perspective Beyond BMI.",
+        "abstract": "Obesity has become a global public health issue. The link between obesity and infertility is receiving increasing attention. However, the traditional body mass index (BMI), as a single assessment metric, cannot fully explain the complex mechanisms by which obesity impairs reproductive function. We performed a structured literature search and narratively synthesized the molecular mechanisms and clinical evidence. This review aims to go beyond the BMI framework. The discussion focuses on two main areas: adipokine dysfunction and redox-regulated mitochondrial autophagy. In addition, the study analyzes the synergistic pathogenic role of these two factors in obesity-related infertility. Obesity disrupts the homeostasis of adipokines such as leptin and adiponectin. This imbalance triggers chronic low-grade inflammation and oxidative stress, which in turn suppress the function of the hypothalamic-pituitary-gonadal axis. In this context, mitochondrial autophagy is a key process. It selectively removes damaged mitochondria and plays a central role in maintaining the quality of oocytes and sperm. Current evidence suggests that dysregulation of adipokine signaling and redox imbalance may synergistically disrupt mitochondrial autophagy. The combined effect of these two factors ultimately leads to germ cell apoptosis and reduced fertility. This study provides a theoretical basis for the development of new diagnostic markers that go beyond BMI. At the same time, it lays the foundation for therapeutic strategies targeting mitochondrial quality control.",
+        "journal": "International journal of women's health",
+        "authors": [
+          "Huaiyun Tang",
+          "Hui Li",
+          "Lisha Tang",
+          "Mei Wang",
+          "Xu Chen"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43236393/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "脂肪因子功能障碍和氧化还原调控的线粒体自噬在肥胖相关不孕中的作用：超越BMI的叙述性综述与视角",
+          "researchQuestion": "超越BMI框架，探讨脂肪因子功能障碍和氧化还原调控的线粒体自噬在肥胖相关不孕中的分子机制及二者协同致病作用，并为超越BMI的诊断标志物和靶向线粒体质量控制的治疗策略提供理论基础。",
+          "studyDesign": "叙述性综述与视角；进行了结构化文献检索并叙述性综合分子机制和临床证据。",
+          "populationAndSample": "摘要未报告具体研究人群或样本量。",
+          "methods": "结构化文献检索，叙述性综合肥胖相关不孕中脂肪因子功能障碍与氧化还原调控线粒体自噬的分子机制和临床证据，并分析二者协同致病作用。",
+          "keyResults": "肥胖会破坏瘦素和脂联素等脂肪因子的稳态；这种失衡触发慢性低水平炎症和氧化应激，进而抑制下丘脑-垂体-性腺轴功能。线粒体自噬选择性清除受损线粒体，在维持卵母细胞和精子质量中起核心作用。当前证据提示，脂肪因子信号失调和氧化还原失衡可能协同破坏线粒体自噬；二者共同作用最终导致生殖细胞凋亡和生育力下降。该综述为开发超越BMI的新型诊断标志物提供理论基础，并为靶向线粒体质量控制的治疗策略奠定基础。",
+          "limitations": "叙述性综述；摘要未报告系统检索的具体数据库、纳入研究数量或定量合并结果；机制关联主要基于现有证据的叙述性综合，不能确立因果。",
+          "clinicalInterpretation": "该综述提出肥胖相关不孕的机制框架，提示脂肪因子信号失衡与氧化还原失衡可能协同破坏线粒体自噬，为开发超越BMI的诊断标志物及线粒体质量控制治疗策略提供理论依据；属于机制性综述，尚需临床验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "4a92c3122c082f517ab000885231e8d7e6a90cc61419cb0da44ad69093fabf4b"
+      }
+    ]
+  }
+}
