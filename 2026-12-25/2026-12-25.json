@@ -7,8 +7,8 @@
   "editor_note": "过去24小时暂无符合质量要求的重要更新。",
   "keywords": [],
   "research": {
-    "generatedAt": "2026-12-24T22:44:51.202Z",
-    "dataAsOf": "2026-12-24T22:44:51.202Z",
+    "generatedAt": "2026-12-24T23:43:20.322Z",
+    "dataAsOf": "2026-12-24T23:43:20.322Z",
     "isCachedFallback": false,
     "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及拓宽卵巢体内磁共振波谱癌症生物标志物诊断窗口的新兴策略：系统评价、阿贝西利联合内分泌治疗低级别浆液性卵巢癌和雌激素受体阳性子宫内膜癌的II期研究、TC化疗+贝伐珠单抗+替雷利珠单抗对复发性宫颈癌患者的疗效及其对生存的影响。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
     "papers": [
@@ -37,15 +37,6 @@
         "matchedTopicIds": [
           "gynecologic-oncology"
         ],
-        "assignedTopicId": "gynecologic-oncology",
-        "score": {
-          "topicMatch": 50,
-          "evidence": 25,
-          "clinicalActionability": 15,
-          "recency": 10,
-          "total": 100,
-          "evidenceRank": 1
-        },
         "summaryZh": {
           "titleZh": "拓宽卵巢体内磁共振波谱癌症生物标志物诊断窗口的新兴策略：系统评价",
           "researchQuestion": "旨在明确体内磁共振波谱（MRS）用于卵巢癌诊断的当前技术水平，并探讨通过改进信号处理等方法拓宽卵巢癌生物标志物诊断窗口的策略。",
@@ -57,7 +48,16 @@
           "clinicalInterpretation": "在合适的信号处理方法支持下，体内MRS未来可能有助于纳入O-RADS框架；但当前证据尚不足以将MRS发现作为卵巢病变良恶性的确定依据。"
         },
         "summaryStatus": "success",
-        "summaryInputHash": "3ccc6c10dd8f924421d9269894add080ce72c1f8c06243c4cd1c5726dd8d8f9f"
+        "summaryInputHash": "3ccc6c10dd8f924421d9269894add080ce72c1f8c06243c4cd1c5726dd8d8f9f",
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        }
       },
       {
         "id": "pmid:43233430",
@@ -94,15 +94,6 @@
         "matchedTopicIds": [
           "gynecologic-oncology"
         ],
-        "assignedTopicId": "gynecologic-oncology",
-        "score": {
-          "topicMatch": 50,
-          "evidence": 21.25,
-          "clinicalActionability": 15,
-          "recency": 10,
-          "total": 96.25,
-          "evidenceRank": 0.85
-        },
         "summaryZh": {
           "titleZh": "阿贝西利联合内分泌治疗低级别浆液性卵巢癌和雌激素受体阳性子宫内膜癌的II期研究",
           "researchQuestion": "研究CDK4/6抑制剂阿贝西利联合内分泌治疗在复发性雌激素受体阳性子宫内膜癌、低级别浆液性卵巢癌及选择性高级别浆液性卵巢癌中的疗效和安全性。",
@@ -114,7 +105,16 @@
           "clinicalInterpretation": "阿贝西利联合内分泌治疗在低级别浆液性卵巢癌和ER阳性子宫内膜癌，尤其是NSMP亚型中显示出持久临床活性，提示该联合方案是有前景、值得进一步研究的治疗选择；尚不能据此确立为标准治疗。"
         },
         "summaryStatus": "success",
-        "summaryInputHash": "a4be949c96c198a74a3ea8fbd861ed5a460b0e2e766e922b656c02d9e8a0ffe8"
+        "summaryInputHash": "a4be949c96c198a74a3ea8fbd861ed5a460b0e2e766e922b656c02d9e8a0ffe8",
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 21.25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 96.25,
+          "evidenceRank": 0.85
+        }
       },
       {
         "id": "pmid:43235119",
@@ -141,15 +141,6 @@
         "matchedTopicIds": [
           "gynecologic-oncology"
         ],
-        "assignedTopicId": "gynecologic-oncology",
-        "score": {
-          "topicMatch": 50,
-          "evidence": 10,
-          "clinicalActionability": 15,
-          "recency": 10,
-          "total": 85,
-          "evidenceRank": 0.4
-        },
         "summaryZh": {
           "titleZh": "TC化疗+贝伐珠单抗+替雷利珠单抗对复发性宫颈癌患者的疗效及其对生存的影响",
           "researchQuestion": "评估TC化疗联合贝伐珠单抗和替雷利珠单抗治疗复发性宫颈癌的疗效及生存结局。",
@@ -161,7 +152,16 @@
           "clinicalInterpretation": "在复发性宫颈癌中，TC化疗联合贝伐珠单抗基础上加用替雷利珠单抗与更好的疗效、外周T细胞亚群分布变化和生存结果相关，且安全性可接受；但该结果来自回顾性小样本研究，需进一步验证，不能视为既定治疗指令。"
         },
         "summaryStatus": "success",
-        "summaryInputHash": "48dfceec13a4ce393e4936bd5e9109edaca1dd8feb6e8efc469a736f938aeb76"
+        "summaryInputHash": "48dfceec13a4ce393e4936bd5e9109edaca1dd8feb6e8efc469a736f938aeb76",
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        }
       },
       {
         "id": "pmid:43236053",
@@ -190,15 +190,6 @@
         "matchedTopicIds": [
           "endometriosis-benign-gynecology"
         ],
-        "assignedTopicId": "endometriosis-benign-gynecology",
-        "score": {
-          "topicMatch": 50,
-          "evidence": 10,
-          "clinicalActionability": 15,
-          "recency": 10,
-          "total": 85,
-          "evidenceRank": 0.4
-        },
         "summaryZh": {
           "titleZh": "土耳其语子宫内膜异位症网页的透明度、治疗信息质量和可读性：一项横断面Google搜索研究",
           "researchQuestion": "评估通过疾病标签Google搜索获得的土耳其语子宫内膜异位症网页是否包含基本内容、来源是否透明以及文本是否可读。",
@@ -210,7 +201,16 @@
           "clinicalInterpretation": "通过疾病标签检索到的土耳其语子宫内膜异位症网页中，定义和症状信息较常见，而风险因素和治疗信息提及不够一致，约三成网页难以阅读；网页透明度和可读性因提供者类型及搜索排名而异，但临床准确性未评价。"
         },
         "summaryStatus": "success",
-        "summaryInputHash": "1854be723f172b184d0a32cd8a39ceaf520f571b122f223085bee9e994529cc0"
+        "summaryInputHash": "1854be723f172b184d0a32cd8a39ceaf520f571b122f223085bee9e994529cc0",
+        "assignedTopicId": "endometriosis-benign-gynecology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        }
       },
       {
         "id": "pmid:43236393",
@@ -239,15 +239,6 @@
         "matchedTopicIds": [
           "reproductive-medicine"
         ],
-        "assignedTopicId": "reproductive-medicine",
-        "score": {
-          "topicMatch": 50,
-          "evidence": 10,
-          "clinicalActionability": 15,
-          "recency": 10,
-          "total": 85,
-          "evidenceRank": 0.4
-        },
         "summaryZh": {
           "titleZh": "脂肪因子功能障碍和氧化还原调控的线粒体自噬在肥胖相关不孕中的作用：超越BMI的叙述性综述与视角",
           "researchQuestion": "超越BMI框架，探讨脂肪因子功能障碍和氧化还原调控的线粒体自噬在肥胖相关不孕中的分子机制及二者协同致病作用，并为超越BMI的诊断标志物和靶向线粒体质量控制的治疗策略提供理论基础。",
@@ -259,7 +250,16 @@
           "clinicalInterpretation": "该综述提出肥胖相关不孕的机制框架，提示脂肪因子信号失衡与氧化还原失衡可能协同破坏线粒体自噬，为开发超越BMI的诊断标志物及线粒体质量控制治疗策略提供理论依据；属于机制性综述，尚需临床验证。"
         },
         "summaryStatus": "success",
-        "summaryInputHash": "4a92c3122c082f517ab000885231e8d7e6a90cc61419cb0da44ad69093fabf4b"
+        "summaryInputHash": "4a92c3122c082f517ab000885231e8d7e6a90cc61419cb0da44ad69093fabf4b",
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        }
       }
     ]
   }
