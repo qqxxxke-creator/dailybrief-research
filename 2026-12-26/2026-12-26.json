@@ -1,0 +1,293 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-25T22:44:36.875Z",
+    "dataAsOf": "2026-12-25T22:44:36.875Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及经阴道超声测量子宫内膜厚度检测绝经后子宫内膜增厚女性子宫内膜癌的诊断准确性：系统评价与meta分析、利用单细胞转录组学和多组学整合探索高级别浆液性卵巢癌中BTLA相关免疫状态、解构宫颈癌异质性：鳞状细胞癌亚型与腺癌中的CCM2脆弱性。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43241453",
+        "pmid": "43241453",
+        "doi": "10.11152/mu-4657",
+        "title": "Diagnostic accuracy of endometrial thickness on transvaginal ultrasound for detecting endometrial cancer in postmenopausal women with endometrial thickening: a systematic review and meta-analysis.",
+        "abstract": "AIM: Endometrial thickness (ET) measured by transvaginal ultrasound is widely used for endometrial assessment, but its diagnostic performance across thresholds in postmenopausal women with endometrial thickening remains uncertain. The potential role of human papillomavirus (HPV) as a cofactor is also unclear.\nMATERIAL AND METHODS: We conducted a systematic review and diagnostic test accuracy meta-analysis following PRISMA-DTA and STARD recommendations. Eligible studies included postmenopausal women with endometrial thickening assessed by transvaginal ultrasound, using histopathology as the reference standard. Diagnostic performance was evaluated across predefined ET thresholds using bivariate random-effects and HSROC models.\nRESULTS: Twenty-one studies involving 11,543 women contributed 33 threshold-specific datasets. Overall pooled sensitivity was 88% (95% CI, 86-90%) and specificity 90% (95% CI, 88-91%). Across four ET categories, sensitivity ranged from 88-89% and specificity from 89-90%, with no significant between-threshold difference (χ²=1.35, df=3, p=0.7182; I²=0%). HSROC analysis showed moderate-to-good discrimination (AUC=0.82). No included study reported HPV-related data.\nCONCLUSIONS: ET showed consistent diagnostic performance across thresholds, but no single superior threshold was identified. HPV-related modification remains unassessed; future studies should standardize diagnostic thresholds.",
+        "journal": "Medical ultrasonography",
+        "authors": [
+          "Akshay Katara",
+          "Arya Ann Ashok",
+          "Deepti Virupakshappa",
+          "Hemant Sawhney",
+          "Nana Li",
+          "Nazia Khan",
+          "Rajashekhara Bharisharanesha",
+          "Ritik Kashwani",
+          "Vikas Singh"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "activityAt": "2026-12-25T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43241453/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "经阴道超声测量子宫内膜厚度检测绝经后子宫内膜增厚女性子宫内膜癌的诊断准确性：系统评价与meta分析",
+          "researchQuestion": "评估经阴道超声测量的子宫内膜厚度在不同阈值下，对绝经后子宫内膜增厚女性子宫内膜癌的诊断性能；并探讨人乳头瘤病毒（HPV）作为协同因素的潜在作用。",
+          "studyDesign": "系统评价与诊断试验准确性meta分析，遵循PRISMA-DTA和STARD推荐。",
+          "populationAndSample": "纳入经阴道超声评估存在子宫内膜增厚的绝经后女性，以组织病理学为参考标准；共纳入21项研究、11,543名女性，贡献33个阈值特异性数据集。",
+          "methods": "按预设的子宫内膜厚度阈值评估诊断性能，采用双变量随机效应模型和HSROC模型进行汇总分析。",
+          "keyResults": "总体汇总敏感度为88%（95% CI 86-90%），特异度为90%（95% CI 88-91%）。在四类子宫内膜厚度阈值中，敏感度范围为88-89%，特异度范围为89-90%，阈值间差异无统计学意义（χ²=1.35，df=3，p=0.7182；I²=0%）。HSROC分析显示中等至良好的判别能力（AUC=0.82）。无纳入研究报告HPV相关数据。",
+          "limitations": "未识别出单一最优阈值；无纳入研究报告HPV相关数据，HPV相关效应修饰仍未评估；作者建议未来研究标准化诊断阈值。",
+          "clinicalInterpretation": "子宫内膜厚度在不同阈值下显示出较一致的诊断性能，但本研究未确定某一阈值优于其他阈值。HPV相关效应修饰尚未评估，不能据此形成关于HPV协同作用的结论；作者提出未来需标准化诊断阈值。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "9d5dce5aaceef39b8b1d49c85a53c057af03b7a19bc10b190f49330abb8ba286"
+      },
+      {
+        "id": "pmid:43235153",
+        "pmid": "43235153",
+        "doi": "10.1186/s12905-026-04966-2",
+        "title": "Exploratory characterization of BTLA-associated immune states in high-grade serous ovarian cancer using single-cell transcriptomics and multi-omics integration.",
+        "abstract": "OBJECTIVE: To explore the biological and potential prognostic significance of B and T lymphocyte attenuator (BTLA) in high-grade serous ovarian cancer (HGSOC), including its association with neoadjuvant chemotherapy (NACT) groups and the tumor immune microenvironment (TIME).\nMETHODS: Single-cell RNA sequencing (scRNA-seq) and integration with public transcriptomic datasets were used to characterize BTLA expression and its cross-sectional associations with PN-TN treatment-group status (PN, pre-neoadjuvant chemotherapy; TN, post-neoadjuvant chemotherapy) and the tumor immune microenvironment. Exploratory binary machine-learning models using the vital status recorded at the last available follow-up were applied solely for candidate feature prioritization; these models did not incorporate follow-up duration or right-censoring information and were not interpreted as time-to-event survival-prediction models. Time-to-event associations were evaluated separately using LASSO-Cox and Cox proportional-hazards regression, which incorporated overall-survival time and censoring status. Pseudotime trajectory analysis was performed to explore the distribution of BTLA across inferred transcriptional states. All computational analyses were considered exploratory and hypothesis-generating.\nRESULTS: Exploratory cross-sectional analyses suggested differences in BTLA-detectable cells between the PN and TN groups. However, treatment group was confounded with patient identity and sampling site, and only one patient contributed samples at both time points; therefore, these findings cannot be interpreted as treatment-induced changes. Seventeen prognostic genes were identified. In a subsequent stratified multivariable analysis of 321 TCGA-OV patients, higher BTLA expression was associated with a lower mortality risk after accounting for relevant clinical and immune-composition variables (adjusted HR per one-standard-deviation increase = 0.76, 95% CI 0.66-0.88; P < 0.001). In an exploratory cross-cohort comparison, bulk-tissue BTLA expression was higher in TCGA-OV samples than in GTEx normal-ovary samples. However, disease status was completely confounded with cohort and data source, and the observed difference could not be separated from differences in tissue composition or immune-cell infiltration. BTLA expression was elevated in tumor tissues and was associated with immune infiltration and correlated with transcription factors such as STAT3 and IRF1. Pseudotime analysis showed heterogeneous BTLA expression along the inferred trajectory, which was interpreted as exploratory rather than chronological.\nCONCLUSION: BTLA showed an exploratory association with ovarian-tumor tissue datasets and the immune context of HGSOC; however, the available bulk-transcriptomic comparisons could not distinguish tumor-specific regulation from differences in immune-cell abundance, tissue composition, or data source. Prognostic associations were inconsistent across cohorts. The pre-/post-NACT, cross-cohort expression, and survival findings are exploratory and hypothesis-generating; larger independent cohorts, particularly with paired pre-/post-NACT sampling and orthogonal validation of BTLA expression, are required before BTLA can be considered a validated prognostic biomarker in HGSOC.",
+        "journal": "BMC women's health",
+        "authors": [
+          "Yiliminuer Abulajiang",
+          "Yumei Wu"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-10-05T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43235153/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "利用单细胞转录组学和多组学整合探索高级别浆液性卵巢癌中BTLA相关免疫状态",
+          "researchQuestion": "探索B和T淋巴细胞衰减因子（BTLA）在高级别浆液性卵巢癌（HGSOC）中的生物学及潜在预后意义，包括其与新辅助化疗（NACT）分组和肿瘤免疫微环境（TIME）的关联。",
+          "studyDesign": "探索性计算研究，使用单细胞RNA测序并与公共转录组数据集整合；采用横断面关联分析、候选特征排序的二元机器学习模型、LASSO-Cox和Cox比例风险回归，以及伪时间轨迹分析。所有计算分析均被视为探索性和假设生成性。",
+          "populationAndSample": "HGSOC相关单细胞及公共转录组数据；后续分层多变量分析纳入321例TCGA-OV患者；PN-TN比较中仅1例患者同时贡献两个时间点样本；另进行TCGA-OV与GTEx正常卵巢样本的探索性跨队列比较。",
+          "methods": "以scRNA-seq结合公共转录组数据刻画BTLA表达及其与PN-TN治疗组状态和肿瘤免疫微环境的横断面关联；二元机器学习模型仅用于候选特征优先级排序，未纳入随访时长或右删失信息，未解释为时间到事件生存预测模型；生存关联另行采用纳入总生存时间和删失状态的LASSO-Cox及Cox比例风险回归评估；伪时间轨迹分析用于探索BTLA在推断转录状态中的分布。",
+          "keyResults": "探索性横断面分析提示PN与TN组间BTLA可检测细胞存在差异，但治疗组与患者身份及采样部位混杂，且仅1例患者同时贡献两个时间点样本，因此不能解释为治疗诱导的变化。识别出17个预后基因。在321例TCGA-OV患者的分层多变量分析中，校正相关临床和免疫组成变量后，较高BTLA表达与较低死亡风险相关（每增加1个标准差的校正HR=0.76，95% CI 0.66-0.88；P<0.001）。探索性跨队列比较显示，TCGA-OV样本的bulk组织BTLA表达高于GTEx正常卵巢样本；但疾病状态与队列及数据来源完全混杂，观察到的差异不能与组织组成或免疫细胞浸润差异区分。BTLA在肿瘤组织中表达升高，与免疫浸润相关，并与STAT3和IRF1等转录因子相关。伪时间分析显示BTLA沿推断轨迹呈异质性表达，解释为探索性而非时间顺序。",
+          "limitations": "治疗组与患者身份和采样部位混杂，仅1例患者有配对前后样本；跨队列比较中疾病状态与队列及数据来源完全混杂，不能区分肿瘤特异性调控与免疫细胞丰度、组织组成或数据来源差异；预后关联在不同队列间不一致；作者指出这些发现均为探索性和假设生成性，需要更大的独立队列，尤其带配对NACT前后采样及BTLA表达的正交验证，之后才可考虑将BTLA作为HGSOC中已验证的预后生物标志物。",
+          "clinicalInterpretation": "本研究提示BTLA与卵巢肿瘤组织数据集及HGSOC免疫背景存在探索性关联，但现有bulk转录组比较无法区分肿瘤特异性调控与免疫细胞丰度、组织组成或数据来源差异。不能在临床中把BTLA视为已验证的预后生物标志物，也不能据此推断NACT诱导的BTLA变化；需独立队列及正交验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "81e7f64fd2792c2c91628ab9499103097f980cf24a91c424d8ae70ae611e7138"
+      },
+      {
+        "id": "pmid:43235258",
+        "pmid": "43235258",
+        "doi": "10.1186/s13073-026-01784-x",
+        "title": "Deconstructing cervical cancer heterogeneity: squamous cell carcinoma subtypes and CCM2 vulnerability in adenocarcinoma.",
+        "abstract": "BACKGROUND: Cervical cancer, a leading female malignancy with marked histological heterogeneity, encompassing squamous cell carcinoma (SCC), adenocarcinoma (AC), adenosquamous carcinoma (ASC), and neuroendocrine carcinoma (NEC), which differ in prognosis and treatment response. However, the molecular features of these histotypes, particularly the rare ASC and NEC subtypes, remain incompletely understood, and a dedicated molecular classification for SCC is lacking, limiting the development of subtype-specific therapeutic strategies.\nMETHODS: We performed deep proteomic profiling of 404 cervical cancer tissue samples, comprising 298 SCC, 74 AC, 22 ASC, and 10 NEC cases. Comparative proteomic, pathway enrichment, tumor microenvironment, survival, and machine-learning analyses were conducted to characterize subtype-specific molecular features, identify candidate therapeutic targets, and develop a prognostically relevant molecular classification system for SCC.\nRESULTS: Distinct proteomic signatures were observed between SCC and AC. AC was characterized by activation of epithelial-mesenchymal transition and glycoprotein metabolic pathways, and CCM2 was functionally validated as a candidate mediator of AC cell invasion and migration. SCC was classified into three cervical squamous molecular subtypes (CSMSs): CSMS1 (immunosuppressive), CSMS2 (immune-enriched), and CSMS3 (oxidative stress response). This classification significantly stratified patient survival in an independent external cohort (log-rank p = 0.022). Clinical-molecular subtype analysis showed the CSMS1 subtype had the poorest prognosis in specific subgroups (age > 45, BMI < 25 kg/m 2 , moderate differentiation, FIGO III/IV), especially with non-surgical treatment, supporting \"clinical + molecular\" stratification for high-risk identification.\nCONCLUSIONS: This large-scale proteomic study provides a comprehensive molecular landscape of the major histotypes of cervical cancer, identifies CCM2 as a potential therapeutic target associated with the aggressive phenotype of AC, and establishes a clinically relevant molecular classification system for SCC. Integrating the CSMS classification with conventional clinical characteristics may improve the identification of high-risk patients and facilitate precision management of cervical cancer.",
+        "journal": "Genome medicine",
+        "authors": [
+          "Guanting Pang",
+          "Hanmei Lou",
+          "Hui Ye",
+          "Jing Tang",
+          "Jingkui Tian",
+          "Luyu Ma",
+          "Wei Zhu",
+          "Xiaojing Zhang",
+          "Xiaojuan Lv",
+          "Xiaoyong Zhang",
+          "Yue Feng",
+          "Zhao Wang"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-10-05T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43235258/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "解构宫颈癌异质性：鳞状细胞癌亚型与腺癌中的CCM2脆弱性",
+          "researchQuestion": "表征宫颈癌主要组织学类型（鳞状细胞癌、腺癌、腺鳞癌和神经内分泌癌）的分子特征，尤其是少见的腺鳞癌和神经内分泌癌；识别候选治疗靶点，并为鳞状细胞癌建立具有预后相关性的分子分类系统。",
+          "studyDesign": "对宫颈癌组织样本进行深度蛋白质组学分析，并结合比较蛋白质组学、通路富集、肿瘤微环境、生存分析和机器学习分析。",
+          "populationAndSample": "404例宫颈癌组织样本，包括298例鳞状细胞癌、74例腺癌、22例腺鳞癌和10例神经内分泌癌；另使用独立外部队列进行生存分层验证。",
+          "methods": "对404例样本进行深度蛋白质组学分析；开展比较蛋白质组学、通路富集、肿瘤微环境、生存和机器学习分析，以刻画亚型特异性分子特征、识别候选治疗靶点并建立鳞状细胞癌的预后相关分子分类系统；对CCM2进行功能验证，以评估其作为腺癌细胞侵袭和迁移候选介质的可能性。",
+          "keyResults": "鳞状细胞癌与腺癌之间观察到不同的蛋白质组学特征。腺癌以上皮-间质转化和糖蛋白代谢通路激活为特征，CCM2被功能验证为腺癌细胞侵袭和迁移的候选介质。鳞状细胞癌被分为三种宫颈鳞状分子亚型（CSMSs）：CSMS1（免疫抑制型）、CSMS2（免疫富集型）和CSMS3（氧化应激反应型）。该分类在独立外部队列中显著分层患者生存（log-rank p=0.022）。临床-分子亚型分析显示，CSMS1亚型在特定亚组中预后最差（年龄>45岁、BMI<25 kg/m2、中等分化、FIGO III/IV），尤其是在非手术治疗情况下，支持采用“临床+分子”分层识别高风险患者。",
+          "limitations": "摘要指出罕见腺鳞癌和神经内分泌癌的分子特征仍不完全清楚，鳞状细胞癌缺乏专门的分子分类；研究其他具体局限性摘要未报告。",
+          "clinicalInterpretation": "该大规模蛋白质组学研究提供宫颈癌主要组织学类型的分子图谱，提示CCM2是与腺癌侵袭性表型相关的潜在治疗靶点，并建立鳞状细胞癌的临床相关分子分类系统。将CSMS分类与常规临床特征整合可能有助于识别高风险患者并促进宫颈癌精准管理；这仍属于研究性发现，并非临床指南或指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "13aa0178a027c6db07a0ce05129d9cb9b5580780cd04a6c3731ea0e67968ab7e"
+      },
+      {
+        "id": "pmid:43236675",
+        "pmid": "43236675",
+        "doi": "10.1002/pmf2.70527",
+        "title": "Higher hospital volume is associated with reduced maternal morbidity in placenta accreta spectrum and placenta previa: A retrospective analysis of the nationwide readmissions database.",
+        "abstract": "BACKGROUND: Placenta accreta spectrum (PAS), particularly in the setting of placenta previa, is a major risk factor for severe maternal morbidity and mortality. The impact of hospital PAS volume on maternal outcomes at a national level remains understudied.\nOBJECTIVE: To evaluate the relationship between hospital PAS volume and maternal outcomes in patients with PAS and placenta previa undergoing cesarean delivery across low-, medium-, and high-PAS-volume centers.\nSTUDY DESIGN: This retrospective observational study utilized the Nationwide Readmissions Database (2017-2019) to identify delivery hospitalizations with concurrent diagnoses of PAS and placenta previa using ICD-10 codes. Hospitals were stratified into low- (≤3 PAS cases/year), medium- (4-12 PAS cases/year), and high-PAS-volume (≥13 PAS cases/year) groups based on annual PAS case volume. The primary outcome was hemorrhage. Secondary outcomes included blood transfusion, disseminated intravascular coagulation (DIC), shock, urinary tract repair, composite maternal morbidity, and length of stay. The composite included hemorrhage, DIC, shock, blood transfusion, ventilation, and urinary tract repair. Adjusted risk ratios (aRRs) with 95% confidence intervals (CIs) were estimated using modified Poisson regression with robust sandwich variance for binary outcomes, and adjusted regression coefficients ( β ) with 95% CIs were estimated using multivariable linear regression for length-of-stay outcomes.\nRESULTS: Among 2165 patients with PAS and placenta previa, those managed at high-volume hospitals experienced significantly lower rates of hemorrhage (57.2% vs. 67.4%, Holm-adjusted p = 0.001) and composite maternal morbidity excluding transfusion (63.0% vs. 70.3%, Holm-adjusted p = 0.030) compared with low PAS-volume hospitals. Blood transfusion rates were also lower (30.6% vs. 37.7%, Holm-adjusted p = 0.038). Multivariable analysis demonstrated that delivery at high PAS-volume hospitals was associated with lower adjusted risks of hemorrhage (aRR 0.85, 95% CI, 0.76-0.94) and blood transfusion (aRR 0.73, 95% CI, 0.61-0.88) compared with low PAS-volume hospitals. Compared with medium-volume hospitals, high PAS-volume hospitals had lower adjusted risks of DIC and shock, whereas hemorrhage and blood transfusion did not differ significantly. Length of stay from delivery to discharge was similar across hospital-volume groups. In a sensitivity analysis using a narrower definition of postpartum hemorrhage based on exact ICD-10-CM codes O72.0, O72.1, and O72.2, adjusted postpartum hemorrhage risk did not differ significantly between high- and low-volume hospitals (aRR 0.93, 95% CI, 0.78-1.12).\nCONCLUSION: Care at high-PAS-volume hospitals was associated with lower adjusted risks of several maternal morbidities in patients with PAS and placenta previa, supporting the potential benefits of experienced multidisciplinary care at specialized centers. However, the association with hemorrhage was attenuated when a narrower exact-code definition of postpartum hemorrhage was used.",
+        "journal": "Pregnancy (Hoboken, N.J.)",
+        "authors": [
+          "Akihiro Hasegawa",
+          "Akila Subramaniam",
+          "Albaro J Nieto-Calvache",
+          "Alfred Abuhamad",
+          "Alireza A Shamshirsaz",
+          "Alissa R Carver",
+          "Amir A Shamshirsaz",
+          "Andrea L Greiner",
+          "Anna M Modest",
+          "Baha Sibai",
+          "Bahram Salmanian",
+          "Brett D Einerson",
+          "Christina M Duzyj",
+          "Clarel Antoine",
+          "Daniela A Carusi",
+          "Deirdre J Lyell",
+          "Ehsan Rojhani",
+          "George Saade",
+          "Giulia Bonanni",
+          "Hiba J Mustafa",
+          "J M Newton",
+          "John C Kingdom",
+          "Julie Kang",
+          "Karin A Fox",
+          "Lamia K Atasi",
+          "May Abiad",
+          "Mehmet R Genc",
+          "Nikan Zargarzadeh",
+          "Rachel K Harrison",
+          "Robert M Silver",
+          "Ryan Loftin",
+          "Scott A Shainker",
+          "Sonya S Abdel-Razeq",
+          "Vineet K Shrivastava"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43236675/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "较高医院容量与胎盘植入谱系及前置胎盘孕产妇发病率降低相关：全国再入院数据库回顾性分析",
+          "researchQuestion": "评估在低、中、高胎盘植入谱系（PAS）容量中心接受剖宫产的PAS合并前置胎盘患者中，医院PAS容量与孕产妇结局之间的关系。",
+          "studyDesign": "基于全国再入院数据库（2017-2019）的回顾性观察性研究，使用ICD-10编码识别PAS合并前置胎盘的分娩住院。",
+          "populationAndSample": "共纳入2165例PAS合并前置胎盘患者；医院按年PAS病例量分为低容量（≤3例/年）、中容量（4-12例/年）和高容量（≥13例/年）组。",
+          "methods": "主要结局为出血；次要结局包括输血、弥散性血管内凝血（DIC）、休克、泌尿道修补、复合孕产妇发病率及住院时长。复合结局包括出血、DIC、休克、输血、通气及泌尿道修补。二分类结局采用改良Poisson回归并配稳健三明治方差估计校正风险比（aRR）及95%置信区间（CI）；住院时长采用多变量线性回归估计校正回归系数（β）及95% CI。",
+          "keyResults": "与低PAS容量医院相比，高容量医院管理的患者出血率显著较低（57.2% vs. 67.4%，Holm校正p=0.001），不含输血的复合孕产妇发病率较低（63.0% vs. 70.3%，Holm校正p=0.030），输血率也较低（30.6% vs. 37.7%，Holm校正p=0.038）。多变量分析显示，与低容量医院相比，在高PAS容量医院分娩与较低的校正出血风险（aRR 0.85，95% CI 0.76-0.94）和输血风险（aRR 0.73，95% CI 0.61-0.88）相关。与中容量医院相比，高容量医院的校正DIC和休克风险较低，而出血和输血风险差异无统计学意义。从分娩到出院的住院时长在各医院容量组间相似。采用基于确切ICD-10-CM编码O72.0、O72.1和O72.2的更窄产后出血定义进行敏感性分析时，高容量与低容量医院之间的校正产后出血风险差异无统计学意义（aRR 0.93，95% CI 0.78-1.12）。",
+          "limitations": "为回顾性观察性研究，关联不能解释为因果关系；采用更窄的确切编码产后出血定义时，出血关联减弱；具体其他局限性摘要未报告。",
+          "clinicalInterpretation": "在PAS合并前置胎盘患者中，高PAS容量医院诊疗与若干孕产妇发病率校正风险较低相关，提示专科中心经验丰富的多学科诊疗可能具有潜在获益。但出血关联在采用更窄的确切编码产后出血定义时减弱，因此不能将容量关联直接解释为因果效应或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "ebd0b909f6c11ed318025bbc8143f34aec4b6b56a401be0742f31eb51d0a27bd"
+      },
+      {
+        "id": "pmid:43236754",
+        "pmid": "43236754",
+        "doi": "10.2147/ijwh.s658101",
+        "title": "Determinants of Hypertensive Disorders of Pregnancy Among Thai Women with Gestational Diabetes Mellitus.",
+        "abstract": "PURPOSE: To identify the risk factors associated with hypertensive disorders of pregnancy (HDP) among Thai pregnant women with gestational diabetes mellitus (GDM) and develop a predictive model.\nPATIENTS AND METHODS: This retrospective cohort study was conducted at Bhumibol Adulyadej Hospital (BAH) between January 2016 and December 2025. Subjects were pregnant women who attended antenatal care, diagnosed with GDM, and delivered at BAH. Participants were categorized into two groups: those with GDM complicated by HDP (study) and GDM alone (control).\nRESULTS: There were 2977 cases of GDM from 39,326 deliveries during the study period. The study and control groups consisted of 285 and 2692 cases, respectively. Significant risk factors for HDP among pregnancy with GDM were pre-pregnancy body mass index ≥25 kg/m 2 (PPBMI; aOR: 2.71; 95% CI: 2.06 to 3.57), nulliparity (aOR: 1.48; 95%CI: 1.13 to 1.94), currently employed (aOR: 2.63; 95%CI: 1.94 to 3.57), monthly income <310 USD (aOR: 3.06; 95%CI: 1.56 to 5.99), gestational age at first antenatal care visit ≥12 weeks (GFA: aOR: 1.86; 95%CI: 1.41 to 2.46) and class A2 GDM (aOR: 3.50; 95%CI: 2.60 to 4.71). A predictive model was generated, categorized into three levels: low (<10%), moderate (10-<30%), and high (≥30%) according to predictive risks and cited via internet based.\nCONCLUSION: The occurrence of HDP in GDM was 9.6%. PPBMI ≥25 kg/m 2 , nulliparity, currently employed, monthly income < 310 USD, GFA ≥12 weeks, and class A2 GDM were associated with risks of HDP among GDM.",
+        "journal": "International journal of women's health",
+        "authors": [
+          "Komsun Suwannarurk",
+          "Kornkarn Bhamarapravatana",
+          "Paweena Phaliwong"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-19T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43236754/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "泰国妊娠期糖尿病女性妊娠期高血压疾病的决定因素",
+          "researchQuestion": "识别泰国妊娠期糖尿病（GDM）孕妇中与妊娠期高血压疾病（HDP）相关的危险因素并建立预测模型。",
+          "studyDesign": "回顾性队列研究，于2016年1月至2025年12月在Bhumibol Adulyadej医院开展。",
+          "populationAndSample": "纳入在该院产前保健、诊断为GDM并在该院分娩的孕妇。研究期间39,326次分娩中有2977例GDM；GDM合并HDP组285例，单纯GDM对照组2692例。",
+          "methods": "比较GDM合并HDP组与单纯GDM组，识别相关危险因素并建立预测模型；模型按预测风险分为低（<10%）、中（10-<30%）和高（≥30%）三级，并通过互联网引用。",
+          "keyResults": "GDM中HDP发生率为9.6%。与GDM孕妇HDP风险相关的显著因素包括：孕前体重指数≥25 kg/m2（aOR 2.71；95% CI 2.06-3.57）、初产（aOR 1.48；95% CI 1.13-1.94）、目前在职（aOR 2.63；95% CI 1.94-3.57）、月收入<310美元（aOR 3.06；95% CI 1.56-5.99）、首次产前保健孕周≥12周（aOR 1.86；95% CI 1.41-2.46）以及A2型GDM（aOR 3.50；95% CI 2.60-4.71）。已生成预测模型，并按预测风险分为低（<10%）、中（10-<30%）、高（≥30%）三级。",
+          "limitations": "为回顾性、单中心观察性研究，关联不能解释为因果关系；模型的区分度、校准度或外部验证摘要未报告；预测模型对临床结局的改善摘要未报告。",
+          "clinicalInterpretation": "在泰国GDM孕妇中，孕前BMI≥25 kg/m2、初产、目前在职、月收入<310美元、首次产前保健孕周≥12周及A2型GDM与HDP风险相关。研究提出按预测风险分为低、中、高三级，但模型验证和临床效用摘要未报告，不能据此形成临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "7639a5c864418ab475469ccb54fb29bfaf782f8c788d2fd7eac58c6a5c7275ef"
+      }
+    ]
+  }
+}
