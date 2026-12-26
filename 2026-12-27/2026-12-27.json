@@ -1,0 +1,287 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-26T23:57:10.830Z",
+    "dataAsOf": "2026-12-26T23:57:10.830Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及埃及宫颈癌生存：统计分析与跨人群验证的机器学习模型、宫颈癌随访中的HPV检测：保留生育功能治疗与子宫切除术的诊断性能不同、基于外周血免疫表型的宫颈癌复发预后模型的开发与验证。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43242113",
+        "pmid": "43242113",
+        "doi": "10.1002/cam4.72609",
+        "title": "Cervical Cancer Survival in Egypt: Statistical Analysis and Machine Learning Models With Cross-Population Validation.",
+        "abstract": "Cervical cancer is the fourth most common cancer among women worldwide, yet survival data remain scarce in underrepresented populations. This retrospective cohort study examined 161 patients treated at Ain Shams University Hospital, Egypt, between 2015 and 2021. Kaplan-Meier analysis estimated a 3-year overall survival rate of 48.2% (95% CI, 32.6%-62.2%). Cox proportional hazards regression was performed, with a reduced model designated as the primary model for inference because of the limited number of deaths. Advanced FIGO stage was independently associated with a higher hazard of death (adjusted hazard ratio [AHR] per FIGO substage = 1.43, 95% CI, 1.14-1.80, p = 0.002), with categorical analysis identifying Stage IV as the principal contributor (AHR = 12.61, 95% CI, 3.41-46.65). Poorer ECOG performance status (AHR = 3.04, 95% CI, 1.90-4.87, p < 0.001) and pelvic pain (AHR = 2.10, 95% CI, 1.01-4.34, p = 0.046) were associated with higher mortality, whereas brachytherapy (AHR = 0.28, 95% CI, 0.12-0.70, p = 0.006) and concurrent chemotherapy (AHR = 0.19, 95% CI, 0.07-0.51, p < 0.001) were associated with lower mortality. Machine-learning survival models trained on Surveillance, Epidemiology, and End Results (SEER) data (n = 9669) were externally validated in the Egyptian cohort and The Cancer Genome Atlas (TCGA) cohort (n = 275). The models achieved C-indices of 0.826-0.839 in Egypt and 0.671-0.676 in TCGA. These findings provide an initial cervical cancer survival benchmark in Egypt and showcase the potential of routinely collected clinical variables in supporting cross-population risk stratification. Local recalibration may enhance their clinical utility in resource-limited settings.",
+        "journal": "Cancer medicine",
+        "authors": [
+          "Ahmed Samir Abdelhafiz",
+          "Khalid Elhusseiny",
+          "Malak M Soliman",
+          "Mohamed Alorabi",
+          "Mohamed Dweep",
+          "Mohamed Mysara",
+          "Nagy Samy Gobran",
+          "Wesam Elghamry"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2027-01-01T00:00:00.000Z",
+        "activityAt": "2026-12-26T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242113/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "埃及宫颈癌生存：统计分析与跨人群验证的机器学习模型",
+          "researchQuestion": "在代表性的宫颈癌生存数据稀缺人群中，描述埃及宫颈癌患者的生存情况，评估临床变量与死亡风险的关联，并检验基于SEER数据训练的机器学习生存模型在埃及和TCGA队列中的外部验证表现。",
+          "studyDesign": "回顾性队列研究，并进行机器学习生存模型的外部验证。",
+          "populationAndSample": "埃及Ain Shams大学医院2015年至2021年接受治疗的161例患者；机器学习模型在SEER数据（n=9669）上训练，并在埃及队列及TCGA队列（n=275）中外部验证。",
+          "methods": "采用Kaplan-Meier分析估计生存率；采用Cox比例风险回归分析，并因死亡事件数有限将简化模型指定为主要推断模型；机器学习生存模型在SEER数据训练后，在埃及和TCGA队列进行外部验证，并以C指数评估。",
+          "keyResults": "3年总生存率为48.2%（95% CI 32.6%-62.2%）。FIGO分期较晚与死亡风险升高独立相关（每增加一个FIGO亚分期的校正风险比[AHR]=1.43，95% CI 1.14-1.80，p=0.002），分类分析显示IV期是主要贡献因素（AHR=12.61，95% CI 3.41-46.65）。ECOG体能状态较差（AHR=3.04，95% CI 1.90-4.87，p<0.001）和盆腔疼痛（AHR=2.10，95% CI 1.01-4.34，p=0.046）与较高死亡率相关；近距离放疗（AHR=0.28，95% CI 0.12-0.70，p=0.006）和同步化疗（AHR=0.19，95% CI 0.07-0.51，p<0.001）与较低死亡率相关。机器学习模型在埃及的C指数为0.826-0.839，在TCGA为0.671-0.676。",
+          "limitations": "摘要指出死亡事件数有限，因此将简化模型作为主要推断模型；TCGA外部验证的C指数低于埃及队列；作者提出本地重新校准可能增强模型在资源有限环境中的临床效用。摘要未报告其他局限性。",
+          "clinicalInterpretation": "该研究提供了埃及宫颈癌生存的初步基准，并显示常规收集的临床变量有潜力支持跨人群风险分层。上述结果为关联性发现，不能解释为因果，也不构成临床指南；模型在资源有限环境中的应用可能需要本地重新校准。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "a8219016771d194820629a042edf88f73a296fdb4bf9e32197a3c348ba6054bd"
+      },
+      {
+        "id": "pmid:43242508",
+        "pmid": "43242508",
+        "doi": "10.3802/jgo.2027.38.e61",
+        "title": "HPV testing in cervical cancer follow-up: diagnostic performance differs between fertility-sparing treatment and hysterectomy.",
+        "abstract": "OBJECTIVE: To evaluate the diagnostic performance of human papillomavirus (HPV) testing during follow-up after surgical treatment for cervical cancer, with a focus on its utility in patients who underwent hysterectomy compared with those undergoing fertility-sparing treatment (FST).\nMETHODS: This retrospective single-center study included patients with HPV-associated cervical cancer treated with primary surgery between 2002 and 2022. Eligible patients had at least two years of follow-up and at least one HPV DNA test performed during surveillance. Patients were grouped according to the type of surgery: FST or hysterectomy. The diagnostic performance of HPV testing and cytology for the detection of recurrence was evaluated.\nRESULTS: A total of 343 patients were included; the median follow-up was 57 months. Recurrence occurred in 22 patients (6.4%). HPV positivity during follow-up was significantly associated with recurrence in the fertility-sparing cohort (p<0.001), but not in patients who underwent hysterectomy (p=0.178). In the fertility-sparing group, HPV testing demonstrated a sensitivity of 75.0% (95% confidence interval [CI]=59.7%-92.8%) and specificity of 80.4% (95% CI=65.4%-98.0%). In contrast, HPV testing showed limited performance after hysterectomy, with a sensitivity of 33.3% (95% CI=19.2%-49.5%) and a specificity of 91.8% (95% CI=78.6%-100%).\nCONCLUSION: HPV testing is an effective tool for detecting recurrence during surveillance after FST for cervical cancer, particularly in patients with microinvasive disease. In contrast, HPV testing was not significantly associated with recurrence after hysterectomy, although the low number of recurrence events may have limited the ability to detect a clinically relevant effect.",
+        "journal": "Journal of gynecologic oncology",
+        "authors": [
+          "Adam Buryanek",
+          "Daniel Brynda",
+          "David Cibula",
+          "Jiri Slama",
+          "Kristyna Nemejcova",
+          "Lukas Dostalek",
+          "Martin Komarc",
+          "Miroslava Slovackova",
+          "Tomas Zima"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "activityAt": "2026-12-26T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242508/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "宫颈癌随访中的HPV检测：保留生育功能治疗与子宫切除术的诊断性能不同",
+          "researchQuestion": "评估宫颈癌手术治疗后随访期间HPV检测的诊断性能，重点比较子宫切除术患者与保留生育功能治疗（FST）患者中的效用。",
+          "studyDesign": "回顾性单中心研究。",
+          "populationAndSample": "2002年至2022年因HPV相关宫颈癌接受初次手术治疗的患者；纳入标准为至少2年随访且监测期间至少进行1次HPV DNA检测。共纳入343例患者，中位随访57个月。",
+          "methods": "按手术类型分为FST组和子宫切除术组，评估随访期间HPV检测及细胞学检测对复发检出的诊断性能。",
+          "keyResults": "22例患者发生复发（6.4%）。随访期间HPV阳性与FST队列复发显著相关（p<0.001），但在子宫切除术患者中无显著关联（p=0.178）。FST组的HPV检测敏感性为75.0%（95% CI 59.7%-92.8%），特异性为80.4%（95% CI 65.4%-98.0%）。子宫切除术后HPV检测表现有限，敏感性为33.3%（95% CI 19.2%-49.5%），特异性为91.8%（95% CI 78.6%-100%）。",
+          "limitations": "摘要指出子宫切除术后复发事件数较少，可能限制检测临床相关效应的能力；研究为单中心回顾性设计。摘要未报告细胞学检测的具体诊断性能。",
+          "clinicalInterpretation": "在FST后监测中，HPV检测是检出复发的有效工具，尤其在微浸润疾病患者中；子宫切除术后HPV检测与复发无显著关联，且敏感性较低。该结果来自单中心回顾性队列，不能据此直接改写为临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "2c8a09e3177e7519d23031509defc999848b9ba9e1d14e36a528016ec7b67dc8"
+      },
+      {
+        "id": "pmid:43242509",
+        "pmid": "43242509",
+        "doi": "10.3802/jgo.2027.38.e64",
+        "title": "Development and validation of a peripheral blood immunophenotyping-based prognostic model for cervical cancer recurrence.",
+        "abstract": "OBJECTIVE: The prognostic value of peripheral blood immunophenotyping for cervical cancer (CC) recurrence remains unclear. This study investigated the associations between peripheral blood immune profiles and CC recurrence, and developed a prognostic model for progression-free survival (PFS) in the post-primary setting.\nMETHODS: We analyzed cellular immunity, humoral immunity, and complete blood count profiles in 667 CC patients after primary therapy. A peripheral blood-derived test (PBDT) was developed using multivariate and Least Absolute Shrinkage and Selection Operator (LASSO) Cox regression models to predict PFS. Model performance was evaluated using receiver operating characteristic curves, concordance index (C-index), and decision curve analysis.\nRESULTS: Among 667 patients, the recurrence group (n=102) demonstrated significantly elevated B lymphocyte proportions (p=1.77e-12), complement C3 (p=0.04), complement C4 (p=3.14e-05), and immunoglobulin G levels (p=0.005), while T cell proportions were reduced (p=0.015). The PBDT LASSO Cox model showed superior performance with higher Bootstrap-corrected C-index (0.805) versus multivariate Cox regression (0.733) in the validation set. The LASSO model achieved better discrimination for 3-year PFS (area under the curve [AUC]=0.883; 95% confidence interval [CI]=0.815-0.952; p<0.05) and 5-year PFS (AUC=0.895; 95% CI=0.826-0.964; p<0.05). Importantly, PBDT showed strong prognostic performance for recurrence (hazard ratio=6.62; 95% CI=4.33-10.14; p=3.19e-18), outperforming a model that included traditional clinical features.\nCONCLUSION: Peripheral blood immunophenotyping profiles are associated with CC recurrence risk after primary therapy. The PBDT model may serve as a non-invasive prognostic tool for post-treatment risk stratification.",
+        "journal": "Journal of gynecologic oncology",
+        "authors": [
+          "Bingbing Zhao",
+          "Chang Wang",
+          "Hongying He",
+          "Lu Huang",
+          "Lu Zhou",
+          "Maomao Wang",
+          "Meng Yang",
+          "Mingming Zhao",
+          "Nengxian Wu",
+          "Wenjian Gong",
+          "Yanying Feng",
+          "Zhi Wang",
+          "Zhijun Yang"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "activityAt": "2026-12-26T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242509/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "基于外周血免疫表型的宫颈癌复发预后模型的开发与验证",
+          "researchQuestion": "探讨外周血免疫表型与宫颈癌复发的关联，并开发用于初次治疗后无进展生存期（PFS）的预后模型。",
+          "studyDesign": "预后模型开发与验证研究；摘要未明确为回顾性还是前瞻性设计。",
+          "populationAndSample": "667例接受初次治疗后的宫颈癌患者；其中复发组102例。",
+          "methods": "分析细胞免疫、体液免疫和全血细胞计数特征；采用多变量Cox回归和LASSO Cox回归开发外周血衍生检测（PBDT）以预测PFS；通过受试者工作特征曲线、一致性指数（C-index）和决策曲线分析评估模型性能。",
+          "keyResults": "在667例患者中，复发组B淋巴细胞比例显著升高（p=1.77e-12）、补体C3升高（p=0.04）、补体C4升高（p=3.14e-05）、免疫球蛋白G升高（p=0.005），而T细胞比例降低（p=0.015）。PBDT LASSO Cox模型在验证集中的Bootstrap校正C指数为0.805，高于多变量Cox回归的0.733。LASSO模型对3年PFS的曲线下面积（AUC）为0.883（95% CI 0.815-0.952；p<0.05），对5年PFS的AUC为0.895（95% CI 0.826-0.964；p<0.05）。PBDT对复发的预后表现较强（风险比=6.62；95% CI 4.33-10.14；p=3.19e-18），优于包含传统临床特征的模型。",
+          "limitations": "摘要未明确研究设计、验证集样本量及是否进行外部验证；该研究显示的是关联，不能推断因果；PBDT的临床实施和成本效果摘要未报告。",
+          "clinicalInterpretation": "外周血免疫表型与初次治疗后宫颈癌复发风险相关，PBDT模型可能作为一种非侵入性预后工具用于治疗后风险分层。该发现需独立验证，不能视为因果证据或临床指南。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "15c4f1b56c5fdff9e68ee122e668363d71e3264b0381da7a63f2cdc7f0b876b7"
+      },
+      {
+        "id": "pmid:43241683",
+        "pmid": "43241683",
+        "doi": "10.1016/j.jtherbio.2026.104665",
+        "title": "Associations between prenatal high temperature exposure during specific gestational periods and preterm birth: A systematic review and meta-analysis.",
+        "abstract": "Preterm birth (PTB) is a leading cause of neonatal mortality and morbidity, with prenatal heat exposure representing an environmental risk factor exacerbated by climate change. This review quantified associations between prenatal high temperature exposure and PTB overall, by gestational window, and by birth subtype. We searched PubMed, Web of Science, ScienceDirect, and Google Scholar from 1 January 2000 to 31 March 2026. Random-effects meta-analysis with Hartung-Knapp adjustment pooled relative risks (RRs), with 95% prediction intervals (PIs). Sensitivity analyses excluded studies with high risk of bias or incomplete trimester assessment. Heterogeneity was assessed using I 2 and explored through meta-regression. We included 37 studies encompassing 103.4 million pregnancies. Prenatal high temperature exposure was associated with increased PTB risk (RR = 1.26, 95% CI: 1.15-1.39; 95% PI: 0.79-2.03; I 2 = 98.4%). Associations were significant for the entire pregnancy (RR = 1.49, 95% CI: 1.11-1.99; 95% PI: 0.63-3.53) and, following sensitivity analyses, the first trimester (RR = 1.19, 95% CI: 1.03-1.37; 95% PI: 0.73-1.92) and third trimester (RR = 1.20, 95% CI: 1.07-1.33; 95% PI: 0.80-1.78). Spontaneous PTB showed a positive association (RR = 1.31, 95% CI: 1.00-1.71; 95% PI: 0.75-2.27), while evidence for medically indicated PTB remained limited. Meta-regression revealed larger effect estimates in China than in the US (β = 0.385, p = 0.005), and for ambient temperature thresholds and heatwave metrics compared with temperature variation metrics (β = -0.460, p = 0.005). Prenatal high-temperature exposure, as a thermal stressor, is associated with increased PTB risk, particularly across the entire pregnancy and during the first and third trimesters, with geographic disparity, underscoring the need for public health strategies to protect pregnant women amid rising global temperatures.",
+        "journal": "Journal of thermal biology",
+        "authors": [
+          "Jiangbo Du",
+          "Jie Jiang",
+          "Jing Wei",
+          "Mamoud Alieu Jalloh",
+          "Shaowen Tang",
+          "Shuting Wu",
+          "Yuxin Liu"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "activityAt": "2026-12-25T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43241683/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "特定妊娠期产前高温暴露与早产关联：系统综述与Meta分析",
+          "researchQuestion": "量化产前高温暴露与早产（PTB）的总体关联、按妊娠时间窗口的关联以及按早产亚型的关联。",
+          "studyDesign": "系统综述与随机效应Meta分析。",
+          "populationAndSample": "纳入37项研究，涵盖1.034亿例妊娠。",
+          "methods": "检索PubMed、Web of Science、ScienceDirect和Google Scholar，时间范围为2000年1月1日至2026年3月31日；采用Hartung-Knapp调整的随机效应Meta分析合并相对风险（RR），并报告95%预测区间（PI）；敏感性分析排除高偏倚风险或孕期评估不完整的研究；采用I²评估异质性，并通过Meta回归探索异质性。",
+          "keyResults": "产前高温暴露与早产风险升高相关（RR=1.26，95% CI 1.15-1.39；95% PI 0.79-2.03；I²=98.4%）。全孕期关联显著（RR=1.49，95% CI 1.11-1.99；95% PI 0.63-3.53）；敏感性分析后，孕早期（RR=1.19，95% CI 1.03-1.37；95% PI 0.73-1.92）和孕晚期（RR=1.20，95% CI 1.07-1.33；95% PI 0.80-1.78）关联显著。自发性早产呈正相关（RR=1.31，95% CI 1.00-1.71；95% PI 0.75-2.27），而医学指征早产的证据仍有限。Meta回归显示中国的效应估计大于美国（β=0.385，p=0.005），且环境温度阈值和热浪指标相比温度变化指标的效应估计更大（β=-0.460，p=0.005）。",
+          "limitations": "异质性很高（I²=98.4%），95%预测区间较宽且部分跨越无效值；医学指征早产的证据有限；摘要未报告纳入研究的具体设计及其他偏倚来源。",
+          "clinicalInterpretation": "产前高温暴露作为一种热应激源，与早产风险升高相关，尤其在全孕期以及孕早期和孕晚期，并存在地理差异。这提示在气温上升背景下需要采取保护孕妇的公共卫生策略。该结果为观察性关联，不能推断因果或作为个体临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "f5c54d2be648195ea176407da0bd10123632de59ab7eed124d727b70d4f074cc"
+      },
+      {
+        "id": "pmid:43242057",
+        "pmid": "43242057",
+        "doi": "10.4103/aam.aam_1484_26",
+        "title": "Age and Other Correlates of Serum Anti-Müllerian Hormone among Women Undergoing Infertility Evaluation in Kumasi, Ghana: A Retrospective Study.",
+        "abstract": "BACKGROUND: Anti-Müllerian hormone (AMH) is widely used to assess ovarian reserve, but few data from Ghana describe its correlates beyond age among women undergoing infertility evaluation. We examined the distribution of serum AMH and its association with age, body mass index (BMI), infertility type and duration, previous infertility treatment, and previous pelvic or abdominal surgery, including the type of procedure.\nMETHODS: Retrospective study of women evaluated for infertility at the fertility center of Oak Specialist Hospital, Kumasi, Ghana, between July 20, 2026 and 20 September, 2026. Of 324 record entries, 276 unique women remained after consent screening and merging of duplicate entries; 179 (64.9%) had a usable AMH result. Associations were estimated with linear regression of natural-log AMH using HC3 robust standard errors and reported as AMH ratios. Robustness was assessed with seven sensitivity analyses and inverse probability-of-testing weighting (IPTW) for differential AMH availability.\nRESULTS: Median AMH was 1.35 ng/mL (interquartile range 0.49-2.38); 41.3% had AMH <1.0 ng/mL. Median AMH fell from 2.51 ng/mL at 30-34 years to 0.27 ng/mL at ≥45 years, and AMH <1.0 ng/mL rose from 14.3% to 83.3%. In the multivariable model (n = 179), each additional year of age was associated with a 9.4% lower geometric mean AMH (adjusted ratio 0.91, 95% confidence interval 0.88-0.94; P < 0.001). Previous pelvic or abdominal surgery was independently associated with lower AMH (adjusted ratio 0.66, 0.47-0.92; P = 0.015), an association that was consistent across all sensitivity analyses and after IPTW (0.64, 0.45-0.92). By procedure, the association was clearest for myomectomy (0.69, 0.49-0.98; P = 0.038), the most common operation. BMI, infertility type, infertility duration, and previous treatment were not associated with AMH. In an exploratory age-adjusted analysis, primary ovarian insufficiency was associated with lower AMH than male-factor infertility (0.40, 0.20-0.78).\nCONCLUSION: Age was the dominant and robust correlate of AMH in this population. Previous pelvic or abdominal surgery, particularly myomectomy, was independently associated with lower AMH, although the design cannot distinguish effects of surgery from those of the underlying condition. AMH should be interpreted alongside age and surgical history rather than as a stand-alone measure of fertility.",
+        "journal": "Annals of African medicine",
+        "authors": [
+          "Amponsah Peprah",
+          "Andrew Panyin Vormawor",
+          "Anthony Amanfo Ofori",
+          "Augustine Tawiah",
+          "Edward Anabila Agana",
+          "Esmond Ofori",
+          "Evans Sarpong",
+          "Harry Senior Opoku Ware",
+          "Johnny Arthur-Komeh",
+          "Kingsley Afreh Nduroh",
+          "Linda Gyedu",
+          "Maxwell Kankam",
+          "Naana Wireko Brobby",
+          "Opei Adarkwa",
+          "Rex Mawuli Kwadjo Djokoto",
+          "Wilfred Kwamina Junior Sam-Awortwi",
+          "William Addison"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "activityAt": "2026-12-25T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242057/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "reproductive-medicine"
+        ],
+        "assignedTopicId": "reproductive-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "加纳库马西接受不孕评估女性血清抗苗勒管激素的年龄及其他相关因素：回顾性研究",
+          "researchQuestion": "描述加纳接受不孕评估女性血清抗苗勒管激素（AMH）的分布，并分析AMH与年龄、体重指数（BMI）、不孕类型和持续时间、既往不孕治疗以及既往盆腔或腹部手术（包括手术类型）的关联。",
+          "studyDesign": "回顾性研究。",
+          "populationAndSample": "2026年7月20日至9月20日在加纳库马西Oak Specialist Hospital生育中心接受不孕评估的女性。324条记录中，经知情同意筛选和合并重复记录后剩余276例唯一女性；其中179例（64.9%）有可用AMH结果。",
+          "methods": "采用自然对数AMH的线性回归估计关联，使用HC3稳健标准误，并以AMH比值报告；通过7项敏感性分析和逆概率检测加权（IPTW）处理AMH检测可得性差异。",
+          "keyResults": "AMH中位数为1.35 ng/mL（四分位距0.49-2.38）；41.3%的患者AMH<1.0 ng/mL。中位AMH从30-34岁组的2.51 ng/mL降至≥45岁组的0.27 ng/mL，AMH<1.0 ng/mL的比例从14.3%升至83.3%。在多变量模型（n=179）中，年龄每增加1岁与几何平均AMH降低9.4%相关（校正比值0.91，95% CI 0.88-0.94；P<0.001）。既往盆腔或腹部手术与较低AMH独立相关（校正比值0.66，95% CI 0.47-0.92；P=0.015），该关联在所有敏感性分析及IPTW后一致（0.64，95% CI 0.45-0.92）。按手术类型分析，关联在肌瘤剔除术中最为明确（0.69，95% CI 0.49-0.98；P=0.038），这是最常见的手术。BMI、不孕类型、不孕持续时间和既往治疗与AMH无关联。在探索性年龄校正分析中，原发性卵巢功能不全患者的AMH低于男性因素不孕患者（0.40，95% CI 0.20-0.78）。",
+          "limitations": "回顾性设计无法区分手术效应与基础疾病效应；仅179/276例有可用AMH结果（64.9%），研究采用IPTW处理检测可得性差异；为单中心研究。摘要未报告其他局限性。",
+          "clinicalInterpretation": "在该人群中，年龄是AMH最主要且稳健的相关因素；既往盆腔或腹部手术，尤其是肌瘤剔除，与较低AMH独立相关，但该设计不能说明因果关系。AMH应与年龄和手术史结合解读，而不应作为生育力的独立指标。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "4fe63c514b494e46bf5bba320c81a8206b7adee6c8e6d5d79a87277559675aea"
+      }
+    ]
+  }
+}
