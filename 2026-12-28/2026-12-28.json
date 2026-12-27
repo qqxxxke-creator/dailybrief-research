@@ -1,0 +1,257 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-27T23:10:47.751Z",
+    "dataAsOf": "2026-12-27T23:10:47.751Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及优化遗传性乳腺癌和卵巢癌综合征未患病携带者的长期照护——当前证据、挑战及HARMONY研究的潜在贡献、晚期宫颈癌的治疗格局：利用重建生存数据比较新兴与已有联合方案的有效性、基于双功能编码纳米球电化学适配体传感器用于卵巢癌生物标志物多重检测。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43243580",
+        "pmid": "43243580",
+        "doi": "10.48095/ccko2026413",
+        "title": "Optimization of long-term care for unaffected carriers of hereditary breast and ovarian cancer syndrome - current evidence, challenges, and potential contribution of the HARMONY study.",
+        "abstract": "BACKGROUND: Genetic testing has become increasingly accessible, and the number of identified pathogenic variants continues to expand, resulting in a growing population of unaffected carriers of hereditary cancer predisposition variants. Consequently, the demand for specialized centers providing long-term surveillance is steadily increasing. This review summarizes the current organization of care for mutation carriers in the Czech Republic and abroad and discusses the potential role of care coordinators in long-term management of hereditary cancer syndromes.\nMETHODS: A literature review was conducted focusing on organization of surveillance programs, uptake of risk-reducing surgical interventions, role of care coordinators, and quality of care for unaffected carriers of hereditary breast and ovarian cancer (HBOC) syndrome. Available evidence was critically evaluated with regard to its strengths and limitations and compared with the design of the HARMONY study.\nRESULTS: Strong evidence supports clinical- and cost-effectiveness of risk-reducing surgery in HBOC carriers, as well as factors influencing patients' decisions to undergo preventive procedures. In contrast, long-term data on adherence to surveillance programs and evidence regarding organization, coordination, and quality assessment of care remain limited. In the Czech Republic, surveillance is based on professional recommendations; however, national coordination and systematic quality assessment have not yet been implemented. Integration of care coordinators may improve accessibility and organization of long-term surveillance while allowing more efficient use of physician capacity. This concept will be evaluated within the academic HARMONY study.\nCONCLUSION: The growing number of individuals identified with hereditary cancer predisposition variants highlights the need for organizational models capable of ensuring long-term sustainability, quality, and accessibility of surveillance programs. These issues constitute the primary focus of the HARMONY study.",
+        "journal": "Klinicka onkologie : casopis Ceske a Slovenske onkologicke spolecnosti",
+        "authors": [
+          "J Kindl",
+          "M Vočka",
+          "M Zimovjanová",
+          "Z Bielčiková"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-01-01T00:00:00.000Z",
+        "activityAt": "2026-12-27T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43243580/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "优化遗传性乳腺癌和卵巢癌综合征未患病携带者的长期照护——当前证据、挑战及HARMONY研究的潜在贡献",
+          "researchQuestion": "遗传性乳腺癌和卵巢癌（HBOC）综合征未患病携带者的长期照护应如何组织？当前监测项目、风险降低手术接受度、照护协调员角色及照护质量的证据如何，HARMONY研究可能发挥什么作用？",
+          "studyDesign": "叙述性文献综述，围绕监测项目组织、风险降低手术的接受度、照护协调员角色及未患病HBOC携带者照护质量进行文献回顾，并与HARMONY研究设计进行比较。",
+          "populationAndSample": "关注对象为HBOC综合征未患病致病性变异携带者；综述未报告具体样本量或纳入研究数量。",
+          "methods": "对现有证据进行批判性评价，考虑其优势与局限性，并与HARMONY研究设计进行比较；同时总结捷克共和国及国外的携带者照护组织方式。",
+          "keyResults": "强证据支持HBOC携带者风险降低手术的临床和成本效果，并支持影响患者决定接受预防性手术的因素。相比之下，关于监测项目依从性的长期数据以及照护组织、协调和质量评估的证据仍然有限。在捷克共和国，监测基于专业建议，但国家层面协调和系统质量评估尚未实施。整合照护协调员可能改善长期监测的可及性和组织，同时更有效利用医生容量；该概念将在学术性HARMONY研究中评估。",
+          "limitations": "摘要未报告综述的具体方法学局限性或纳入文献数量；作者指出长期依从性数据以及照护组织、协调和质量评估证据有限。",
+          "clinicalInterpretation": "致病性变异携带者人数增长凸显需要能够确保监测项目长期可持续性、质量和可及性的组织模式；照护协调员是待HARMONY研究评估的潜在组织策略，本文未将其表述为指南或临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "85e485a3f9c35562e772ae500552a65763540861f8ab788ce29e8492195edbde"
+      },
+      {
+        "id": "pmid:43242510",
+        "pmid": "43242510",
+        "doi": "10.3802/jgo.2027.38.e68",
+        "title": "Therapeutic landscape of advanced cervical cancer: comparative efficacy of emerging versus established combination regimens using reconstructed survival data.",
+        "abstract": "OBJECTIVE: To compare survival, response, and safety of regimens for advanced cervical cancer using reconstructed individual patient data (IPD) within clinically coherent evidence networks.\nMETHODS: Fifty-nine studies (10,734 patients) were included. Survival analyses covered three settings: locally advanced, first-line recurrent/metastatic, and previously treated disease. Published hazard ratios (HRs) anchored comparisons; within-trial IPD reconstruction supported Cox-model cross-checks and restricted mean survival time (RMST) estimation. Response and safety were pooled by random-effects meta-analysis and ranked using generalized linear models. PROSPERO ID: CRD420251172090.\nRESULTS: In first-line disease, adding bevacizumab (GOG-240; overall survival [OS] HR=0.71, progression-free survival [PFS] HR=0.67), pembrolizumab (KEYNOTE-826; OS HR=0.63, PFS HR=0.61), atezolizumab (BEATcc; OS HR=0.68, PFS HR=0.62), or cadonilimab (COMPASSION-16; OS HR=0.64, PFS HR=0.62) to chemotherapy significantly improved survival. In locally advanced disease, pembrolizumab plus chemoradiotherapy improved OS (HR=0.73) and PFS (HR=0.72); durvalumab showed no significant overall benefit (OS HR=0.73; PFS HR=0.84), but a favorable PFS signal in programmed death-ligand 1-high tumors (HR=0.62). In previously treated disease, tisotumab vedotin (OS HR=0.70) and cemiplimab (OS HR=0.67) improved survival. At 29.6 months, pembrolizumab-chemotherapy-bevacizumab achieved the longest exploratory RMST (18.80 months). Immunotherapy-anti-angiogenic-chemotherapy triplets achieved up to 83.3% objective response (odds ratio=4.63); immune-checkpoint-based regimens showed the lowest grade ≥3 toxicity (odds ratio as low as 0.08).\nCONCLUSION: Randomized evidence supports selected anti-angiogenic and immune-checkpoint-based combinations, although optimal treatment remains setting- and biomarker-dependent. Reconstructed cross-trial analyses are exploratory.",
+        "journal": "Journal of gynecologic oncology",
+        "authors": [
+          "Bao-Uyen Nguyen",
+          "Bich-Van Vo",
+          "Chin-Chuan Hung",
+          "Hai-Anh Ha",
+          "Thi-Minh-Nhat Vo",
+          "Thi-Phuong-Thao Pham",
+          "Vinh-Quang Tran",
+          "Vo-Thanh-Lam Bui"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "activityAt": "2026-12-26T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242510/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "晚期宫颈癌的治疗格局：利用重建生存数据比较新兴与已有联合方案的有效性",
+          "researchQuestion": "在局部晚期、一线复发/转移性及经治晚期宫颈癌中，不同联合方案的生存、缓解和安全性如何比较？",
+          "studyDesign": "基于重建个体患者数据（IPD）的比较性证据综合分析，涵盖临床连贯的证据网络；PROSPERO注册号CRD420251172090。",
+          "populationAndSample": "纳入59项研究、10,734例患者；分析覆盖局部晚期、一线复发/转移性和经治疾病三种情形。",
+          "methods": "以已发表风险比（HR）作为比较锚点；通过试验内IPD重建支持Cox模型交叉核对和限制性平均生存时间（RMST）估计；缓解和安全性采用随机效应荟萃分析合并，并使用广义线性模型排序。",
+          "keyResults": "在一线疾病中，化疗加用贝伐珠单抗（GOG-240；总生存[OS] HR=0.71，无进展生存[PFS] HR=0.67）、帕博利珠单抗（KEYNOTE-826；OS HR=0.63，PFS HR=0.61）、阿替利珠单抗（BEATcc；OS HR=0.68，PFS HR=0.62）或卡度尼利单抗（COMPASSION-16；OS HR=0.64，PFS HR=0.62）均显著改善生存。在局部晚期疾病中，帕博利珠单抗联合放化疗改善OS（HR=0.73）和PFS（HR=0.72）；度伐利尤单抗未显示显著总体获益（OS HR=0.73；PFS HR=0.84），但在程序性死亡配体1高表达肿瘤中显示有利的PFS信号（HR=0.62）。在经治疾病中，替索单抗维多汀（OS HR=0.70）和西米普利单抗（OS HR=0.67）改善生存。在29.6个月时，帕博利珠单抗-化疗-贝伐珠单抗取得最长的探索性RMST（18.80个月）。免疫治疗-抗血管生成-化疗三联方案客观缓解率最高达83.3%（比值比=4.63）；基于免疫检查点的方案显示最低的≥3级毒性（比值比低至0.08）。",
+          "limitations": "作者明确指出重建的跨试验分析属于探索性分析；最佳治疗仍取决于疾病情形和生物标志物。",
+          "clinicalInterpretation": "随机证据支持部分抗血管生成和基于免疫检查点的联合方案，但最佳治疗具有情形和生物标志物依赖性；跨试验重建比较为探索性，不能据此形成确定性临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "71f4088b7c510ea910291ca5f6b0b6ed4dc613dedef8461b03b291255fb9b98e"
+      },
+      {
+        "id": "pmid:43243356",
+        "pmid": "43243356",
+        "doi": "10.1016/j.aca.2026.346633",
+        "title": "Dual-functional encoded nanospheres-based electrochemical aptasensor for multiplexed detection of ovarian cancer biomarkers.",
+        "abstract": "BACKGROUND: Ovarian cancer remains a major clinical challenge due to its high mortality rate and the lack of specific symptoms at early stages. Liquid biopsy enables the detection of cancer-associated biomarkers in blood, providing a minimally invasive and promising approach for early cancer diagnosis. Conventional immunoassays often entail high costs and labor-intensive procedures, while electrochemical aptasensors for biomarker detection remain limited in sensitivity and multiplexing capability.\nRESULTS: Here, we propose a dual-functional encoded nanospheres (DFENs) based electrochemical aptasensor for multiplexed detection of ovarian cancer biomarkers, including carbohydrate antigen 125 (CA125), human epididymal protein 4 (HE4), and carcinoembryonic antigen (CEA). By modifying encoded nanospheres with target-recognizing hairpin aptamers and electroactive molecules possessing distinct redox potentials, the encoded nanospheres perform dual functions of target recognition and signal output. Through differential pulse voltammetry (DPV) measurement, electroactive molecules on different encoded nanospheres generate independent characteristic signals, enabling simultaneous quantitative analysis of multiple targets. The proposed method exhibits excellent linear responses for multiplexed detection, covering the ranges of 0.53-530 U/mL for CA125, 1-1000 ng/mL for HE4, and 5-5000 ng/mL for CEA, with limits of detection (LODs) of 0.175 U/mL, 0.231 ng/mL, and 0.758 ng/mL, respectively. All detection limits are below clinically relevant thresholds, and high analytical accuracy is maintained in serum matrices.\nSIGNIFICANCE: By integrating target recognition, electrochemical encoding, and multiplexed signal transduction within a nanosphere-based sensing platform, this work provides a promising analytical method for minimally invasive ovarian cancer biomarker detection.",
+        "journal": "Analytica chimica acta",
+        "authors": [
+          "Chanyu Yao",
+          "Dongmin Shi",
+          "Jie Yuan",
+          "Yilin Yin"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "activityAt": "2026-12-26T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43243356/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "基于双功能编码纳米球电化学适配体传感器用于卵巢癌生物标志物多重检测",
+          "researchQuestion": "能否构建一种基于双功能编码纳米球的电化学适配体传感器，用于卵巢癌生物标志物CA125、HE4和CEA的多重定量检测？",
+          "studyDesign": "分析检测平台开发与方法学性能验证研究；摘要未报告临床研究设计或患者队列。",
+          "populationAndSample": "检测对象为卵巢癌生物标志物CA125、HE4和CEA；在血清基质中评估分析准确性，但摘要未报告患者样本量或临床样本数量。",
+          "methods": "用靶标识别发夹适配体和具有不同氧化还原电位的电活性分子修饰编码纳米球，使纳米球兼具靶标识别和信号输出功能；采用差分脉冲伏安法（DPV）测量，不同编码纳米球上的电活性分子产生独立特征信号，从而同时定量多个靶标。",
+          "keyResults": "该方法对多重检测显示良好线性响应：CA125为0.53-530 U/mL，HE4为1-1000 ng/mL，CEA为5-5000 ng/mL；检测限分别为0.175 U/mL、0.231 ng/mL和0.758 ng/mL。所有检测限均低于临床相关阈值，并在血清基质中保持高分析准确性。",
+          "limitations": "摘要未报告临床验证、患者样本量、特异性/交叉反应性或长期稳定性数据。",
+          "clinicalInterpretation": "该平台将靶标识别、电化学编码和多重组信号转导整合于纳米球传感平台，为微创卵巢癌生物标志物检测提供有前景的分析方法；其临床诊断效用尚需进一步验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "e16fcbd21fe2ced8bd5a8d151c3987789fea6fd9908f3b63bd2dda278126de60"
+      },
+      {
+        "id": "pmid:43236820",
+        "pmid": "43236820",
+        "doi": "10.2147/ppa.s654664",
+        "title": "Adherence to Lifestyle Interventions in Gestational Diabetes Mellitus: A Narrative Review of Measurement, Behavioral Mechanisms, and Optimization strategies.",
+        "abstract": "Lifestyle intervention is a first-line strategy for the management of gestational diabetes mellitus (GDM). However, its real-world effectiveness is strongly influenced by patients' adherence to recommendations for dietary modification, physical activity, and self-monitoring of blood glucose. This narrative review examined how adherence to lifestyle interventions in GDM has been defined, measured, explained, and optimized, to inform future research and clinical practice. PubMed was searched through November 18, 2026 to identify evidence related to adherence, behavioral determinants, digital health, lifestyle interventions, and postpartum management. Clinical guidelines, review articles, randomized and observational studies, and qualitative research were synthesized thematically. Adherence was assessed using behavioral records, patient-reported measures, and digital monitoring, while clinical outcomes were considered to reflect the effects of GDM management. Drawing on the Capability, Opportunity, Motivation-Behavior (COM-B) model, the review further explains adherence through the dimensions of capability, opportunity, and motivation. It also discusses potential strategies for optimizing adherence, including theory-based behavioral interventions, digital health support, shared decision-making, stepped care, and continuous care extending from pregnancy through the postpartum period. Future research should develop and validate a standardized framework for assessing adherence to lifestyle interventions in GDM, conduct long-term follow-up and real-world studies, and evaluate personalized, sustainable management strategies tailored to patients' risk profiles, behavioral barriers, and healthcare resource availability.",
+        "journal": "Patient preference and adherence",
+        "authors": [
+          "Feng Zhang",
+          "Honggui Zhou",
+          "Norshafarina Shari",
+          "Qi Shi",
+          "Weiqiao Yin",
+          "Ying Yang"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-19T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43236820/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 7.5,
+          "total": 82.5,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "妊娠期糖尿病生活方式干预的依从性：测量、行为机制与优化策略的叙述性综述",
+          "researchQuestion": "妊娠期糖尿病（GDM）生活方式干预依从性如何被定义、测量、解释和优化，以指导未来研究与临床实践？",
+          "studyDesign": "叙述性综述；检索PubMed至2026年11月18日，并对临床指南、综述、随机和观察性研究及定性研究进行主题综合。",
+          "populationAndSample": "关注GDM患者；摘要未报告纳入研究数量或患者样本量。",
+          "methods": "检索与依从性、行为决定因素、数字健康、生活方式干预和产后管理相关的证据，并进行主题综合；以能力、机会、动机-行为（COM-B）模型解释依从性的能力、机会和动机维度。",
+          "keyResults": "依从性通过行为记录、患者报告测量和数字监测进行评估，临床结局被认为反映GDM管理效果。综述基于COM-B模型解释依从性，并讨论优化依从性的潜在策略，包括基于理论的行为干预、数字健康支持、共同决策、阶梯式照护以及从妊娠延续至产后的连续照护。未来研究应开发并验证GDM生活方式干预依从性评估的标准化框架，开展长期随访和真实世界研究，并评估针对患者风险特征、行为障碍和医疗资源可及性的个体化、可持续管理策略。",
+          "limitations": "作为叙述性综述，摘要未报告具体方法学局限性或纳入研究数量；作者指出需要标准化依从性评估框架、长期随访、真实世界研究及个体化可持续策略的评估。",
+          "clinicalInterpretation": "生活方式干预是GDM管理的一线策略，但其真实世界效果受饮食调整、体力活动和血糖自我监测建议依从性的强烈影响；综述提出的行为、数字健康和连续照护策略属于研究与临床实践优化方向，而非确定性临床指令。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "7ee1e5042794b7b5d01a7a2574582795fee614e70e8f3661b6c12bf2148b64e4"
+      },
+      {
+        "id": "pmid:43237294",
+        "pmid": "43237294",
+        "doi": "10.2174/0115734021516645261211112338",
+        "title": "Inflammasomes in Preeclampsia: Pathophysiological Mechanisms and Emerging Diagnostic and Therapeutic Perspectives- A Narrative Review.",
+        "abstract": "Preeclampsia (PE) is a heterogeneous hypertensive disorder of pregnancy and remains a major contributor to maternal and perinatal morbidity and mortality worldwide. Although abnormal placentation and endothelial dysfunction are central to disease development, growing evidence highlights an important role for dysregulated innate immune activation in potentially contributing to disease progression. Inflammasomes, particularly the NLRP1 and NLRP3 complexes, have emerged as key regulators of sterile inflammation at the maternal-fetal interface. This narrative review examines the role of NLRP1 and NLRP3 inflammasomes in the pathogenesis of preeclampsia, highlighting their involvement in placental inflammation, trophoblast dysfunction, and endothelial injury, as well as their emerging diagnostic and therapeutic potential. A literature search was performed using PubMed/MEDLINE, Scopus, and Web of Science, supplemented by Google Scholar to identify additional relevant studies and grey literature published between March 2011 and September 2026. Boolean combinations of Medical Subject Headings and free-text terms related to preeclampsia, inflammasomes (NLRP1, NLRP3, ASC, caspase-1), placental biology, pyroptosis, mitophagy, and mitochondrial dysfunction were used. Original experimental studies, clinical and translational research, and high-quality reviews published in English were included. Overall, available evidence suggests that dysregulated NLRP1 and NLRP3 inflammasome signaling may contribute to placental inflammation, trophoblast dysfunction, and endothelial injury in preeclampsia. Although inflammasomeassociated molecules and signaling pathways have potential diagnostic and therapeutic relevance, their clinical utility remains uncertain and requires further mechanistic investigation, prospective validation, and evaluation of maternal-fetal safety.",
+        "journal": "Current hypertension reviews",
+        "authors": [
+          "Naina Kumar"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "activityAt": "2026-12-24T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43237294/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 7.5,
+          "total": 82.5,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "子痫前期中的炎症小体：病理生理机制及新兴诊断和治疗前景——叙述性综述",
+          "researchQuestion": "NLRP1和NLRP3炎症小体在子痫前期发病机制、诊断和治疗中的潜在作用是什么？",
+          "studyDesign": "叙述性综述；检索PubMed/MEDLINE、Scopus和Web of Science，并以Google Scholar补充相关研究及灰色文献，检索时间范围为2011年3月至2026年9月。",
+          "populationAndSample": "关注子痫前期；摘要未报告纳入研究数量或患者样本量。",
+          "methods": "使用子痫前期、炎症小体（NLRP1、NLRP3、ASC、caspase-1）、胎盘生物学、细胞焦亡、线粒体自噬和线粒体功能障碍相关的医学主题词与自由词进行布尔组合检索；纳入英文原始实验研究、临床和转化研究及高质量综述。",
+          "keyResults": "现有证据总体提示，NLRP1和NLRP3炎症小体信号失调可能参与子痫前期的胎盘炎症、滋养层细胞功能障碍和内皮损伤。尽管炎症小体相关分子和信号通路具有潜在诊断和治疗相关性，其临床效用仍不确定，需要进一步机制研究、前瞻性验证以及母胎安全性评估。",
+          "limitations": "作者指出炎症小体相关分子和信号通路的临床效用仍不确定，需要进一步机制研究、前瞻性验证和母胎安全性评估；摘要未报告叙述性综述的具体方法学局限性。",
+          "clinicalInterpretation": "该综述提示NLRP1和NLRP3炎症小体信号失调可能与子痫前期胎盘炎症、滋养层功能障碍和内皮损伤有关，但相关诊断和治疗相关性仍属研究性、临床效用不确定，需要进一步验证。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "d884db9f38085076ec2a1e51c225d30d34bdf7abb059b301d76dc2dc9f4e0edf"
+      }
+    ]
+  }
+}
