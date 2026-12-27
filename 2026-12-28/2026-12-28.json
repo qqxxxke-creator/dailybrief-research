@@ -7,8 +7,8 @@
   "editor_note": "过去24小时暂无符合质量要求的重要更新。",
   "keywords": [],
   "research": {
-    "generatedAt": "2026-12-27T23:10:47.751Z",
-    "dataAsOf": "2026-12-27T23:10:47.751Z",
+    "generatedAt": "2026-12-27T23:42:16.971Z",
+    "dataAsOf": "2026-12-27T23:42:16.971Z",
     "isCachedFallback": false,
     "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及优化遗传性乳腺癌和卵巢癌综合征未患病携带者的长期照护——当前证据、挑战及HARMONY研究的潜在贡献、晚期宫颈癌的治疗格局：利用重建生存数据比较新兴与已有联合方案的有效性、基于双功能编码纳米球电化学适配体传感器用于卵巢癌生物标志物多重检测。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
     "papers": [
@@ -38,15 +38,6 @@
         "matchedTopicIds": [
           "gynecologic-oncology"
         ],
-        "assignedTopicId": "gynecologic-oncology",
-        "score": {
-          "topicMatch": 50,
-          "evidence": 10,
-          "clinicalActionability": 15,
-          "recency": 10,
-          "total": 85,
-          "evidenceRank": 0.4
-        },
         "summaryZh": {
           "titleZh": "优化遗传性乳腺癌和卵巢癌综合征未患病携带者的长期照护——当前证据、挑战及HARMONY研究的潜在贡献",
           "researchQuestion": "遗传性乳腺癌和卵巢癌（HBOC）综合征未患病携带者的长期照护应如何组织？当前监测项目、风险降低手术接受度、照护协调员角色及照护质量的证据如何，HARMONY研究可能发挥什么作用？",
@@ -58,7 +49,16 @@
           "clinicalInterpretation": "致病性变异携带者人数增长凸显需要能够确保监测项目长期可持续性、质量和可及性的组织模式；照护协调员是待HARMONY研究评估的潜在组织策略，本文未将其表述为指南或临床指令。"
         },
         "summaryStatus": "success",
-        "summaryInputHash": "85e485a3f9c35562e772ae500552a65763540861f8ab788ce29e8492195edbde"
+        "summaryInputHash": "85e485a3f9c35562e772ae500552a65763540861f8ab788ce29e8492195edbde",
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        }
       },
       {
         "id": "pmid:43242510",
@@ -89,15 +89,6 @@
         "matchedTopicIds": [
           "gynecologic-oncology"
         ],
-        "assignedTopicId": "gynecologic-oncology",
-        "score": {
-          "topicMatch": 50,
-          "evidence": 10,
-          "clinicalActionability": 15,
-          "recency": 10,
-          "total": 85,
-          "evidenceRank": 0.4
-        },
         "summaryZh": {
           "titleZh": "晚期宫颈癌的治疗格局：利用重建生存数据比较新兴与已有联合方案的有效性",
           "researchQuestion": "在局部晚期、一线复发/转移性及经治晚期宫颈癌中，不同联合方案的生存、缓解和安全性如何比较？",
@@ -109,7 +100,16 @@
           "clinicalInterpretation": "随机证据支持部分抗血管生成和基于免疫检查点的联合方案，但最佳治疗具有情形和生物标志物依赖性；跨试验重建比较为探索性，不能据此形成确定性临床指令。"
         },
         "summaryStatus": "success",
-        "summaryInputHash": "71f4088b7c510ea910291ca5f6b0b6ed4dc613dedef8461b03b291255fb9b98e"
+        "summaryInputHash": "71f4088b7c510ea910291ca5f6b0b6ed4dc613dedef8461b03b291255fb9b98e",
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        }
       },
       {
         "id": "pmid:43243356",
@@ -136,15 +136,6 @@
         "matchedTopicIds": [
           "gynecologic-oncology"
         ],
-        "assignedTopicId": "gynecologic-oncology",
-        "score": {
-          "topicMatch": 50,
-          "evidence": 10,
-          "clinicalActionability": 15,
-          "recency": 10,
-          "total": 85,
-          "evidenceRank": 0.4
-        },
         "summaryZh": {
           "titleZh": "基于双功能编码纳米球电化学适配体传感器用于卵巢癌生物标志物多重检测",
           "researchQuestion": "能否构建一种基于双功能编码纳米球的电化学适配体传感器，用于卵巢癌生物标志物CA125、HE4和CEA的多重定量检测？",
@@ -156,7 +147,16 @@
           "clinicalInterpretation": "该平台将靶标识别、电化学编码和多重组信号转导整合于纳米球传感平台，为微创卵巢癌生物标志物检测提供有前景的分析方法；其临床诊断效用尚需进一步验证。"
         },
         "summaryStatus": "success",
-        "summaryInputHash": "e16fcbd21fe2ced8bd5a8d151c3987789fea6fd9908f3b63bd2dda278126de60"
+        "summaryInputHash": "e16fcbd21fe2ced8bd5a8d151c3987789fea6fd9908f3b63bd2dda278126de60",
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        }
       },
       {
         "id": "pmid:43236820",
