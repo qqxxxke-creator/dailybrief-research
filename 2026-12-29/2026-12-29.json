@@ -1,0 +1,267 @@
+{
+  "hero_headline": "过去24小时暂无符合质量要求的重要更新。",
+  "daily_overview": "过去24小时暂无符合质量要求的重要更新。",
+  "tech_briefs": [],
+  "finance_briefs": [],
+  "politics_briefs": [],
+  "editor_note": "过去24小时暂无符合质量要求的重要更新。",
+  "keywords": [],
+  "research": {
+    "generatedAt": "2026-12-28T22:54:43.291Z",
+    "dataAsOf": "2026-12-28T22:54:43.291Z",
+    "isCachedFallback": false,
+    "dailySignal": "今日共筛选出5篇达到阈值的研究，重点涉及宫颈癌图像引导近距离放疗中基于磁共振成像与计算机断层扫描的靶区勾画比较：系统评价与荟萃分析、针对近期发生不良妊娠结局的产后女性开发可行且可接受的抗阻训练干预：混合方法与迭代式研究、基于MRI的放射组学预测子宫内膜癌深肌层浸润、淋巴结转移和复发：系统评价与荟萃分析。以下内容用于研究情报追踪，单篇论文结论不等同于指南建议。",
+    "papers": [
+      {
+        "id": "pmid:43246557",
+        "pmid": "43246557",
+        "doi": "10.3389/fonc.2026.1950157",
+        "title": "Comparison of magnetic resonance imaging- and computed tomography-based target delineation in image-guided brachytherapy for cervical cancer: a systematic review and meta-analysis.",
+        "abstract": "BACKGROUND: Three-dimensional image-guided brachytherapy has transformed the treatment of locally advanced cervical cancer, yet the optimal imaging modality for target delineation remains debated. Magnetic resonance imaging (MRI) offers superior soft-tissue contrast, while computed tomography (CT) is more widely accessible and cost-effective. This systematic review and meta-analysis compared the dosimetric impact of CT- versus MRI-based target delineation in brachytherapy for cervical cancer.\nMETHODS: A comprehensive search of PubMed, Embase, Cochrane Library, and Web of Science was conducted from inception to 5 January 2026. Comparative studies reporting dosimetric outcomes of CT- and MRI-guided brachytherapy in adult patients with cervical cancer were eligible for inclusion. This review protocol was registered on PROSPERO (ID CRD420261348344).\nRESULTS: Twenty-three studies comprising 1,131 patients (published 2007-2025) were included. High-risk clinical target volumes (HR-CTVs) were lower with MRI-based brachytherapy, but the difference was not statistically significant (MD: -11.68 cm³; 95% CI: -23.77 to 0.41; I 2 = 88.6%). MRI was associated with significantly lower total D2cc doses to the bladder (MD: -3.31 Gy; p = 0.036; I 2 = 56.1%) and rectum (MD: -2.13 Gy; p < 0.0001; I 2 = 22.3%). No significant difference was observed for sigmoid colon D2cc. Mean fraction organ at risk (OAR) doses showed a consistent trend favoring MRI but did not reach significance.\nCONCLUSION: MRI-based brachytherapy planning achieves a more targeted dose distribution, with measurably higher fractional tumor doses and lower doses to the bladder and rectum relative to CT-based planning.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/prospero/, identifier CRD420261348344.",
+        "journal": "Frontiers in oncology",
+        "authors": [
+          "Ahmad Alzyoud",
+          "Asmaa Soliman",
+          "Bakr Alhayek",
+          "Dina M Awad",
+          "Fawzi Abuhijla",
+          "Mohamed Hany Ezz",
+          "Suhaib Abo Matar",
+          "Yara Alswaiti"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "activityAt": "2026-12-28T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43246557/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 25,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 100,
+          "evidenceRank": 1
+        },
+        "summaryZh": {
+          "titleZh": "宫颈癌图像引导近距离放疗中基于磁共振成像与计算机断层扫描的靶区勾画比较：系统评价与荟萃分析",
+          "researchQuestion": "比较宫颈癌近距离放疗中基于CT与基于MRI靶区勾画的剂量学影响，并评估最佳靶区勾画成像方式。",
+          "studyDesign": "系统评价与荟萃分析；方案注册于PROSPERO（CRD420261348344）。",
+          "populationAndSample": "纳入23项比较研究，共1,131例成年宫颈癌患者，研究发表于2007—2025年。",
+          "methods": "检索PubMed、Embase、Cochrane Library和Web of Science，检索时间从建库至2026年1月5日；纳入报告成年宫颈癌患者CT与MRI引导近距离放疗剂量学结局的比较研究。",
+          "keyResults": "MRI组高危临床靶区体积较低，但差异无统计学意义（MD：-11.68 cm³；95% CI：-23.77至0.41；I²=88.6%）。MRI与膀胱总D2cc剂量显著较低相关（MD：-3.31 Gy；p=0.036；I²=56.1%），直肠总D2cc剂量亦显著较低（MD：-2.13 Gy；p<0.0001；I²=22.3%）。乙状结肠D2cc未见显著差异。分次危及器官平均剂量呈现 favoring MRI 的一致趋势，但未达统计学显著性。摘要结论称MRI计划的分次肿瘤剂量更高，但结果部分未报告具体数值。",
+          "limitations": "摘要未报告系统评价的正式局限性；HR-CTV体积和膀胱D2cc分析分别存在I²=88.6%和I²=56.1%的异质性，摘要未报告肿瘤分次剂量的具体效应量。",
+          "clinicalInterpretation": "该荟萃分析提示，在宫颈癌近距离放疗靶区勾画中，MRI计划可能获得更针对性的剂量分布，并与膀胱和直肠较低剂量相关；但结果基于比较性研究的汇总，不能据此将MRI定为指南或临床强制标准，具体应用仍需结合可及性和个体情况。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "41ecf7370a044e048f9f614553db925bdf74a30fcb7a96c99f0ae09ec89649b9"
+      },
+      {
+        "id": "pmid:43249768",
+        "pmid": "43249768",
+        "doi": "10.3389/fspor.2026.2014338",
+        "title": "The development of a feasible and acceptable resistance training intervention for postpartum women with recent adverse pregnancy outcomes: a mixed methods and iterative approach.",
+        "abstract": "INTRODUCTION: Adverse pregnancy outcomes (APOs: e.g., preterm birth, hypertensive disorders of pregnancy, gestational diabetes) are associated with a lifetime of higher cardiometabolic disease risk. Resistance training (RT) improves cardiometabolic risk factors. Postpartum women with recent APOs face barriers to exercise participation. This study used an iterative, user-focused approach to design and preliminarily evaluate the feasibility of a RT intervention for postpartum women with recent APOs.\nMETHODS: A base RT program was developed by exercise professionals and refined according to qualitative feedback from focus groups and a community advisory board. The adapted intervention was pilot tested for implementation readiness via a single, supervised representative session (alpha testing) and a 4-week real-world pilot trial (beta testing). Qualitative feedback was captured at each stage and analyzed with a hybrid deductive-inductive thematic analysis. Validated surveys assessed exercise enjoyment, affect, adherence, and implementation metrics: acceptability, appropriateness, and feasibility.\nRESULTS: Focus group participants ( n = 22, 18-45 years, 3-15 months postpartum) expressed the need for an exercise intervention that was flexible to their abilities, lifestyle, and resources. Participants desired trustworthy information that was credible, safe, and effective. Community advisory board members ( n = 4, worked with or cared for postpartum women) suggested gentler hip stretching and posture-correcting movement. The intervention was adapted according to suggestions and designed to be home-based, with minimal equipment, and include modifications and visual aids with linked video instruction. Alpha test participants ( n = 11, 33.8 ± 4.2 years, 7.6 ± 3.3 months postpartum) had a favorable affective/feelings response to the single exercise session (from 3.36 to 4.27 on a -5 (very bad) to +5 (very good) scale, p = 0.005). Beta testing participants ( n = 7, 35.1 ± 0.9 years, 9.9 ± 2.7 months postpartum, average adherence = 87.5% of prescribed RT sessions completed) found the intervention acceptable, appropriate, and feasible (all scores ≥4.64/5), especially if the exercise could be broken up throughout the day.\nCONCLUSIONS: The iterative adaptation of a resistance training intervention for postpartum women with recent APOs resulted in a structured and hybrid (mostly home based) program using minimal equipment with modifications to personalize difficulty. The program scored well in implementation metrics in real-world testing.\nCLINICAL TRIAL REGISTRATION: NCT07058818.",
+        "journal": "Frontiers in sports and active living",
+        "authors": [
+          "Abbi D Lane",
+          "Annalee R Nowak",
+          "Dominque Kinnett-Hopkins",
+          "Erika Barker",
+          "Faith Richardson",
+          "Kylah E Jackson",
+          "Malana Mentier",
+          "Megan Higley",
+          "Michele Bird",
+          "Shadae Majors",
+          "Talia Kornzweig"
+        ],
+        "publicationTypes": [
+          "Clinical Trial",
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "activityAt": "2026-12-28T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249768/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 21.25,
+          "clinicalActionability": 7.5,
+          "recency": 10,
+          "total": 88.75,
+          "evidenceRank": 0.85
+        },
+        "summaryZh": {
+          "titleZh": "针对近期发生不良妊娠结局的产后女性开发可行且可接受的抗阻训练干预：混合方法与迭代式研究",
+          "researchQuestion": "采用以用户为中心的迭代方法，设计并初步评估针对近期发生不良妊娠结局的产后女性的抗阻训练干预的可行性和可接受性。",
+          "studyDesign": "混合方法、迭代式干预开发与初步评价研究；包括焦点小组、社区咨询委员会、单次监督式代表性课程的α测试及4周真实世界试点β测试。",
+          "populationAndSample": "焦点小组参与者22例，年龄18—45岁，产后3—15个月；社区咨询委员会成员4例，曾与产后女性工作或照护产后女性；α测试11例，年龄33.8±4.2岁，产后7.6±3.3个月；β测试7例，年龄35.1±0.9岁，产后9.9±2.7个月。",
+          "methods": "由运动专业人员制定基础抗阻训练方案，依据焦点小组和社区咨询委员会的定性反馈进行修订；采用混合演绎—归纳主题分析处理各阶段定性反馈；用经验证问卷评估运动享受感、情感体验、依从性及实施指标（可接受性、适当性和可行性）；干预设计为以家庭为主、最少器械、含动作修改和视觉辅助及链接视频指导。",
+          "keyResults": "焦点小组参与者希望干预能灵活适配其能力、生活方式和资源，并需要可信、安全、有效的信息。社区咨询委员会建议增加更温和的髋部拉伸和姿势矫正动作。α测试参与者在单次运动后情感/感受反应改善，从3.36升至4.27（量表-5“非常差”至+5“非常好”，p=0.005）。β测试参与者平均完成规定抗阻训练课程的87.5%，认为干预可接受、适当且可行（所有评分≥4.64/5），尤其认可可将运动分散在一天中完成。",
+          "limitations": "摘要未报告正式局限性；各开发与测试阶段样本量有限（焦点小组n=22、社区咨询委员会n=4、α测试n=11、β测试n=7），β测试为期4周；摘要未报告正式疗效比较或心血管代谢结局。",
+          "clinicalInterpretation": "该迭代式开发形成了一种结构化的、以家庭为主的混合抗阻训练方案，使用最少器械并通过动作修改实现个体化难度；真实世界初步测试显示实施指标评分较好。研究属于可行性和可接受性初步评价，不能据此判断其对心血管代谢疾病的临床效果。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "b186659a333f9b952b5df270e3be47eddf5a42cc56ae2f0321b1489765666f8a"
+      },
+      {
+        "id": "pmid:43244492",
+        "pmid": "43244492",
+        "doi": "10.1111/1754-9485.70239",
+        "title": "MRI-Based Radiomics for Predicting Deep Myometrial Invasion, Lymph Node Metastasis, and Recurrence in Endometrial Cancer: A Systematic Review and Meta-Analysis.",
+        "abstract": "Magnetic resonance imaging (MRI)-based radiomic models may improve preoperative risk assessment in endometrial carcinoma (EC). This systematic review and meta-analysis evaluated their diagnostic and prognostic value for deep myometrial invasion (DMI), lymph node metastasis (LNM), and postoperative recurrence and survival. Eligible studies were retrieved from PubMed, Embase, Cochrane Library, Web of Science, and CNKI (2016-June 2026). A bivariate random-effects model was used to calculate pooled sensitivity, specificity, and area under the curve (AUC). Subgroup analyses were performed by validation strategy. Methodological quality was assessed using the Quality Assessment of Diagnostic Accuracy Studies 2 (QUADAS-2) and the Radiomics Quality Score (RQS). Twenty-eight studies were included. For DMI prediction, pooled sensitivity was 0.74 (95% CI: 0.66-0.80), specificity 0.83 (95% CI: 0.80-0.85), and AUC 0.85. For LNM prediction, pooled sensitivity was 0.74 (95% CI: 0.66-0.80), specificity 0.78 (95% CI: 0.74-0.82), and AUC 0.79. No significant differences were found between internal and external validation subgroups (p > 0.05). Only 9 studies (32.1%) were rated as low risk of bias in the index test domain; the average RQS score rate was 24.4%, and 14.29% of studies were categorized as high methodological quality. Data on recurrence and survival were qualitatively summarized because of substantial heterogeneity. MRI-based radiomic models show favourable and stable diagnostic performance for preoperative DMI and LNM in EC, but methodological quality remains unsatisfactory and evidence for recurrence and survival is insufficient. Large-scale prospective multicentre studies are needed to support clinical translation.",
+        "journal": "Journal of medical imaging and radiation oncology",
+        "authors": [
+          "Wenshan Chen",
+          "Yanya Chen"
+        ],
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "publishedAt": "2026-12-28T00:00:00.000Z",
+        "activityAt": "2026-12-28T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244492/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "基于MRI的放射组学预测子宫内膜癌深肌层浸润、淋巴结转移和复发：系统评价与荟萃分析",
+          "researchQuestion": "评估基于MRI的放射组学模型对子宫内膜癌术前深肌层浸润、淋巴结转移及术后复发和生存的诊断与预后价值。",
+          "studyDesign": "系统评价与荟萃分析；采用双变量随机效应模型，按验证策略进行亚组分析，并以QUADAS-2和放射组学质量评分（RQS）评价方法学质量。",
+          "populationAndSample": "纳入28项研究；摘要未报告研究人群的具体样本量或患者特征。",
+          "methods": "检索PubMed、Embase、Cochrane Library、Web of Science和CNKI（2016年至2026年6月）；计算汇总敏感性、特异性和曲线下面积（AUC）；按内部与外部验证进行亚组分析；方法学质量采用QUADAS-2和RQS评估。",
+          "keyResults": "深肌层浸润预测的汇总敏感性为0.74（95% CI：0.66—0.80），特异性为0.83（95% CI：0.80—0.85），AUC为0.85。淋巴结转移预测的汇总敏感性为0.74（95% CI：0.66—0.80），特异性为0.78（95% CI：0.74—0.82），AUC为0.79。内部验证与外部验证亚组之间未见显著差异（p>0.05）。仅9项研究（32.1%）在指标试验域被评为低偏倚风险；平均RQS评分率为24.4%，14.29%的研究被归为高方法学质量。复发和生存数据因显著异质性仅作定性总结。",
+          "limitations": "方法学质量仍不理想：仅32.1%的研究在指标试验域为低偏倚风险，平均RQS评分率24.4%，仅14.29%为高方法学质量；复发和生存证据不足且异质性显著；作者提出需要大规模、前瞻性、多中心研究支持临床转化。",
+          "clinicalInterpretation": "MRI放射组学模型对子宫内膜癌术前深肌层浸润和淋巴结转移显示出较好且稳定的诊断表现，但方法学质量和复发/生存证据仍有限；目前结果不足以支持常规临床转化或替代标准术前评估。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "c8de87e60c23dd512f063fd859de5e8be6daee498c6f693c46008b897769b176"
+      },
+      {
+        "id": "pmid:43244555",
+        "pmid": "43244555",
+        "doi": "10.14670/hh-25-194",
+        "title": "High expression of S100A2 predicts poor prognosis in ovarian cancer.",
+        "abstract": "BACKGROUND: S100A2 is abnormally expressed and functions as a key regulator in multiple cancer types. Nevertheless, its clinical relevance in Ovarian cancer (OC) has yet to be clearly elucidated.\nMETHODS: Publicly available clinicopathologic data were collected from TCGA, GTEx, and GEO. S100A2 expression was compared between OC tissues and matched normal tissue. Its prognostic relevance was assessed using Kaplan-Meier survival analysis with log-rank testing. Correlations between S100A2 levels and clinicopathological features were analyzed to investigate associations and disease progression. We knocked down S100A2 in SKOV3 and Caov3 cells, then assessed functional impacts on proliferation, migration, invasion, and apoptosis using CCK-8, colony formation, wound healing, Transwell, and apoptosis assays.\nRESULTS: S100A2 expression was significantly higher in OC, correlating with overall survival (OS) and progression-free survival (PFS) (log-rank test, Kaplan-Meier analysis). It correlated strongly with advanced FIGO stage and high tumor grade, but not with age or tumor size. S100A2 was also upregulated in SKOV3 and Caov3 cells. Knockdown of S100A2 suppressed proliferation, migration, and invasion, and promoted apoptosis in these cells.\nCONCLUSION: S100A2 promotes OC progression and holds potential as a diagnostic/prognostic biomarker and therapeutic target.",
+        "journal": "Histology and histopathology",
+        "authors": [
+          "Fen Wang",
+          "Shan-Yu Fang",
+          "Si-Yu Yi",
+          "Xue-Mei Zhang",
+          "Yuan Jiang"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-28T00:00:00.000Z",
+        "activityAt": "2026-12-28T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244555/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "gynecologic-oncology"
+        ],
+        "assignedTopicId": "gynecologic-oncology",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "S100A2高表达预测卵巢癌预后不良",
+          "researchQuestion": "阐明S100A2在卵巢癌中的表达、临床病理相关性、预后价值及其对细胞增殖、迁移、侵袭和凋亡的功能影响。",
+          "studyDesign": "公共数据库生物信息学分析与体外细胞实验相结合；摘要未报告具体研究设计标签。",
+          "populationAndSample": "使用TCGA、GTEx和GEO公开临床病理数据，比较卵巢癌组织与匹配正常组织；体外实验使用SKOV3和Caov3细胞。摘要未报告组织样本量、细胞实验重复数或患者样本量。",
+          "methods": "从TCGA、GTEx和GEO收集公开临床病理数据；比较S100A2在卵巢癌与匹配正常组织中的表达；用Kaplan-Meier生存分析和log-rank检验评估预后相关性；分析S100A2水平与临床病理特征的关联；在SKOV3和Caov3细胞中敲低S100A2，并用CCK-8、集落形成、划痕愈合、Transwell和凋亡实验评估增殖、迁移、侵袭和凋亡。",
+          "keyResults": "S100A2在卵巢癌中表达显著升高，并与总生存（OS）和无进展生存（PFS）相关（log-rank检验，Kaplan-Meier分析）。S100A2与晚期FIGO分期和高肿瘤分级强相关，但与年龄或肿瘤大小无关。S100A2在SKOV3和Caov3细胞中亦上调。敲低S100A2可抑制这些细胞的增殖、迁移和侵袭，并促进凋亡。",
+          "limitations": "摘要未报告正式局限性；未提供具体生存风险比、置信区间、样本量或效应量；功能证据来自SKOV3和Caov3细胞体外实验，公共数据库分析属于观察性关联，不能直接推断因果关系。",
+          "clinicalInterpretation": "该研究提示S100A2在卵巢癌中高表达并与不良预后及进展相关，敲低后在体外可抑制恶性表型，因而可能作为诊断/预后生物标志物和治疗靶点；但目前仍属探索性证据，尚未达到临床验证或治疗应用阶段。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "34bb6939831ce65a5178c01a361be70b6cb2c7478010a2d92b6b04f123ddaed9"
+      },
+      {
+        "id": "pmid:43245376",
+        "pmid": "43245376",
+        "doi": "10.4103/aam.aam_775_26",
+        "title": "Neutrophil-to-lymphocyte Ratio in Mid-pregnancy: A Practical Surrogate Marker for Preeclampsia Prediction in Resource-limited Tertiary Settings.",
+        "abstract": "BACKGROUND: Preeclampsia affects 2%-8% of pregnancies globally, with limited early screening capacity in resource-limited settings. Hematological indices obtained from routine complete blood counts may serve as cost-effective surrogate markers for risk stratification.\nOBJECTIVE: The objective of this study was to prospectively evaluate the diagnostic performance of neutrophil-to-lymphocyte ratio (NLR) and other hematological parameters measured at the second trimester (20 ± 2 weeks of gestation) for predicting asymptomatic preeclampsia development and explicitly assess their capacity for severity stratification.\nMETHODS: A prospective longitudinal cohort study enrolled 334 asymptomatic pregnant women at 11-14 weeks; 327 (97.9%) completed follow-up. Complete blood count parameters including NLR, platelet distribution width (PDW), and red cell distribution width (RDW) were measured at 20 ± 2 weeks of gestation. The primary outcome was preeclampsia development; the secondary outcome was severity classification. Multivariable logistic regression was adjusted for maternal age, body mass index, gravidity, socioeconomic status, gestational age at assessment, and gestational diabetes mellitus status.\nRESULTS: Among 327 participants, 272 (83.2%) remained normotensive, 32 (9.8%) developed mild preeclampsia, and 23 (7.0%) developed severe preeclampsia. Preeclamptic women demonstrated significantly elevated NLR at 20 ± 2 weeks (5.94 ± 3.04 vs. 3.21 ± 1.28, P < 0.001). NLR achieved excellent discrimination for asymptomatic preeclampsia prediction (area under the curve [AUC]: 0.834; 95% confidence interval [CI]: 0.790-0.873; sensitivity: 80.65%; specificity: 72.06%; cutoff >3.83) with a high negative predictive value of 94.2%. The adjusted odds ratio for preeclampsia per unit NLR increase was 1.772 (95% CI: 1.470-2.137; P < 0.001). However, hematological indices demonstrated no utility for severity stratification among women with preeclampsia (NLR AUC: 0.620; P = 0.102). PDW (AUC: 0.541; P = 0.421) and RDW (AUC: 0.587; P = 0.187) similarly failed to discriminate disease severity.\nCONCLUSIONS: NLR and PDW serve as accessible surrogate markers for identifying asymptomatic pregnant women at future preeclampsia risk, particularly in resource-limited settings where established angiogenic biomarkers are unavailable. However, hematological indices cannot distinguish mild from severe preeclampsia and should not replace the soluble fms-like tyrosine kinase-1/placental growth factor ratio for severity assessment. Clinical implementation requires integration within composite risk models with clinical factors and maternal assessment. External prospective validation in diverse populations is essential before widespread adoption.",
+        "journal": "Annals of African medicine",
+        "authors": [
+          "Chandrashekhar Shrivastava",
+          "Loukya Kodumuri",
+          "Mitul Suhane",
+          "Nilaj Kumar Bagde",
+          "Paritosh Gupta",
+          "Sarita Rajbhar"
+        ],
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "publishedAt": "2026-12-28T00:00:00.000Z",
+        "activityAt": "2026-12-28T00:00:00.000Z",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43245376/",
+        "sourceKinds": [
+          "pubmed"
+        ],
+        "matchedTopicIds": [
+          "maternal-fetal-medicine"
+        ],
+        "assignedTopicId": "maternal-fetal-medicine",
+        "score": {
+          "topicMatch": 50,
+          "evidence": 10,
+          "clinicalActionability": 15,
+          "recency": 10,
+          "total": 85,
+          "evidenceRank": 0.4
+        },
+        "summaryZh": {
+          "titleZh": "孕中期中性粒细胞与淋巴细胞比值：资源有限三级医疗机构中预测子痫前期的实用替代标志物",
+          "researchQuestion": "前瞻性评估孕中期（20±2周）中性粒细胞与淋巴细胞比值（NLR）及其他血液学参数预测无症状子痫前期发生的能力，并明确其严重程度分层价值。",
+          "studyDesign": "前瞻性纵向队列研究。",
+          "populationAndSample": "在11—14周入组334例无症状孕妇，327例（97.9%）完成随访；在20±2周测量全血细胞计数参数。最终327例中272例（83.2%）维持正常血压，32例（9.8%）发生轻度子痫前期，23例（7.0%）发生重度子痫前期。",
+          "methods": "检测包括NLR、血小板分布宽度（PDW）和红细胞分布宽度（RDW）在内的全血细胞计数参数；主要结局为子痫前期发生，次要结局为严重程度分类；多变量logistic回归校正孕妇年龄、体重指数、孕次、社会经济状况、评估时孕龄和妊娠期糖尿病状态。",
+          "keyResults": "子痫前期孕妇在20±2周时NLR显著升高（5.94±3.04 vs. 3.21±1.28，P<0.001）。NLR对无症状子痫前期预测的AUC为0.834（95% CI：0.790—0.873），敏感性80.65%，特异性72.06%，切点>3.83，阴性预测值94.2%；NLR每增加1单位的校正OR为1.772（95% CI：1.470—2.137；P<0.001）。但血液学指标对子痫前期严重程度分层无实用价值：NLR的AUC为0.620（P=0.102），PDW的AUC为0.541（P=0.421），RDW的AUC为0.587（P=0.187）。摘要结论称NLR和PDW可作为识别未来子痫前期风险的可得替代标志物，但结果部分未报告PDW预测子痫前期发生的具体AUC。",
+          "limitations": "摘要未报告正式研究局限性；作者强调血液学指标不能区分轻度和重度子痫前期，不应替代可溶性fms样酪氨酸激酶-1/胎盘生长因子比值用于严重程度评估；临床实施需整合临床因素和母体评估的复合风险模型，并在多样人群中开展外部前瞻性验证。",
+          "clinicalInterpretation": "在资源有限、已建立的血管生成标志物不可及时，孕中期NLR可能作为低成本的子痫前期风险分层辅助指标，具有较高阴性预测值；但其不能用于区分轻重症，也不应替代sFlt-1/PlGF比值或单独作出诊断，需与临床因素和母体评估整合后使用。"
+        },
+        "summaryStatus": "success",
+        "summaryInputHash": "792c4f42013fd4b48e5cbfd8841d211139cf227e49890e49282a88352c21df92"
+      }
+    ]
+  }
+}
